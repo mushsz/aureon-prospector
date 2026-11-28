@@ -4077,6 +4077,37 @@
   "exclusiva_me": false
  },
  {
+  "id": "74704008000175-1-000059/2026",
+  "orgao": "FUNDACAO DE APOIO DA UNIVERSIDADE FEDERAL DO RGS",
+  "unidade": "FUNDACAO DE APOIO DA UFRGS",
+  "cidade": "Porto Alegre",
+  "objeto": "O presente Edital tem por objeto a contratação de fornecimento de Compressa hospitalar cirúrgica (campo operatório), visando atender demanda dos projetos de pesquisa, extensão acadêmica e desenvolvimento institucional da Universidade Federal do Rio Grande do Sul (UFRGS). Esta Seleção Pública será regida pelas normas do Decreto Federal 8.241/2014.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": false,
+  "valor_estimado": 30594.0,
+  "abertura": "2026-11-25T17:00:00",
+  "encerramento": "2026-12-03T14:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/74704008000175/2026/59",
+  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104747",
+  "total_itens": 1,
+  "itens_da_linha": [
+   {
+    "descricao": "Compressa hospitalar cirúrgica (campo operatório). Características: 100% algodão, quatro camadas, com cadarço,\ntamanho 45 X 50 cm, com fio radiopaco, descartável, não estéril.",
+    "quantidade": 300.0,
+    "unidade": "UNIDADE",
+    "valor_total": 30594.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 30594.0,
+  "itens_principais": 0,
+  "exclusiva_me": false
+ },
+ {
   "id": "03483912000150-1-000032/2026",
   "orgao": "FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE",
   "unidade": "FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE",
@@ -4556,6 +4587,92 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 1,
+  "exclusiva_me": false
+ },
+ {
+  "id": "74704008000175-1-000060/2026",
+  "orgao": "FUNDACAO DE APOIO DA UNIVERSIDADE FEDERAL DO RGS",
+  "unidade": "FUNDACAO DE APOIO DA UFRGS",
+  "cidade": "Porto Alegre",
+  "objeto": "presente Edital tem por objeto a contratação de fornecimento de Material Hospitalar, visando atender demanda dos projetos de pesquisa, extensão acadêmica e desenvolvimento institucional da Universidade Federal do Rio Grande do Sul (UFRGS). Esta Seleção Pública será regida pelas normas do Decreto Federal 8.241/2014.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": false,
+  "valor_estimado": 29219.0,
+  "abertura": "2026-11-27T10:00:00",
+  "encerramento": "2026-12-04T14:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/74704008000175/2026/60",
+  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104864",
+  "total_itens": 8,
+  "itens_da_linha": [
+   {
+    "descricao": "Conjunto de cateterização venoso central Mono Lúmen, tamanho 14 G X 20 cm (adulto) . Características: fabricado em\nPoliuretano tipo II radiopaco, ponta afunilada e atraumática, seringa de Raulerson de 5 cc com êmbolo vazado e\nvalvulado, clamp duplo de fixação do cateter, fio guia metálico graduado com uma ponta reta e a outra em J, e com\nagulha introdutora e dilatador de tecidos.",
+    "quantidade": 20.0,
+    "unidade": "UNIDADE",
+    "valor_total": 3232.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Fio de sutura, material: Poliglecaprone, tipo fio: nº 2-0, comprimento do fio: 70 cm, com agulha 1/2 círculo cilíndrica\nou 3/8 triangular, comprimento agulha: 3 cm, estéril.\nVALOR",
+    "quantidade": 720.0,
+    "unidade": "UNIDADE",
+    "valor_total": 14738.4,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Fio de sutura, material: Nylon monofilamento, Nº 4-0, cor: preto, comprimento: 45 cm, com agulha 3/8 círculo\ncortante, comprimento agulha: 2,0 cm, estéril.",
+    "quantidade": 1200.0,
+    "unidade": "UNIDADE",
+    "valor_total": 3024.0,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Fio de sutura, material: Nylon monofilamento, Nº 4-0, cor: preto, comprimento: 45 cm, com agulha 3/8 círculo\ncortante, comprimento agulha: 2,0 cm, estéril.",
+    "quantidade": 10.0,
+    "unidade": "UNIDADE",
+    "valor_total": 488.0,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Fio de sutura, material: Nylon monofilamento, Nº 4-0, cor: preto, comprimento: 45 cm, com agulha 3/8 círculo\ncortante, comprimento agulha: 2,0 cm, estéril.",
+    "quantidade": 1000.0,
+    "unidade": "UNIDADE",
+    "valor_total": 4060.0,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Conjunto para inalação micronebulizador adulto; Componentes: 1 micronebulizador (cabeçote anteparo e recipiente de\n15ml), 1 máscara tamanho adulto, 1 extensão em pvc de pelo menos 1,5m, com conector para OXIGÊNIO em nylon\npadrão ABNT(3/4\"\u0013 16UNF).",
+    "quantidade": 10.0,
+    "unidade": "UNIDADE",
+    "valor_total": 245.0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 25787.4,
+  "itens_principais": 5,
   "exclusiva_me": false
  },
  {
@@ -7983,6 +8100,169 @@
   "exclusiva_me": true
  },
  {
+  "id": "91997056000118-1-000064/2026",
+  "orgao": "MUNICIPIO DE SEDE NOVA",
+  "unidade": "ADM - SECR. MUNICIPAL DE ADMINISTRAÇÃO",
+  "cidade": "Sede Nova",
+  "objeto": "AQUISIÇÃO DE MATERIAL AMBULATORIAL PARA ATENDIMENTOS REALIZADOS NA UBS.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": false,
+  "valor_estimado": 25968.8,
+  "abertura": "2026-11-30T09:00:00",
+  "encerramento": "2026-12-11T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/91997056000118/2026/64",
+  "link_sistema": null,
+  "total_itens": 78,
+  "itens_da_linha": [
+   {
+    "descricao": "AMBU REANIMADOR MANUAL SILICONE - NEONATAL; BALÃO EM SILICONE TRANSLÚCIDO AUTOCLAVÁVEL; TAMANHO INFANTIL: BALÃO COM 250 ML; MÁSCARA FACIAL DE SILICONE; VÁLVULA UNIDIRECIONAL, MODELO BICO DE PATO; PRODUTOS AUTOCLAVÁVEIS. UNIDADE.",
+    "quantidade": 1.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 154.22,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "BRAÇADEIRA PNI 1 VIA OBESO PARA MONITOR MULTIPARÂMETRO K/15.",
+    "quantidade": 2.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 109.26,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "BRAÇADEIRA PNIA 1 VIA INFANTIL PARA MONITOR MULTIPARÂMETRO K/15.",
+    "quantidade": 1.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 37.22,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "BRAÇADEIRA PNIA 1 VIA ADULTO PARA MONITOR MULTIPARÂMETRO K/15.",
+    "quantidade": 3.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 139.98,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "CUBA REDONDA INOX - TAMANHO 8,7X4,4 CM 220 ML; PARA ASSEPSIA; CONFECCIONADA EM AÇO-INOXIDÁVEL 304; PODEM SER ESTERILIZADAS EM ESTUFAS OU AUTOCLAVES. UNIDADE.",
+    "quantidade": 4.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 88.0,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "ESTETOSCÓPIO CARDIOLÓGICO PROFISSIONAL SIMPLES ADULTO- DIAFRAGMA DE ALTA SENSIBILIDADE; AÇO INOX PARA MAIOR RESISTÊNCIA; AUSCULTADOR ADULTO; TUBOS EM PVC QUE PROPAGAM MELHOR O SOM. UNIDADE.",
+    "quantidade": 5.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 453.0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "ESTOJO PARA INSTRUMENTO INOX (18X8X3CM) - PARA GUARDAR E ESTERILIZAR INSTRUMENTAIS CIRÚRGICOS; INDICADO PARA A ESTERILIZAÇÃO EM ESTUFAS E AUTOCLAVES (A VAPOR OU ÓXIDO DE ETILENO); AÇO INOXIDÁVEL; LEVE E FÁCIL DE TRANSPORTAR. UNIDADE.",
+    "quantidade": 3.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 409.41,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "OTOSCÓPIO - OTOSCÓPIO LED COM ESPÉCULOS E ESTOJO PARA GUARDAR, LÂMPADA LED, AUMENTO 3X E DESIGN ERGONÔMICO. ESTOJO PARA GUARDAR E PROTEGER. ESPÉCULOS AURICULARES AUTOLAVÁVEIS 2.5, 3.0, 4.0, 5.0 E 10 MM. ACIONAMENTO ATRAVÉS DE BOTÃO LIGA/DESLIGA INTEGRADO. UNIDADE.",
+    "quantidade": 5.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 1564.0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "SENSOR PARA SPO2 ADULTO PARA MONITOR MULTIPARÂMETRO K/15.",
+    "quantidade": 3.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 988.38,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "SENSOR PARA SPO2 INFANTIL PARA MONITOR MULTIPARÂMETRO K/15.",
+    "quantidade": 2.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 658.92,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "SENSOR NEONATAL TIPO Y - SENSOR NEONATAL TIPO Y DA LEPU É UM PRODUTO PARA SER UTILIZADO COM O OXÍMETRO DE PULSO PC-66B, ESPECIFICAÇÕES TÉCNICAS: MARCA LEPU. MODELO: SENSOR NEONATAL TIPO Y PARA OXÍMETRO PC66B. O SENSOR DEVE SER DO MODELO PC66B, POIS É COMPATÍVEL COM A MARCA QUE DE OXÍMETRO QUE É UTILIZADO NA UNIDADE BÁSICA DE SAÚDE.",
+    "quantidade": 2.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 924.0,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "SENSOR PEDIÁTRICO TIPO CLIP - PRODUTO PARA SER UTILIZADO COM O OXÍMETRO DE PULSO PC-66B. INDICADO PARA SER UTILIZADO COM O EQUIPAMENTO OXÍMETRO DE PULSO PC-66B DA LEPU; ESPECIFICAÇÕES TÉCNICAS: MARCA LEPU. MODELO: SENSOR INFANTIL TIPO CLIP PARA OXÍMETRO PC66B. O SENSOR DEVE SER DO MODELO PC66B, POIS É COMPATÍVEL COM A MARCA QUE DE OXÍMETRO QUE É UTILIZADO NA UNIDADE BÁSICA DE SAÚDE.",
+    "quantidade": 2.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 842.3,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "TESOURA SPENCER RETA PARA RETIRAR PONTOS 12 CM - FABRICADA EM AÇO INOXIDÁVEL DE GRAU CIRÚRGICO, COM ACABAMENTO POLIDO, ALTA RESISTÊNCIA À CORROSÃO E COMPATIBILIDADE COM TODOS OS PROCESSOS DE ESTERILIZAÇÃO POR AUTOCLAVE. SEU DESIGN RETO FAVORECE A VISIBILIDADE E O CONTROLE DO CORTE. UNIDADE.",
+    "quantidade": 3.0,
+    "unidade": "UNIDADES (UN)",
+    "valor_total": 127.17,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 6495.86,
+  "itens_principais": 13,
+  "exclusiva_me": false
+ },
+ {
   "id": "92787118000120-1-001076/2026",
   "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
   "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
@@ -8677,6 +8957,48 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 1,
+  "exclusiva_me": false
+ },
+ {
+  "id": "90836693000140-1-000916/2026",
+  "orgao": "MUNICIPIO DE CAPAO DA CANOA",
+  "unidade": "Secretaria de Gestão, Inovação e Planejamento",
+  "cidade": "Capão da Canoa",
+  "objeto": "Aquisição de equipamentos médico-hospitalares de alta complexidade para a modernização tecnológica e estruturação do Bloco Cirúrgico e do Serviço de Transporte Neonatal do Hospital Santa Luzia (AESC) em virtude da execução de recursos financeiros oriundos de Emenda Parlamentar destinada à saúde no município de Capão da Canoa/RS.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": false,
+  "valor_estimado": 261354.0,
+  "abertura": "2026-11-27T14:00:00",
+  "encerramento": "2026-12-15T14:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/90836693000140/2026/916",
+  "link_sistema": "",
+  "total_itens": 3,
+  "itens_da_linha": [
+   {
+    "descricao": "Foco Cirúrgico, conforme termo de referência complementar. - Foco Cirúrgico, conforme termo de referência complementar.",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 62100.0,
+    "linhas": [
+     "foco e mesa cirúrgica"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Mesa Cirúrgica Motorizada, conforme termo de referência complementar. - Mesa Cirúrgica Motorizada, conforme termo de referência complementar.",
+    "quantidade": 1.0,
+    "unidade": "Unidade",
+    "valor_total": 135854.0,
+    "linhas": [
+     "foco e mesa cirúrgica"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 197954.0,
+  "itens_principais": 2,
   "exclusiva_me": false
  },
  {
@@ -9784,6 +10106,125 @@
    {
     "descricao": "Código GHC: 31698\nEspecificação: LUVA CIRURGICA HIPOALERGENICA EM BORRACHA SINTETICA ISENTA DE LATEX, SEM TALCO (SEM PO), C/ALTA SENSIBILIDADE TATIL, C/BAINHA, FORMATO ANATOMICO, ESTERIL, DESCARTAVEL, PAR, TAM. N.6,5 - C/C.A. - \nUnidade: PAR",
     "quantidade": 13800.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 0,
+  "exclusiva_me": false
+ },
+ {
+  "id": "92787118000120-1-001122/2026",
+  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
+  "cidade": "Porto Alegre",
+  "objeto": "O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar (DIVERSOS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o HOSPITAL GERAL DE BONSUCESSO, filial do GRUPO HOSPITALAR CONCEIÇÃO S.A., conforme especificações e condições constantes deste edital e seus anexos.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.0,
+  "abertura": "2026-11-26T12:00:00",
+  "encerramento": "2026-12-17T09:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1122",
+  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104638",
+  "total_itens": 58,
+  "itens_da_linha": [
+   {
+    "descricao": "Código GHC: 27367\nEspecificação: CATETER INTRAVENOSO RADIOPACO PERIFERICO N.14, PRONTO USO DESCARTAVEL, C/SISTEMA DE SEGURANCA QUE ATENDA A NR.32 - \nUnidade: UNIDADE",
+    "quantidade": 8400.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 27371\nEspecificação: CATETER INTRAVENOSO RADIOPACO PERIFERICO N.16, PRONTO USO DESCARTAVEL, C/SISTEMA DE SEGURANCA QUE ATENDA A NR.32 - \nUnidade: UNIDADE",
+    "quantidade": 9600.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 22646\nEspecificação: COMPRESSA DE GAZE ESTERIL PRONTO USO - 10 X 10cm, 13 FIOS P/cm2, 8 CAMADAS, PACOTE C/10 UNID. - esterilizadas em embalagem termosselada compatível com o processo de esterilização, permitindo abertura com técnica asséptica. Deve estar de acordo com a ABNT - NBR 13843 de maio/1997.\nUnidade: PACOTE",
+    "quantidade": 132024.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 688\nEspecificação: DRENO DE PENROSE Nº 1 S/GAZE - embalagem individual, estéril\nUnidade: UNIDADE",
+    "quantidade": 432.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 211\nEspecificação: DRENO DE PENROSE Nº 2 S/GAZE - embalagem individual, estéril\nUnidade: UNIDADE",
+    "quantidade": 336.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 767\nEspecificação: SONDA FOLEY 2 VIAS DE 24FR EM LATEX SILICONADO, BALAO C/ CAPACIDADE DE ATE 30ML, PONTA DISTAL ATRAUMATICA E FECHADA, C/ FUROS LATERIAIS P/ DRENAGEM, ESTERIL, DESCARTAVEL, EMBALAGEM INDIVIDUAL - \nUnidade: UNIDADE",
+    "quantidade": 528.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 759\nEspecificação: SONDA NASOGASTRICA LONGA N.10, COMPRIMENTO ENTRE 100 - 120CM, TUBO MALEAVEL EM PVC TRANSPARENTE E ATOXICO, C/ PONTA ARREDONDADA E ATRAUMATICA, ORIFICIOS LATERAIS DESENCONTRADOS, CONECTOR C/ TAMPA, ESTERIL, DESCARTAVEL - \nUnidade: UNIDADE",
+    "quantidade": 936.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 713\nEspecificação: SONDA URETRAL N.10 E C/ 40CM DE COMP. APROX., EM PVC TRANSPARENTE E FLEXIVEL, C/ PONTA ARREDONDADA E FURO LATERAL, CONECTOR PADRAO C/ TAMPA, ATOXICA E APIROGENICA, ESTERIL, DESCARTAVEL, EMBALAGEM INDIVIDUAL - \nUnidade: UNIDADE",
+    "quantidade": 60.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 878\nEspecificação: SONDA URETRAL N.12 E C/ 40CM DE COMP. APROX., EM PVC TRANSPARENTE E\nFLEXIVEL, C/ PONTA ARREDONDADA E FURO LATERAL, CONECTOR PADRAO C/ TAMPA,\nATOXICA E APIROGENICA, ESTERIL, DESCARTAVEL, EMBALAGEM INDIVIDUAL -\nUnidade: UNIDADE",
+    "quantidade": 1080.0,
     "unidade": "UNIDADE",
     "valor_total": 0,
     "linhas": [
