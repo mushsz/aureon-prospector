@@ -1,630 +1,5 @@
 [
  {
-  "id": "11074898000169-1-000051/2026",
-  "orgao": "CONSORCIO PUBLICO INTERMUNICIPAL DA REGIAO DO ALTO URUGUAI - CIRAU",
-  "unidade": "Consórcio Intermunicipal da Região do Alto Uruguai - CIRAU",
-  "cidade": "Erechim",
-  "objeto": "[Portal de Compras Públicas] - PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS PARA FUTURAS AQUISIÇÕES DE MICRO-ÔNIBUS NOVO",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-12T07:59:00",
-  "encerramento": "2026-11-30T07:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/11074898000169/2026/51",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Consorcio-Intermunicipal-da-Regiao-do-Alto-Uruguai-CIRAU-1055/RPE-038-2026-2026-524525",
-  "total_itens": 2,
-  "itens_da_linha": [
-   {
-    "descricao": "VEÍCULO AUTOMOTOR TIPO MICRO-ÔNIBUS, COM AS SEGUINTES ESPECIFICAÇÕES MÍNIMAS: NOVO, ZERO QUILÔMETRO, ANO/MODELO 2026/2027 OU SUPERIOR; CAPACIDADE MÍNIMA PARA 27 OCUPANTES, INCLUINDO O MOTORISTA; COR BRANCA; MOTOR DIESEL, POTÊNCIA MÍNIMA DE 160 CV, EM CONFORMIDADE COM A NORMA PROCONVE P-8/EURO VI; DIREÇÃO HIDRÁULICA OU COM ASSISTÊNCIA EQUIVALENTE; TRANSMISSÃO MANUAL COM NO MÍNIMO 06 MARCHAS À FRENT",
-    "quantidade": 40.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "poltrona"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "VEÍCULO AUTOMOTOR TIPO MICRO-ÔNIBUS, COM AS SEGUINTES ESPECIFICAÇÕES MÍNIMAS: NOVO, ZERO QUILÔMETRO, ANO/MODELO 2026/2027 OU SUPERIOR; CAPACIDADE MÍNIMA PARA 33 OCUPANTES, INCLUINDO O MOTORISTA; COR BRANCA; MOTOR DIESEL, POTÊNCIA MÍNIMA DE 160 CV, EM CONFORMIDADE COM A NORMA PROCONVE P-8/EURO VI; DIREÇÃO HIDRÁULICA OU COM ASSISTÊNCIA EQUIVALENTE; TRANSMISSÃO MANUAL COM NO MÍNIMO 06 MARCHAS À FRENT",
-    "quantidade": 38.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "poltrona"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 2,
-  "exclusiva_me": false
- },
- {
-  "id": "93317980000131-1-000486/2026",
-  "orgao": "MUNICIPIO DE MORRINHOS DO SUL",
-  "unidade": "PREFEITURA MUNICIPAL DE MORRINHOS DO SUL",
-  "cidade": "Morrinhos do Sul",
-  "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE POLTRONA HOSPITALAR, CARRINHO DE EMERGÊNCIA E CARRINHO DE LIMPEZA HOSPITALAR, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS UNIDADES DE SAÚDE VINCULADAS À SECRETARIA MUNICIPAL DE SAÚDE.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 11798.22,
-  "abertura": "2026-11-13T16:00:00",
-  "encerramento": "2026-11-30T08:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/93317980000131/2026/486",
-  "link_sistema": "",
-  "total_itens": 3,
-  "itens_da_linha": [
-   {
-    "descricao": "Carrinho de emergência hospitalar com 6 gavetas e rodízios, altura 90 cm, comprimento e largura (mínimo) 53 cm x 79 cm, em aço com pintura eletrostática, cor cinza, suporte de no mínimo 90kg de carga, possuir uma tábua para massagem cardíaca, suporte para cilindro de oxigênio de até 10lts, suporte para desfibrilador, suporte de soro em inox, suporte para monitor, cadeado e chave, velcro do suporte",
-    "quantidade": 1.0,
-    "unidade": "UNIDADE",
-    "valor_total": 5786.0,
-    "linhas": [
-     "monitor/DEA",
-     "carro de emergência",
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Poltrona hospitalar reclinável; 4 posições; tratamento antiferruginoso, pintura eletrostática à pó; movimentos simultâneos\ndo encosto e descansa pés, acionado por alavanca lateral\nprática; encosto, assento e descansa pés estofados em espuma\nD23R com 70mm de espessura; assento, encosto, braços e\ndescanso para os pés estofados em espuma, revestidos em\nCorano; capacidade até 150kg; estrutura reforçad",
-    "quantidade": 2.0,
-    "unidade": "UNIDADE",
-    "valor_total": 3199.56,
-    "linhas": [
-     "poltrona"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 8985.56,
-  "itens_principais": 2,
-  "exclusiva_me": false
- },
- {
-  "id": "87843819000107-1-001752/2026",
-  "orgao": "MUNICIPIO DE FLORES DA CUNHA",
-  "unidade": "MUNICIPIO DE FLORES DA CUNHA",
-  "cidade": "Flores da Cunha",
-  "objeto": "AQUISIÇÃO DE MATERIAL AMBULATORIAL",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 41095.75,
-  "abertura": "2026-11-17T09:00:00",
-  "encerramento": "2026-11-30T08:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/87843819000107/2026/1752",
-  "link_sistema": null,
-  "total_itens": 20,
-  "itens_da_linha": [
-   {
-    "descricao": "POLIHEXANIDA, GAZE DE RAYON, PIELSANA, MED.7,7X7,5CM",
-    "quantidade": 120.0,
-    "unidade": "PC",
-    "valor_total": 783.6,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 783.6,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "87890992000158-1-001135/2026",
-  "orgao": "MUNICIPIO DE GRAVATAI",
-  "unidade": "Departamento de Licitações e Contratos",
-  "cidade": "Gravataí",
-  "objeto": "[Portal de Compras Públicas] - Aquisição de material hospitalar - SRP",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 33473.6,
-  "abertura": "2026-11-16T16:00:00",
-  "encerramento": "2026-11-30T08:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/87890992000158/2026/1135",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Gravatai-44/RPE-217-2026-2026-525767",
-  "total_itens": 19,
-  "itens_da_linha": [
-   {
-    "descricao": "Reanimador manual, tamanho neonatal. (conforme termo de referencia)",
-    "quantidade": 10.0,
-    "unidade": "Unidade",
-    "valor_total": 3373.0,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Reanimador manual, tamanho infantil. (conforme termo de referencia).",
-    "quantidade": 10.0,
-    "unidade": "Unidade",
-    "valor_total": 3352.1,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Reanimador manual, tamanho adulto. (conforme termo de referencia).",
-    "quantidade": 10.0,
-    "unidade": "Unidade",
-    "valor_total": 3413.6,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 10138.7,
-  "itens_principais": 3,
-  "exclusiva_me": false
- },
- {
-  "id": "88254875000160-1-000555/2026",
-  "orgao": "MUNICIPIO DE NOVO HAMBURGO",
-  "unidade": "Diretoria de Saúde - Fundo Municipal de Saúde",
-  "cidade": "Novo Hamburgo",
-  "objeto": "PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE EQUIPAMENTOS E MATERIAIS DESTINADOS ÀS UNIDADES DE SAÚDE DO MUNICÍPIO DE NOVO HAMBURGO.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 237585.13,
-  "abertura": "2026-11-17T16:00:00",
-  "encerramento": "2026-11-30T08:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88254875000160/2026/555",
-  "link_sistema": null,
-  "total_itens": 63,
-  "itens_da_linha": [
-   {
-    "descricao": "Maca Mesa ginecológica para obesos, capacidade 200Kg. Com leito estofado em espuma revestido em courvim preto, estrutura tubular em aço redondo ou quadrado com acabamento em pintura eletrostática na cor branca. Cabeceira e apoio dos pés com altura regulável e assento fixo. Porta coxas estofado e regulável. Pés com ponteiras de borracha. Suporte para lençol de papel. Dimensões aproximadas: 1,40 m c",
-    "quantidade": 13.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 12349.48,
-    "linhas": [
-     "foco e mesa cirúrgica"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seladora desenvolvida para selagem de embalagens (papel/plástico) próprias para esterilização em autoclaves a vapor; Design moderno; Bivolt Automático ou 220V; Sistema integrado de corte em ambas as direções; Acionamento por meio de alavanca com trava; Sistema microcontrolador para maior precisão no tempo de selagem; Sistema de avisos com LED's indicativos e bips sonoros, no teclado de membrana; R",
-    "quantidade": 2.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 1531.46,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "TERMÔMETRO CLÍNICO DIGITAL - Para aferição de temperatura axilar. Uso humano. À prova de água. Com unidade de medicação em graus celsius, desligamento automático, tomada de temperatura em aproximadamente um minuto. Isento de mercúrio. Embalagem individual. Deve possuir registro na ANVISA. CP SINOS",
-    "quantidade": 7.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 68.04,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "OXÍMETRO DIGITAL ADULTO - Aparelho para verificação da saturação de oxigênio no sangue e da frequência cardíaca. Para utilização em dedo. Utiliza 2 pilhas alcalinas \"AAA\". Inclui cordão  para o pescoço. Faixa de medição da oximetria (SpO2) de 35% a 100%. Faixa de medição da frequência cardíaca de 30 a 250 bpm (batimentos por minuto). Deve possuir registro na ANVISA. CP SINOS",
-    "quantidade": 23.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 1255.8,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "OXÍMETRO DE DEDO - LIGAMENTO E DESLIGAMENTO AUTOMÁTICO,  DISPLAY DIGITAL COM LED, PORTÁTIL E COMPACTO, MEDINDO SATURAÇÃO DE OXIGÊNIO NO SANGUE E FREQUÊNCIA CARDÍACA - NEONATAL E INFANTIL.",
-    "quantidade": 19.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 2045.73,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Estetoscópio para a ausculta cárdio-respiratória não invasiva para uso adulto e pediátrico, com membrana em plástico rígido, anel rosqueado de cobre cromado (infantil, adulto), base rosqueada de cobre cromado que possibilita troca do sino ou diafragma (infantil, adulto), tubo duplo de pvc, câmara de som em liga de alumínio (oxidado ou anodizado), fone bi-auricular de cobre cromado, 2 pares de oliv",
-    "quantidade": 22.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 581.02,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Reanimador pulmonar manual pediatrico\nReanimador Manual pediatrico em Silicone com Reservatório para atendimento nos primeiros socorros, auxiliar a respiração artificial e reanimação cardiopulmonar.\nItens inclusos: Balão, máscara, reservatório de oxigênio e conexões.\nNecessário registro na ANVISA, atender as normas ABNT vigentes, garantia de 12 meses, certificado do INMETRO.",
-    "quantidade": 4.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 478.44,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Reanimador pulmonar manual adulto\nReanimador Manual  Adulto em Silicone com Reservatório para atendimento nos primeiros socorros, auxiliar a respiração artificial e reanimação cardiopulmonar.\nCom bolsa reservatório de oxigênio com volume de no mínimo 2,5 litros, balão com capacidade mínima de 1,6l. Com válvula que impede o retorno do fluxo do ar exalado. \nItens inclusos: Balão, máscara, reservatór",
-    "quantidade": 3.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 402.69,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CARRO MACA LEITO FIXO (NÃO PADIOLA) EM AÇO INOX AISI 304 OU SUPERIOR COM CABECEIRA RECLINÁVEL COM RODÍZIOS TOTALMENTE EM AÇO INOX AISI 304 OU SUPERIOR. LEITO FIXO COM PROTEÇÃO CONTRACHOQUES FRONTAIS E LATERAIS, CABECEIRA REGULÁVEL. DIMENSÕES ÚTEIS: COMPRIMENTO COM 1650MM A  1710 MM;  LARGURA COM 600MM A 650MM;  ALTURA COM 800MM A 900MM. DIMENSÕES TOTAIS: COMPRIMENTO COM 1800MM A 1900MM; LARGURA CO",
-    "quantidade": 1.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 727.34,
-    "linhas": [
-     "maca",
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cadeira de rodas adulto/infantil (tipo padrão) - Código 0701010029",
-    "quantidade": 2.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 1128.28,
-    "linhas": [
-     "cadeira de rodas/banho"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ESCADA EM INÓX, C/ 2 DEGRAUS, COM BORRACHA ANTI-DERRAPANTE NOS DEGRAUS E NOS PéS DENTRO DAS NORMAS DA ABNT, P/ ACESSO à CAMA HOSPITALAR DIMENSõES APROXIMADAS COMP: 40 X 54 PROF X 34CM ALT.",
-    "quantidade": 39.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 5086.38,
-    "linhas": [
-     "cama hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "MESA DE EXAME COM SUPORTE DE PAPELMESA PARA EXAMES COM ESTRUTURA EM AçO. LEITO ACOLCHOADO COM ESPUMA DE ALTA DENSIDADE, REVESTIDO EM COURVIM, COM CABECEIRA REGULáVEL. POSSUI SUPORTE PARA LENçOL DE PAPEL DESCARTáVEL. PéS COM PONTEIRAS BORRACHA. ACABAMENTO: EM PINTURA ELETROSTáTICA A Pó.",
-    "quantidade": 5.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 2855.7,
-    "linhas": [
-     "foco e mesa cirúrgica"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CADEIRA DE RODAS PEDIÁTRICA - POSSUI ASSENTO E ENCOSTO EM NYLON, DOBRáVEL; FABRICADA EM TUBOS DE AçO CARBONO; FREIOS BILATERAIS; ARO IMPULSOR BILATERAL; APOIO PARA BRAçOS FIXO; APOIO PARA OS PéS COM ELEVAçãO DE PANTURRILHA E REGULAGEM DE ALTURA; RODAS DIANTEIRAS ARO 6\" COM PNEUS MACIçOS; RODAS TRASEIRAS ARO 20\" EM ALUMíNIO E PNEUS INFLáVEIS; POSSUI SUPORTE PARA SORO. CAPACIDADE DE NO MíNIMO 60KG.",
-    "quantidade": 2.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 1500.0,
-    "linhas": [
-     "cadeira de rodas/banho",
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CADEIRA DE RODAS PARA OBESO - DOBRÁVEL EM DUPLO XCADEIRA DE RODAS PARA OBESO. COM ESTRUTURA EM AÇO CARBONO, OU ALUMÍNIO DOBRÁVEL EM DUPLO X, ENCOSTO E ASSENTO ALMOFADADO DE 5 CM, BOLSO PARA PRONTUÁRIO, APOIO DE BRAÇO ENCOSTAVEL, APOIO DOS PÉS COM REGULAGEM DE ALTURA, FAIXA DE PANTURRILHA, FREIOS BILATERAIS, ROLAMENTO BLINDADO NAS 4 RODAS, PNEUS TRASEIROS MÍNIMO 24 POLEGADAS, PNEUS DIANTEIRO MÍNIMO",
-    "quantidade": 8.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 6882.64,
-    "linhas": [
-     "cadeira de rodas/banho",
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "BRAÇADEIRA DE INJEÇÃOBRAÇADEIRA PARA INJEÇÃO, ESTRUTURA INOX, BASE CROMADA. ALTURA REGULÁVEL POR MANDRIL, BASE DE FERRO, ESMALTADO, CONCHA INOX. ALTURAS APROXIMADAS: MÍNIMA, 0,86M E MÁXIMA DE 1,14M. OPCIONAIS: CAPA PARA BRAÇADEIRA",
-    "quantidade": 3.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 453.0,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "REANIMADOR NEONATAL 250 MLREANIMADOR MANUAL NEONATAL, COM RESERVATÓRIO DE OXIGÊNIO, BALÃO AUTO INFLÁVEL EM SILICONE, COM CAPACIDADE APROXIMADA DE 250 ML. VÁLVULA DE ADMISSÃO DE AR COM CONEXÃO PARA ENTRADA DE OXIGÊNIO. VÁLVULA PARA PACIENTE UNIDIRECIONAL COM ACOPLAMENTO EXTERNO PARA MÁSCARA, VÁLVULA DE SEGURANÇA (POP-OFF) QUE SE ABRE APROXIMADAMENTE 40CM/H²O. MÁSCARA FACIAL DE REANIMAÇÃO NEONATAL E",
-    "quantidade": 2.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 317.96,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SUPORTE DE SORO COM RODAS INOX - SUPORTE DE SORO INOX - BASE EM TUBOS DE AçO INOXIDáVEL QUADRADOS OU EM FERRO CHATO CROMADO. RODíZIOS DE 3\" DE DIâMETRO. TUBO PROTETOR EM AçO REDONDO, INOXIDáVEL. HASTE COM 4 GANCHOS, INOXIDáVEL, NA EXTREMIDADE SUPERIOR. ALTURA REGULáVEL, SENDO OBRIGATóRIO A ALTURA MáXIMA DA REGULAGEM 255CM X ALTURA MíNIMA 110CM.",
-    "quantidade": 9.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 1438.29,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "MESA DE MAYO, ESTRUTURA EM TUBO REDONDO (25MM DE DIâMETRO) CROMADO, COM ALTURA AJUSTáVEL, RODíZIOS COM 50MM DE DIâMETRO E BANDEJA EM AçO INOX (48X33 CM), TODA EM INOX. DIMENSõES: C- 0,68 / L - 0,47 / A - 0,85 A 1,20",
-    "quantidade": 12.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 3519.96,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 42622.21,
-  "itens_principais": 18,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001056/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospitalar (INSTRUMENTAIS, MÁSCARAS E FISIO), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o Hospital Geral de Bonsucesso, Filial do GRUPO HOSPITALAR CONCEIÇÃO S.A., conforme especificações e condições constantes deste edital e seus anexos.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-11T13:00:00",
-  "encerramento": "2026-11-30T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1056",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1103723",
-  "total_itens": 28,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 30997\nEspecificação: ELETRODO TIPO ALCA DE RESSECCAO CORTANTE, BIPOLAR, AUTOCLAVAVEL, COMPATIVEL C/ELEMENTO DE TRABALHO REF.27040EB P/ELETROCAUTERIO AUTOCON II 400 KARL STORZ - \nUnidade: UNIDADE",
-    "quantidade": 132.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "foco e mesa cirúrgica"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 30996\nEspecificação: ELETRODO TIPO BOLA, BIPOLAR, AUTOCLAVAVEL, COMPATIVEL COM ELEMENTO DE TRABALHO REF.27040EB P/ELETROCAUTERIO AUTOCON II 400 KARL STORZ - \nUnidade: UNIDADE",
-    "quantidade": 216.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "foco e mesa cirúrgica"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 3933\nEspecificação: ESTETOSCOPIO P/NEONATOLOGIA  - \nUnidade: UNIDADE",
-    "quantidade": 36.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 10804\nEspecificação: LAMINA P/LARINGOSCOPIO CURVA N.0 - MEDIDAS EXTERNAS 6 A 7cm,EM ACO INOX C/ACABAMENTO FOSCO E EXTREMIDADES EM FORMATO ARREDONDADO,ENCAIXE DE PADRAO INTERNACIONAL - \nUnidade: UNIDADE",
-    "quantidade": 72.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 3828\nEspecificação: LAMINA P/LARINGOSCOPIO CURVA N.1 - MEDIDAS EXTERNAS 7 A 8cm,EM ACO INOX C/ACABAMENTO FOSCO E EXTREMIDADES EM FORMATO ARREDONDADO,ENCAIXE DE PADRAO INTERNACIONAL - \nUnidade: UNIDADE",
-    "quantidade": 72.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 38551\nEspecificação: MACRONEBULIZADOR C/ SAIDA P/ OXIGENIO E CAPACIDADE DE 500ML, C/ COPO EM POLICARBONATO DE ALTA RESISTÊNCIA TRANSLUCIDO E GRADUADO, TAMPA EM POLIAMIDA, TUBO INTERNO EM SILICONE - \nUnidade: UNIDADE",
-    "quantidade": 72.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 27747\nEspecificação: TAPETE DE SILICONE VAZADO C/SUPERFICIE CILIADA, P/ACONDICIONAMENTO DE INSTRUMENTAIS EM BANDEJAS, MED.APROX.45x30cm, ESTERILIZAVEL EM AUTOCLAVE A VAPOR, REUTILIZAVEL - \nUnidade: UNIDADE",
-    "quantidade": 48.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 7,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001060/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente Pregão Eletrônico tem por objeto Material Imobilizado (Oxímetros portáteis de mão e de mesa adulto/pediátrico/neonatal, Mesa para instrumental), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e suas Filiais, conforme especificações e condições constantes deste edital e seus anexos.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-13T12:00:00",
-  "encerramento": "2026-11-30T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1060",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1103833",
-  "total_itens": 5,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 9001\nEspecificação: OXÍMETRO PORTÁTIL DE MÃO USO ADULTO [PI] [Bio 1123.06]\nUnidade: UNIDADE",
-    "quantidade": 15.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 9002\nEspecificação: OXÍMETRO DE MESA USO ADULTO/PEDIÁTRICO e NEONATAL [PI] [Bio 1103.06]\nUnidade: UNIDADE",
-    "quantidade": 10.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 9003\nEspecificação: OXÍMETRO PORTÁTIL DE MÃO USO ADULTO/PEDIÁTRICO e NEONATAL\n[PI] [Bio 1102.07]\nUnidade: UNIDADE",
-    "quantidade": 15.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 9004\nEspecificação: OXÍMETRO PORTÁTIL DE MÃO USO PED e NEO [PI] [Bio 1121.06]\nUnidade: UNIDADE",
-    "quantidade": 10.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 4,
-  "exclusiva_me": false
- },
- {
-  "id": "92963560000160-1-001466/2026",
-  "orgao": "MUNICIPIO DE PORTO ALEGRE",
-  "unidade": "DLC - Diretoria de Licitações e Contratos",
-  "cidade": "Porto Alegre",
-  "objeto": "[Portal de Compras Públicas] - Aquisição de equipamentos hospitalares - bomba elétrica de extração de leite humano, incubadora neonatal e monitores multiparamétricos e de pressão, para a Administração Pública Municipal.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 171237.11,
-  "abertura": "2026-11-12T18:00:00",
-  "encerramento": "2026-11-30T09:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92963560000160/2026/1466",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Porto-Alegre-206/PE-415-2026-2026-524721",
-  "total_itens": 5,
-  "itens_da_linha": [
-   {
-    "descricao": "Monitor de pressao nao invasiva e oximetria, cfe.esp.anexa",
-    "quantidade": 3.0,
-    "unidade": "Unidade",
-    "valor_total": 55907.31,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Monitor multiparametrico com capnografia, cfe.esp.anexa",
-    "quantidade": 1.0,
-    "unidade": "Unidade",
-    "valor_total": 20404.23,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 76311.54,
-  "itens_principais": 2,
-  "exclusiva_me": false
- },
- {
-  "id": "15126437000305-1-004740/2026",
-  "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-  "unidade": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS",
-  "cidade": "Pelotas",
-  "objeto": "Registro de Preços para a Aquisição de Enxoval Hospitalar",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-17T08:00:00",
-  "encerramento": "2026-11-30T10:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/4740",
-  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590105001342026",
-  "total_itens": 72,
-  "itens_da_linha": [
-   {
-    "descricao": "Capa Capa, Tipo:Solteiro, Material:Napa, Comprimento:1,88 CM, Largura:0,78 CM, Altura:18 CM, Características Adicionais:Impermeável, Com Zíper Lateral, Cor:Azul, Aplicação:Colchão Capa protetora impermeável com zíper para colchão de maca hospitalar; Material: bagum, courvin, corino ou napa; Cor: azul escuro; Dimensões: comprimento 1,88m, altura base 7cm, largura 50cm",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "maca"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
   "id": "87599122000124-1-000227/2026",
   "orgao": "MUNICIPIO DE MARAU",
   "unidade": "PREFEITURA MUNICIPAL DE MARAU",
@@ -7720,6 +7095,70 @@
   "exclusiva_me": false
  },
  {
+  "id": "00394452000103-1-025432/2026",
+  "orgao": "COMANDO DO EXERCITO",
+  "unidade": "HOSPITAL MILITAR DE ÁREA DE PORTO ALEGRE",
+  "cidade": "Porto Alegre",
+  "objeto": "Registro de Preços para eventual aquisição de material médico-hospitalar para os Serviços de Cirurgia Vascular, Hemodinâmica, Radiologia Intervencionista e Neurorradiologia (Marcapassos).",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 15667189.75,
+  "abertura": "2026-11-30T08:00:00",
+  "encerramento": "2026-12-10T08:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/00394452000103/2026/25432",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16039905001952026",
+  "total_itens": 82,
+  "itens_da_linha": [
+   {
+    "descricao": "Seringa material: polipropileno, capacidade: 1, tipo bico: bico compatível c/ via enteral, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, esterilidade: estéril, uso único, apresentação: embalagem individual",
+    "quantidade": 50.0,
+    "unidade": "Unidade",
+    "valor_total": 2200.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cateter Periférico material cateter: polímero, aplicação: venoso, de linha média, comprimento: cerca de 20 a 25, componente adicional: c/ conjunto introdutor completo, componente 2: c/ sistema segurança segundo nr/32, pressão máxima: até cerca de 300, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 20.0,
+    "unidade": "Unidade",
+    "valor_total": 398000.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cateter Endovascular P/ Trombectomia Percutânea tipo: aspiração manual, material cateter: polímero, comprimento cateter: acima de 100 cm, componente: seringa, extensão e conectores, compatibilidade: c/ equipamento, apresentação: conjunto completo, esterilidade: estéril, uso único",
+    "quantidade": 20.0,
+    "unidade": "Unidade",
+    "valor_total": 600000.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Material Especial Neurocirurgia aplicação*: p/ compressão percutânea trigêmeo, componente 1: cateter balão p/ compressão em látex natural, componente 2: injetor p/ contraste radiológico, apresentação: conjunto introdutor completo, esterilidade: estéril, descartável",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 48000.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 1048200.0,
+  "itens_principais": 0,
+  "exclusiva_me": false
+ },
+ {
   "id": "87613048000153-1-000299/2026",
   "orgao": "MUNICIPIO DE GIRUA",
   "unidade": "MUNICIPIO DE GIRUA/RS",
@@ -8025,6 +7464,37 @@
   "valor_itens_da_linha": 139624.06,
   "itens_principais": 2,
   "exclusiva_me": false
+ },
+ {
+  "id": "87566188000118-1-000040/2026",
+  "orgao": "MUNICIPIO DE PEJUCARA",
+  "unidade": "Prefeitura Municipal de Pejuçara",
+  "cidade": "Pejuçara",
+  "objeto": "[Portal de Compras Públicas] - Registro de Preços, visando futuras aquisições de tiras reagentes para medição de glicemia capilar (HGT), compatíveis com o aparelho On Call Plus II, bem como de aparelhos medidores de glicemia compatíveis com as referidas tiras para atendimento das necessidades da Secretaria Municipal de Saúde.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 38716.0,
+  "abertura": "2026-11-30T13:30:00",
+  "encerramento": "2026-12-11T07:59:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/87566188000118/2026/40",
+  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Pejucara-2681/RPE-20-2026-2026-528746",
+  "total_itens": 2,
+  "itens_da_linha": [
+   {
+    "descricao": "TIRAS REAGENTES PARA DETERMINACAO DA GLICEMIA, CAIXAS COM 50 UNIDADES",
+    "quantidade": 700.0,
+    "unidade": "Caixa",
+    "valor_total": 33138.0,
+    "linhas": [
+     "glicosímetro e tiras"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   }
+  ],
+  "valor_itens_da_linha": 33138.0,
+  "itens_principais": 1,
+  "exclusiva_me": true
  },
  {
   "id": "88830609000139-1-000677/2026",
@@ -8706,6 +8176,136 @@
   "exclusiva_me": false
  },
  {
+  "id": "00394452000103-1-025449/2026",
+  "orgao": "COMANDO DO EXERCITO",
+  "unidade": "HOSPITAL DA GUARNICAO DE ALEGRETE/RS",
+  "cidade": "Alegrete",
+  "objeto": "O objeto da presente licitação é para eventual fornecimento de Materiais permanentes para o setor de enfermagem, bloco cirúrgico, seção de fisioterapia, laboratorio e odontologia, visando a atualização do parque tecnológico do hospital, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 1721180.7,
+  "abertura": "2026-11-30T08:00:00",
+  "encerramento": "2026-12-14T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/00394452000103/2026/25449",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16035905001122026",
+  "total_itens": 68,
+  "itens_da_linha": [
+   {
+    "descricao": "Cama Hospitalar modelo: elétrica, c/ balança integrada, tipo de acionamento: comando digital, capacidade de carga máxima: acima de 251 kg, material estrutura: base metálica, dimensão total (l x c): cerca de 100 x 210 cm, posicionamento: mínimo 3 posições, c/ fowler, trendelenburg e cpr, modelo de grade lateral: c/ grades retráteis, modelo de cabeceira / peseira: removível, modelo do pé da cama: ro",
+    "quantidade": 7.0,
+    "unidade": "Unidade",
+    "valor_total": 196437.5,
+    "linhas": [
+     "cama hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Pinça P/ Videocirurgia aplicação: dissecção, modelo 1: mixter, haste: haste isolada, dimensão: cerca de 5 mm x 30 cm, componente: manopla s/ cremalheira, características adicionais: giratória, esterilidade: esterilizável A descrição completa  do item esta no termo de referencia da licitação",
+    "quantidade": 1.0,
+    "unidade": "Unidade",
+    "valor_total": 10024.14,
+    "linhas": [
+     "torre de vídeo"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Monitor Multiparâmetro tipo: pré configurado/modular, parâmetros: ecg, pni, pi, spo2, temp, resp, dc, registros: mínimo 8 curvas simultâneas, tipo de tela: tela lcd cerca 15\", alta resolução, características adicionais: conectividade de rede, componentes: alarmes, acessórios: completo com cabos e sensores, uso: de neonatal a adulto A descrição detalhada do item esta no termo de referencia (TR) do ",
+    "quantidade": 5.0,
+    "unidade": "Unidade",
+    "valor_total": 60182.7,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Nebulizador tipo*: ultrassônico, modelo: de mesa, ajuste: com interruptor liga/desliga, material: compressor c/ gabinete plástico, componentes: c/ no mínimo: máscara, traqueia, componente 1: c/copos de medicação descartáveis A descrição detalhada do item esta no termo de referencia (TR) do  edital e conforme as regras editalícias vale o que esta escrito no TR.",
+    "quantidade": 4.0,
+    "unidade": "Unidade",
+    "valor_total": 2178.72,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Oxímetro Uso Médico tipo: mão, faixa medição saturação 1: 0 a 100%, faixa medição pulso 1: cerca  de 20 a 250, autonomia sistema 1: cerca 16, alimentação: pilha, acessórios: c/ sensor, características adicionais 1: c/ bolsa A descrição detalhada do item esta no termo de referencia (TR) do  edital e conforme as regras editalícias vale o que esta escrito no TR.",
+    "quantidade": 8.0,
+    "unidade": "Unidade",
+    "valor_total": 21266.4,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Laringoscópio tipo lâmpada: de fibra ótica, componentes: c/ 7 lâminas, componentes adicionais: c/cabo, material 2: em aço inoxidável, tamanho cabo: adulto e infantil, embalagem*: c/ estojo A descrição detalhada do item esta no termo de referencia (TR) do  edital e conforme as regras editalícias vale o que esta escrito no TR.",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 3078.0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Poltrona Reclinável material: pintura esmalte poliuretano alta resistência, componentes: coleta de sangue c/concha apoio removível,estofada, características adicionais: aciona por cilindro pneumático, acabamento: assento,encosto,pés e braços estofados, dimensões: normal 1x0,70,0,46m;reclinada 1,56x0,70x0,46m, estrutura: leito tubo quadrado 25x25mm,base tb redondos 32mm A descrição detalhada do ite",
+    "quantidade": 5.0,
+    "unidade": "Unidade",
+    "valor_total": 23108.05,
+    "linhas": [
+     "poltrona"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Mesa De Mayo material: estrutura tubular em aço inox, altura: altura regulável c/anel fixação no tubo da coluna, componentes: bandeja aço inox 50 x 40cm, outros componentes: 3 rodízios de 2\" A descrição detalhada do item esta no termo de referencia (TR) do  edital e conforme as regras editalícias vale o que esta escrito no TR.",
+    "quantidade": 13.0,
+    "unidade": "Unidade",
+    "valor_total": 5938.14,
+    "linhas": [
+     "mobiliário hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Autoclave Para Esterilização tipo: horizontal de bancada, funcionamento: gravitacional, agente: vapor saturado sob pressão, capacidade: até 25, abastecimento de água: manual, ciclos mínimos: teste e básicos, painel controle: c/ visor e ajuste digital, número de portas: 1 porta, componente: c/ dispositivos de segurança, registro do ciclo: c/ memória de dados A descrição detalhada do item está no te",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 11600.0,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Seladora Embalagem material: aço inoxidável, voltagem: 220, funcionamento: automático, aplicação: esterilização em autoclaves, velocidade: 10, potência: 220, características adicionais: controle eletrônico temperatura, largura  selagem A descrição detalhada do item está no termo de referência (TR) do  edital e conforme as regras editalícias vale o que está escrito no TR.",
+    "quantidade": 1.0,
+    "unidade": "Unidade",
+    "valor_total": 1000.0,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 334813.65,
+  "itens_principais": 10,
+  "exclusiva_me": false
+ },
+ {
   "id": "92787118000120-1-001099/2026",
   "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
   "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
@@ -8831,6 +8431,169 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 5,
+  "exclusiva_me": false
+ },
+ {
+  "id": "00394452000103-1-025455/2026",
+  "orgao": "COMANDO DO EXERCITO",
+  "unidade": "HOSPITAL DE GUARNICAO DE SANTIAGO",
+  "cidade": "Santiago",
+  "objeto": "Aquisição de material permanente para a Guarnição de Santiago-RS",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 1657325.14,
+  "abertura": "2026-12-02T08:00:00",
+  "encerramento": "2026-12-14T09:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/00394452000103/2026/25455",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16042305000292026",
+  "total_itens": 97,
+  "itens_da_linha": [
+   {
+    "descricao": "Poltrona Reclinável cor: azul, componentes: assento,encosto,apoio braços e pés articulados, características adicionais: apoio p/ pés acoplado a poltrona, acabamento: estofado de espuma revestido em courvin, largura: 74, profundidade: 74, estrutura: tubular, aplicação: hospitalar, modelo: encosto e braço regulável",
+    "quantidade": 12.0,
+    "unidade": "Unidade",
+    "valor_total": 24000.0,
+    "linhas": [
+     "poltrona"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Bisturi Elétrico modelo: radiofrequência, modo de operação monopolar: monopolar, potência máxima corte monopolar: de 100 a 150, tipo de coagulação: coagulação e spray, tipo de corte: corte puro e no mínimo 3 mistos, modo de operação: bipolar, micro e macro, opcionais: ajuste mecânico, outros componentes: alarme",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 52500.0,
+    "linhas": [
+     "foco e mesa cirúrgica"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Otoscópio tipo: clínico, modelo: portátil, características adicionais: led, zoom óptico: lente giratória, aumento em até 3 vezes, tipo conector: conexão para otoscopia pneumática, alimentação: compatível c/ transformador de parede",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 2200.0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Carro De Emergência Hospitalar estrutura: chapas de aço inoxidável, gavetas: 04 gavetas, sendo a 1ª com divisão, suporte: suporte para monitor, base giratória, rodízios: com rodízios, características adicionais 01: suporte soro e cilindro de o2, acessórios: tábua de massagem cardíaca, acessórios 01: extensão elétrica, mínimo 5 metros e até 7 plugs, acessórios 02: trava de gavetas com lacre",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 11800.0,
+    "linhas": [
+     "carro de emergência"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Mesa Auxiliar Hospitalar material estrutura: aço inoxidável, material tampo: tampo e prateleira aço inoxidável, comprimento tampo: 80, largura tampo: 40, altura: 80, características adicionais: pés com rodízios",
+    "quantidade": 5.0,
+    "unidade": "Unidade",
+    "valor_total": 2850.0,
+    "linhas": [
+     "mobiliário hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Biombo Hospitalar material: aço inoxidável, tipo: sanfonado, móvel, altura: cerca de 1,80, comprimento: comprimento 1,80 aproximadamente, aberto, tipo de rodízio: rodízios c/ freios, características adicionais: divisórias em pvc",
+    "quantidade": 3.0,
+    "unidade": "Unidade",
+    "valor_total": 5400.0,
+    "linhas": [
+     "mobiliário hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Maca De Resgate material: polietileno, tipo: ambulância, tamanho: adulto, largura: cerca de 0,60, altura: cerca de 0,80, capacidade de carga: até 150, componentes 01: cinto imobilizador para cabeça, características adicionais: sistema retrátil, características adicionais 01: cabeceira regulável por cremalheira, acabamento rodas: roda termoplástica, rodas: 4 rodízios de 6\", freio nos 4 rodízios",
+    "quantidade": 3.0,
+    "unidade": "Unidade",
+    "valor_total": 4800.0,
+    "linhas": [
+     "maca"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Mesa De Mayo material: estrutura tubular em aço inox, altura: altura regulável, componentes: bandeja aço inox mínimo de 46 x 30cm, outros componentes: 3 rodízios",
+    "quantidade": 3.0,
+    "unidade": "Unidade",
+    "valor_total": 1652.64,
+    "linhas": [
+     "mobiliário hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Esfigmomanômetro ajuste: digital, tipo*: de braço, faixa de operação: até 300, material braçadeira: braçadeira em nylon, tipo fecho: fecho em velcro, tamanho: adulto",
+    "quantidade": 8.0,
+    "unidade": "Unidade",
+    "valor_total": 1920.0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Negatoscópio material estrutura: chapa aço, acabamento superficial estrutura: tratamento antiferruginoso, material visor: acrílico, comprimento: cerca de 50, largura: cerca de 40, tensão alimentação: 110 ou 220, aplicação: c/ 1 corpo p/ fixação em parede, características adicionais: prendedor radiografia no corpo,tecla liga/desliga",
+    "quantidade": 5.0,
+    "unidade": "Unidade",
+    "valor_total": 4000.0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Oxímetro Uso Médico tipo: dedo, faixa medição saturação 1: 0 a 100%, faixa medição pulso 1: cerca  de 20 a 250, autonomia sistema 1: cerca 24, alimentação: pilha, acessórios: c/ sensor",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 385.02,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Monitor Multiparâmetro tipo: pré configurado, parâmetros: ecg, pni, 2 pi, spo2, temp, resp, dc, registros: 2 canais, tipo de tela: tela lcd 12\", alta resolução, características adicionais 01: ecg mínimo 7 derivações, componentes: alarmes, módulos: espectrofotometria/plestismografia, acessórios: completo com cabos e sensores",
+    "quantidade": 1.0,
+    "unidade": "Unidade",
+    "valor_total": 7200.0,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Suporte Para Soro material: aço inoxidável, acabamento da estrutura: esmaltado, tipo: portátil e regulável, rodízios: sem rodízios, pés: com 4 pés em ferro fundido, ganchos: ganchos término em x, características adicionais: capa protetora para os pés",
+    "quantidade": 7.0,
+    "unidade": "Unidade",
+    "valor_total": 2235.73,
+    "linhas": [
+     "mobiliário hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 120943.39,
+  "itens_principais": 13,
   "exclusiva_me": false
  },
  {
