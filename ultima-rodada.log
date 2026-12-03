@@ -1,2 +1,77 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/46875856327 (schedule)
-02/12 08:54:50  Vigia: não consegui ler as marcas (o site está fora do ar ou a função das marcas ainda não foi publicada).
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/47104978637 (schedule)
+03/12 09:22:40  Rodada diária começou (15 pesquisas por lista; fila com sites ?, equipamentos ?)
+03/12 09:22:40  == Licitações abertas (PNCP)
+03/12 09:37:40     15 min sem escrever nada: parei esta etapa
+03/12 09:37:40  == Google Maps: clínicas para equipamentos
+03/12 09:37:40     15 pesquisas nesta rodada (0 ainda nunca feitas).
+03/12 09:38:02     [1/15] casa de repouso · Jardim Lindóia, Porto Alegre: 48 resultados, 1 novos
+03/12 09:38:12     [2/15] clínica de estética · Jardim Lindóia, Porto Alegre: 6 resultados, 0 novos
+03/12 09:38:12        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 6}. Cartão de exemplo: 'Dra. Juliana Pereira Dra. Juliana Pereira 5,0(10) Centro de saúde e beleza · prédio comercial shopping Lindóia - Av. Assis Brasil, 3532 - sala 1016 Aberto · Fecha 19:00 · +55 51 99802-8204 \ue80b Website \ue52e Rotas'
+03/12 09:38:22     [3/15] hospital veterinário · Jardim São Pedro, Porto Alegre: 5 resultados, 0 novos
+03/12 09:38:22        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 5}. Cartão de exemplo: 'Hospital Veterinário Pet Support - Zona Norte Hospital Veterinário Pet Support - Zona Norte 4,5(1.530) Hospital Veterinário · \ue934 · Av. Plínio Brasil Milano, 1135 Aberto 24 horas · +55 51 3023-7111 \ue80b Website \ue52e Rotas'
+03/12 09:38:47     [4/15] clínica veterinária · Jardim São Pedro, Porto Alegre: 60 resultados, 0 novos
+03/12 09:38:47        nenhum lead novo. Descartados: {'sem telefone': 3, 'fechados': 0, 'já conhecidos': 57}. Cartão de exemplo: 'Bichomania Clínica Veterinária 24hs Bichomania Clínica Veterinária 24hs 4,6(1.029) Veterinário · \ue934 · R. Dom Pedro II, 1241 Aberto 24 horas · +55 51 3342-0828 \ue80b Website \ue52e Rotas'
+03/12 09:38:56     [5/15] casa de repouso · Jardim São Pedro, Porto Alegre: 6 resultados, 0 novos
+03/12 09:38:56        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 5}. Cartão de exemplo: 'Residence Lar Casa de Repouso Residence Lar Casa de Repouso 5,0(26) Casa de repouso para idosos · \ue934 · R. da Várzea, 522 +55 51 99841-8999 \ue80b Website \ue52e Rotas'
+03/12 09:39:05     [6/15] clínica de estética · Jardim São Pedro, Porto Alegre: 11 resultados, 1 novos
+03/12 09:39:14     [7/15] hospital veterinário · Vila Ipiranga, Porto Alegre: 3 resultados, 0 novos
+03/12 09:39:14        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 3}. Cartão de exemplo: 'Hospital Veterinário Sonho Meu Hospital Veterinário Sonho Meu 4,6(495) Veterinário · \ue934 · Av. do Forte, 1256 Aberto 24 horas · +55 51 4066-8989 \ue80b Website \ue52e Rotas'
+03/12 09:39:26     [8/15] clínica veterinária · Vila Ipiranga, Porto Alegre: 17 resultados, 1 novos
+03/12 09:39:46     [9/15] casa de repouso · Vila Ipiranga, Porto Alegre: 38 resultados, 1 novos
+03/12 09:39:57     [10/15] clínica de estética · Vila Ipiranga, Porto Alegre: 10 resultados, 1 novos
+03/12 09:40:07     [11/15] hospital veterinário · Cristo Redentor, Porto Alegre: 11 resultados, 0 novos
+03/12 09:40:07        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 10}. Cartão de exemplo: 'Hospital Veterinário Pet Support - Zona Norte Hospital Veterinário Pet Support - Zona Norte 4,5(1.530) Hospital Veterinário · \ue934 · Av. Plínio Brasil Milano, 1135 Aberto 24 horas · +55 51 3023-7111 \ue80b Website \ue52e Rotas'
+03/12 09:40:17     [12/15] clínica veterinária · Cristo Redentor, Porto Alegre: 2 resultados, 0 novos
+03/12 09:40:17        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 1}. Cartão de exemplo: 'Hobby Clínica e Pet Shop Hobby Clínica e Pet Shop 4,6(100) Pet Shop · \ue934 · Av. Assis Brasil, 3217 Aberto · Fecha 18:30 · +55 51 3342-5522 \ue52e Rotas'
+03/12 09:40:25     [13/15] casa de repouso · Cristo Redentor, Porto Alegre: 13 resultados, 1 novos
+03/12 09:40:37     [14/15] clínica de estética · Cristo Redentor, Porto Alegre: 8 resultados, 1 novos
+03/12 09:40:49     [15/15] hospital veterinário · Jardim Itu, Porto Alegre: 3 resultados, 0 novos
+03/12 09:40:49        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 2}. Cartão de exemplo: 'Clinica Veterinaria Vida e Saude Animal Clinica Veterinaria Vida e Saude Animal 4,5(1.148) Veterinário · \ue934 · R. Aurélio Réis, 13 Aberto · Fecha 17:00 · +55 51 3207-4362 \ue80b Website \ue52e Rotas'
+03/12 09:40:58     ok em 3.3 min
+03/12 09:40:58  == Google Maps: empresas para sites
+03/12 09:40:58     15 pesquisas nesta rodada (3 ainda nunca feitas).
+03/12 09:41:42     [1/15] psicólogo · Centro, Guaíba: 40 resultados, 7 com site no ar, 3 leads
+03/12 09:41:55     [2/15] arquiteto · Centro, Guaíba: 12 resultados, 1 com site no ar, 0 leads
+03/12 09:41:55        nenhum lead novo. Descartados: {'sem telefone': 2, 'menos de 5 avaliações': 10, 'fechados': 0, 'já conhecidos': 1}. Cartão de exemplo: 'Yasmim Pinzon Arquitetura Yasmim Pinzon Arquitetura 5,0(2) Arquiteto · R. São José, 191 Aberto · Fecha 18:00 · +55 51 99516-2284 \ue80b Website \ue52e Rotas'
+03/12 09:42:30     [3/15] estética automotiva · Centro, Guaíba: 40 resultados, 1 com site no ar, 3 leads
+03/12 09:43:55     [4/15] escritório de advocacia · Porto Alegre: 40 resultados, 25 com site no ar, 0 leads
+03/12 09:43:55        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 0, 'fechados': 0, 'já conhecidos': 6}. Cartão de exemplo: 'König e Pimentel Advocacia - Advogado Porto Alegre König e Pimentel Advocacia - Advogado Porto Alegre 5,0(429) Advogado · Rua: Uruguai, 287 - 4° andar Aberto 24 horas · +55 51 99283-2526 \ue80b Website \ue52e Rotas'
+03/12 09:44:56     [5/15] escritório de contabilidade · Porto Alegre: 40 resultados, 28 com site no ar, 0 leads
+03/12 09:44:56        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 0, 'fechados': 0, 'já conhecidos': 7}. Cartão de exemplo: 'Moresco - Contabilidade em Porto Alegre Moresco - Contabilidade em Porto Alegre 4,9(296) Assessoria contábil · \ue934 · R. Veríssimo Rosa, 45 Aberto · Fecha 18:00 · +55 51 3384-1344 \ue80b Website \ue52e Rotas'
+03/12 09:47:05     [6/15] clínica de estética · Porto Alegre: 32 resultados, 19 com site no ar, 0 leads
+03/12 09:47:05        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 0, 'fechados': 0, 'já conhecidos': 10}. Cartão de exemplo: 'Perfeccionare Clínica de Estética Perfeccionare Clínica de Estética 5,0(510) Centro de saúde e beleza · Av. Dr. Nilo Peçanha, 2825 - Sl 1703 Aberto · Fecha 20:00 · +55 51 99663-7889'
+03/12 09:48:16     [7/15] fisioterapia · Porto Alegre: 40 resultados, 19 com site no ar, 2 leads
+03/12 09:49:07     [8/15] psicólogo · Porto Alegre: 40 resultados, 23 com site no ar, 0 leads
+03/12 09:49:07        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 1, 'fechados': 0, 'já conhecidos': 12}. Cartão de exemplo: 'Psicóloga Danielly Brandt Patrocinado \ue5d4 Psicóloga Danielly Brandt 5,0(1) Psicólogo · 1184 Avenida Getúlio Vargas Aberto · Fecha 21:00 · (51) 99672-5418 \ue80b Website \ue52e Rotas Entre Em Contato Terapia Cognitivo-Comportamental.'
+03/12 09:50:17     [9/15] arquiteto · Porto Alegre: 40 resultados, 28 com site no ar, 1 leads
+03/12 09:50:42     [10/15] estética automotiva · Porto Alegre: 40 resultados, 6 com site no ar, 0 leads
+03/12 09:50:42        nenhum lead novo. Descartados: {'sem telefone': 4, 'menos de 5 avaliações': 0, 'fechados': 0, 'já conhecidos': 29}. Cartão de exemplo: 'AK Estética Automotiva AK Estética Automotiva 5,0(77) Lava-rápido · Est. Cristiano Kraemer, 151 Aberto · Fecha 19:00 · +55 51 99571-0928 \ue80b Website \ue52e Rotas'
+03/12 09:54:35     [11/15] móveis planejados · Porto Alegre: 32 resultados, 24 com site no ar, 5 leads
+03/12 09:56:42     [12/15] energia solar · Porto Alegre: 40 resultados, 25 com site no ar, 4 leads
+03/12 09:58:21     [13/15] dedetizadora · Porto Alegre: 40 resultados, 28 com site no ar, 1 leads
+03/12 09:59:47     [14/15] escritório de advocacia · Zona Norte, Porto Alegre: 40 resultados, 21 com site no ar, 1 leads
+03/12 10:00:22     [15/15] escritório de contabilidade · Zona Norte, Porto Alegre: 17 resultados, 6 com site no ar, 0 leads
+03/12 10:00:22        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 5, 'fechados': 0, 'já conhecidos': 6}. Cartão de exemplo: 'Zona Norte Contabilidade Zona Norte Contabilidade 5,0(1) Assessoria contábil · Próximo à Alvorada - Av. Baltazar de Oliveira Garcia, 4860 salas 201 e 202 Bairro Rubem Berta Aberto · Fecha 12:00 · Reabre às 13:30 · +55 51'
+03/12 10:00:32     ok em 19.6 min
+03/12 10:00:32  == Página de equipamentos
+03/12 10:00:32     0 compras abertas · 2211 empresas (419 quentes, 1457 celulares) · 50 hospitais
+03/12 10:00:32     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-03.html
+03/12 10:00:32     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+03/12 10:00:32     ok em 0.0 min
+03/12 10:00:32  == Página de sites
+03/12 10:00:32     Traceback (most recent call last):
+03/12 10:00:32       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 195, in <module>
+03/12 10:00:32         main()
+03/12 10:00:32       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 179, in main
+03/12 10:00:32         lista = leads(registros)
+03/12 10:00:32                 ^^^^^^^^^^^^^^^^
+03/12 10:00:32       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 163, in leads
+03/12 10:00:32         l["pontos"], l["a_favor"], l["atencao"] = pontuar(l)
+03/12 10:00:32                                                   ^^^^^^^^^^
+03/12 10:00:32       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 112, in pontuar
+03/12 10:00:32         respostas = sum(1 for r in l.get("reviews", []) if r.get("resposta"))
+03/12 10:00:32                                    ^^^^^^^^^^^^^^^^^^^^
+03/12 10:00:32     TypeError: 'NoneType' object is not iterable
+03/12 10:00:32     terminou com erro em 0.0 min
+03/12 10:00:32  Sem publicar (--sem-publicar).
+03/12 10:00:32  Rodada diária terminou
