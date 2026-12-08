@@ -1,2 +1,75 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/47737644322 (schedule)
-06/12 23:44:56  Vigia: não consegui ler as marcas (o site está fora do ar ou a função das marcas ainda não foi publicada).
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/47946607262 (schedule)
+07/12 20:40:28  Rodada diária começou (15 pesquisas por lista; fila com sites ?, equipamentos ?)
+07/12 20:40:28  == Licitações abertas (PNCP)
+07/12 20:55:28     15 min sem escrever nada: parei esta etapa
+07/12 20:55:28  == Google Maps: clínicas para equipamentos
+07/12 20:55:28     15 pesquisas nesta rodada (0 ainda nunca feitas).
+07/12 20:56:17     [1/15] casa de repouso · Menino Deus, Porto Alegre: 0 resultados, 0 novos
+07/12 20:56:27     [2/15] clínica de estética · Menino Deus, Porto Alegre: 17 resultados, 0 novos
+07/12 20:56:27        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 16}. Cartão de exemplo: 'Estética Stillo Estética Stillo 4,7(92) Centro de saúde e beleza · \ue934 · Av. Getúlio Vargas, 1415 Fechado · Abre ter. às 09:00 · +55 51 98273-3732'
+07/12 20:56:49     [3/15] hospital veterinário · Praia de Belas, Porto Alegre: 60 resultados, 1 novos
+07/12 20:57:14     [4/15] clínica veterinária · Praia de Belas, Porto Alegre: 0 resultados, 0 novos
+07/12 20:57:39     [5/15] casa de repouso · Praia de Belas, Porto Alegre: 58 resultados, 1 novos
+07/12 20:57:52     [6/15] clínica de estética · Praia de Belas, Porto Alegre: 15 resultados, 3 novos
+07/12 20:58:03     [7/15] hospital veterinário · Medianeira, Porto Alegre: 2 resultados, 0 novos
+07/12 20:58:03        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 2}. Cartão de exemplo: 'Hospital Veterinário Molecão Hospital Veterinário Molecão 4,0(283) Hospital Veterinário · \ue934 · Av. Prof. Oscar Pereira, 1412 Aberto 24 horas · +55 51 99223-8015 \ue80b Website \ue52e Rotas'
+07/12 20:58:16     [8/15] clínica veterinária · Medianeira, Porto Alegre: 20 resultados, 0 novos
+07/12 20:58:16        nenhum lead novo. Descartados: {'sem telefone': 2, 'fechados': 0, 'já conhecidos': 18}. Cartão de exemplo: 'Hospital Veterinário Molecão Hospital Veterinário Molecão 4,0(283) Hospital Veterinário · \ue934 · Av. Prof. Oscar Pereira, 1412 Aberto 24 horas · +55 51 99223-8015 \ue80b Website \ue52e Rotas'
+07/12 20:58:40     [9/15] casa de repouso · Medianeira, Porto Alegre: 60 resultados, 1 novos
+07/12 20:59:05     [10/15] clínica de estética · Medianeira, Porto Alegre: 46 resultados, 3 novos
+07/12 20:59:15     [11/15] hospital veterinário · Glória, Porto Alegre: 9 resultados, 0 novos
+07/12 20:59:15        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 8}. Cartão de exemplo: 'Criebem Veterinários Criebem Veterinários 4,3(449) Veterinário · \ue934 · Av. Prof. Oscar Pereira, 3366 Aberto 24 horas · +55 51 3336-3132 \ue80b Website \ue52e Rotas'
+07/12 20:59:26     [12/15] clínica veterinária · Glória, Porto Alegre: 16 resultados, 0 novos
+07/12 20:59:26        nenhum lead novo. Descartados: {'sem telefone': 4, 'fechados': 0, 'já conhecidos': 12}. Cartão de exemplo: 'Criebem Veterinários Criebem Veterinários 4,3(449) Veterinário · \ue934 · Av. Prof. Oscar Pereira, 3366 Aberto 24 horas · +55 51 3336-3132 \ue80b Website \ue52e Rotas'
+07/12 20:59:35     [13/15] casa de repouso · Glória, Porto Alegre: 11 resultados, 1 novos
+07/12 20:59:46     [14/15] clínica de estética · Glória, Porto Alegre: 17 resultados, 1 novos
+07/12 21:00:09     [15/15] hospital veterinário · Teresópolis, Porto Alegre: 60 resultados, 0 novos
+07/12 21:00:09        nenhum lead novo. Descartados: {'sem telefone': 5, 'fechados': 0, 'já conhecidos': 55}. Cartão de exemplo: 'Hospital Veterinário Pet Support - Zona Sul Hospital Veterinário Pet Support - Zona Sul 4,5(868) Hospital Veterinário · \ue934 · R. Dr. Campos Velho, 1366 Aberto 24 horas · +55 51 3023-7111 \ue80b Website \ue52e Rotas'
+07/12 21:00:19     ok em 4.8 min
+07/12 21:00:19  == Google Maps: empresas para sites
+07/12 21:00:19     15 pesquisas nesta rodada (0 ainda nunca feitas).
+07/12 21:00:29     [1/15] fisioterapia · Centro Histórico, Porto Alegre: 14 resultados, 4 com site no ar, 0 leads
+07/12 21:00:29        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 1, 'fechados': 0, 'já conhecidos': 9}. Cartão de exemplo: 'MedFisio | Clinica de Reabilitação e Fisioterapia MedFisio | Clinica de Reabilitação e Fisioterapia 4,8(69) Clínica de Fisioterapia · \ue934 · R. dos Andradas, 1781 - Sala 904 Fechado · Abre ter. às 08:00 · +55 51 99777-6618 '
+07/12 21:01:16     [2/15] psicólogo · Centro Histórico, Porto Alegre: 40 resultados, 12 com site no ar, 3 leads
+07/12 21:02:06     [3/15] arquiteto · Centro Histórico, Porto Alegre: 40 resultados, 19 com site no ar, 0 leads
+07/12 21:02:06        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 10, 'fechados': 0, 'já conhecidos': 11}. Cartão de exemplo: 'At Arquitetura At Arquitetura 5,0(6) Arquiteto · \ue934 · Av. Borges de Medeiros, 1224 +55 51 3325-0033 \ue80b Website \ue52e Rotas'
+07/12 21:02:30     [4/15] estética automotiva · Centro Histórico, Porto Alegre: 40 resultados, 5 com site no ar, 0 leads
+07/12 21:02:30        nenhum lead novo. Descartados: {'sem telefone': 5, 'menos de 5 avaliações': 5, 'fechados': 0, 'já conhecidos': 27}. Cartão de exemplo: 'Ecolav Estética Automotiva Ecolav Estética Automotiva 5,0(25) Lava-rápido · Av. Osvaldo Aranha, 80 - 9 andar Fechado · Abre ter. às 08:00 · +55 51 99979-5615 \ue80b Website \ue52e Rotas'
+07/12 21:03:47     [5/15] móveis planejados · Viamão: 40 resultados, 7 com site no ar, 10 leads
+07/12 21:04:09     [6/15] energia solar · Viamão: 17 resultados, 5 com site no ar, 0 leads
+07/12 21:04:09        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 10, 'fechados': 0, 'já conhecidos': 2}. Cartão de exemplo: 'BS Energia Solar BS Energia Solar 4,8(102) Fornecedor de equipamentos a energia solar · \ue934 · Rod. Tapir Rocha, Av. Sen. Salgado Filho, 8563 Fechado · Abre ter. às 08:30 · +55 51 2042-0555 \ue80b Website \ue52e Rotas'
+07/12 21:04:34     [7/15] dedetizadora · Viamão: 0 resultados, 0 com site no ar, 0 leads
+07/12 21:05:32     [8/15] escritório de advocacia · Cidade Baixa, Porto Alegre: 40 resultados, 17 com site no ar, 3 leads
+07/12 21:05:53     [9/15] escritório de contabilidade · Cidade Baixa, Porto Alegre: 10 resultados, 3 com site no ar, 0 leads
+07/12 21:05:53        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 5, 'fechados': 0, 'já conhecidos': 2}. Cartão de exemplo: 'Escritório de Contabilidade Escritório de Contabilidade 5,0(2) Assessoria contábil · R. Gen. Lima e Silva, 945 Fechado · Abre ter. às 08:00 · +55 51 3286-3108 \ue52e Rotas'
+07/12 21:06:06     [10/15] clínica de estética · Cidade Baixa, Porto Alegre: 8 resultados, 0 com site no ar, 0 leads
+07/12 21:06:06        nenhum lead novo. Descartados: {'sem telefone': 8, 'menos de 5 avaliações': 0, 'fechados': 0, 'já conhecidos': 3}. Cartão de exemplo: 'Clinica Estética Avançada - ReviClin Clinica Estética Avançada - ReviClin 5,0(39) Centro de saúde e beleza · R. Gen. Lima e Silva, 578 - Sl 303 Artsy Fechado · Abre ter. às 09:00'
+07/12 21:06:47     [11/15] fisioterapia · Cidade Baixa, Porto Alegre: 40 resultados, 14 com site no ar, 1 leads
+07/12 21:07:21     [12/15] psicólogo · Cidade Baixa, Porto Alegre: 40 resultados, 7 com site no ar, 1 leads
+07/12 21:07:48     [13/15] arquiteto · Cidade Baixa, Porto Alegre: 40 resultados, 11 com site no ar, 0 leads
+07/12 21:07:48        nenhum lead novo. Descartados: {'sem telefone': 4, 'menos de 5 avaliações': 12, 'fechados': 0, 'já conhecidos': 16}. Cartão de exemplo: 'Arquiteta Aclaene de Mello Arquiteta Aclaene de Mello 4,9(54) Arquiteto · Condominio Edificio Spot, R. Gen. Lima e Silva, 757 Fechado · Abre ter. às 08:00 · +55 51 99969-2429 \ue80b Website \ue52e Rotas'
+07/12 21:08:13     [14/15] estética automotiva · Cidade Baixa, Porto Alegre: 40 resultados, 3 com site no ar, 1 leads
+07/12 21:09:25     [15/15] móveis planejados · Cachoeirinha: 32 resultados, 7 com site no ar, 3 leads
+07/12 21:09:34     ok em 9.3 min
+07/12 21:09:34  == Página de equipamentos
+07/12 21:09:34     0 compras abertas · 2251 empresas (425 quentes, 1487 celulares) · 50 hospitais
+07/12 21:09:34     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-07.html
+07/12 21:09:34     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+07/12 21:09:34     ok em 0.0 min
+07/12 21:09:34  == Página de sites
+07/12 21:09:34     Traceback (most recent call last):
+07/12 21:09:34       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 195, in <module>
+07/12 21:09:34         main()
+07/12 21:09:34       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 179, in main
+07/12 21:09:34         lista = leads(registros)
+07/12 21:09:34                 ^^^^^^^^^^^^^^^^
+07/12 21:09:34       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 163, in leads
+07/12 21:09:34         l["pontos"], l["a_favor"], l["atencao"] = pontuar(l)
+07/12 21:09:34                                                   ^^^^^^^^^^
+07/12 21:09:34       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 112, in pontuar
+07/12 21:09:34         respostas = sum(1 for r in l.get("reviews", []) if r.get("resposta"))
+07/12 21:09:34                                    ^^^^^^^^^^^^^^^^^^^^
+07/12 21:09:34     TypeError: 'NoneType' object is not iterable
+07/12 21:09:34     terminou com erro em 0.0 min
+07/12 21:09:34  Sem publicar (--sem-publicar).
+07/12 21:09:34  Rodada diária terminou
