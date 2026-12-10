@@ -1,314 +1,5 @@
 [
  {
-  "id": "01273946000194-1-000164/2026",
-  "orgao": "FUNDACAO MUNICIPAL DE SAUDE DE SANTA ROSA",
-  "unidade": "Fundação Municipal de Saúde de Santa Rosa",
-  "cidade": "Santa Rosa",
-  "objeto": "[Portal de Compras Públicas] - Aquisição de Material Odontológico",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 105137.72,
-  "abertura": "2026-11-23T15:00:00",
-  "encerramento": "2026-12-09T07:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/01273946000194/2026/164",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Fundacao-Municipal-de-Saude-de-Santa-Rosa-2843/RPE-25-2026-2026-527129",
-  "total_itens": 74,
-  "itens_da_linha": [
-   {
-    "descricao": "FMS - CIMENTO OXIDO DE ZINCO E EUGENOL TIPO II (PO E LiQUIDO) INDICADO PARA RESTAURACOES DE LONGA DURACAO COM COMPOSICAO REFORCADA A BASE DE OXIDO DE ZINCO E EUGENOL. REFORCADO POR POLiMEROS, ALTO VEDAMENTO MARGINAL, PRESA RAPIOH ALTA RESISTENCIA A COMPRESSAO E PROPRIEDADES SEDATIVAS. - KIT",
-    "quantidade": 28.0,
-    "unidade": "Kit",
-    "valor_total": 470.12,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FMS - SELANTE DE  FOSSULAS E FISSURAS FOTOPOLIMERIZAVEL MATIZADO COM APLICADOR EM SERINGA COM LIBERACAO DE FLuOR E COM 50% EM PESO DE CARGAS INORGANICAS - UNIDADE",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 332.6,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FMS - TAMBOR DE INOX PARA GAZE E ALGODAO COM TAMPA, TAMANHO 10X10CM / CAPACIDADE 780ML",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 1101.2,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 1903.92,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "89421259000110-1-000088/2026",
-  "orgao": "FUNDACAO HOSPITALAR SANTA TEREZINHA DE ERECHIM",
-  "unidade": "Fundação Hospitalar Santa Terezinha de Erechim",
-  "cidade": "Erechim",
-  "objeto": "[Portal de Compras Públicas] - A aquisição, pela Fundação Hospitalar Santa Terezinha de Erechim, de mobiliários, equipamentos e materiais permanentes para a Fundação Hospitalar Santa Terezinha de Erechim, conforme reaproveitamento de saldo do Convênio nº 754523/2010, firmado com o Ministério da Saúde, Contrato de Repasse 0349.083-73/2010, e conforme memorial descritivo e demais anexos deste edital, contemplando entrega, montagem e garantia.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 459624.44,
-  "abertura": "2026-11-27T08:33:00",
-  "encerramento": "2026-12-09T08:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/89421259000110/2026/88",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Fundacao-Hospitalar-Santa-Terezinha-de-Erechim-539/PE-49-2026-2026-528345",
-  "total_itens": 12,
-  "itens_da_linha": [
-   {
-    "descricao": "Biombo Hospitalar",
-    "quantidade": 6.0,
-    "unidade": "Unidade",
-    "valor_total": 11686.8,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Maca/mesa de exames clinicos",
-    "quantidade": 13.0,
-    "unidade": "Unidade",
-    "valor_total": 31744.05,
-    "linhas": [
-     "foco e mesa cirúrgica"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Balança antropométrica",
-    "quantidade": 6.0,
-    "unidade": "Unidade",
-    "valor_total": 10904.4,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 54335.25,
-  "itens_principais": 3,
-  "exclusiva_me": false
- },
- {
-  "id": "88254891000153-1-000306/2026",
-  "orgao": "MUNICIPIO DE DOIS IRMAOS",
-  "unidade": "Manutenção da Saúde - A.SP.S. Município Dois Irmãos/RS",
-  "cidade": "Dois Irmãos",
-  "objeto": "Realização de registro de preços para insumos Odontológicos 01/26",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-27T09:00:00",
-  "encerramento": "2026-12-09T08:55:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88254891000153/2026/306",
-  "link_sistema": null,
-  "total_itens": 83,
-  "itens_da_linha": [
-   {
-    "descricao": "CONDICIONADOR ÁCIDO FOSFÓRICO 37% - GEL.VISCOSIDADE ADEQUADA PARA FLUIR NA QUANTIDADE DESEJÁVEL. SOLÚVEL EM ÁGUA DEVIDO SUA FÓRMULA ESPECIAL. INDICADO PARA OS PROCEDIMENTOS CLÍNICOS QUE VISAM A ADERÊNCIA DE MATERIAIS RESINOSOS SEJAM ESTE AUTO OU FOTOPOLIMERIZÁVEIS E SUPERFÍCIE DA DENTINA OU DO ESMALTE. GEL DE BASE AQUOSA CONTENDO ÁCIDO FOSFÓRICO A 37% E 2% DE CLOREXIDINA. CONDICIONADOR DENTAL ÁCID",
-    "quantidade": 100.0,
-    "unidade": "CARTELA (CRT)",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "PAPACÁRIE - GEL. ELIMINA A DENTINA CARIADA PRESERVANDO O TECIDO SADIO SEM A UTILIZAÇÃO DE ANESTESIA LOCAL E O USO DE INSTRUMENTOS CORTANTES ROTATÓRIOS, NA MAIORIA DOS CASOS. VALIDADE 2 ANOS A PARTIR DA DATA DE FABRICAÇÃO. REGISTRO NA ANVISA. VALIDADE 2 ANOS A PARTIR DA DATA DE FABRICAÇÃO. EMBALAGEM COM 1 SERINGA COM 1ML.",
-    "quantidade": 45.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "DESSENSIBILIZANTE 2% - GEL DESSENSIBILIZANTE DE BAIXA VISCOSIDADE À BASE DE NITRATO DE POTÁSSIO E FLUORETO DE SÓDIO QUE LHE CONFEREM DUPLA AÇÃO DESSENSIBILIZANTE.DUPLA AÇÃO DESSENSIBILIZANTE: AÇÃO NEURAL DO NITRATO DE POTÁSSIO E A OCLUSÃO DOS TÚBULOS DENTINÁRIOS DO FLUORETO DE SÓDIO. O NITRATO DE POTÁSSIO VEM SENDO CONSIDERADO UM AGENTE MUITO EFETIVO NO TRATAMENTO DA DENTINA HIPERESTÉSICA.SUA AÇÃO",
-    "quantidade": 30.0,
-    "unidade": "UNIDADE (UN)",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "RESTAURADOR TEMPORÁRIO FOTOPOLIMERIZÁVEL. NÃO HÁ A NECESSIDADE DE CONDICIONAMENTO ÁCIDO ANTES DA APLICAÇÃO NA CAVIDADE. É DE FÁCIL REMOÇÃO, MANTÉM SUA CONSISTÊNCIA VISCOSA E ELÁSTICA, PERMITINDO SUA RETIRADA FACILMENTE COM CURETAS PARA DENTINA, NÃO HAVENDO NECESSIDADE DO USO DE BROCAS. COMPATÍVEL COM RESTAURAÇÕES ADESIVAS: NÃO CONTÉM EUGENOL. É UM MATERIAL RESINOSO, COMPOSTO POR GRUPOS DIMETACRILA",
-    "quantidade": 20.0,
-    "unidade": "CAIXA (CX)",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "HIDRÓXIDO DE CÁLCIO - SERINGA. INDICADO PARA FORRAMENTO PROTETOR SOB MATERIAIS RESTAURADORES, CIMENTOS E OUTROS MATERIAIS DE BASE COMO OPACIFICADOR PARA METAIS E DENTINA REACIONAL. MATERIAL PRONTO PARA USO. FOTOPOLIMERIZÁVEL: ECONOMIA DE TEMPO PARA O DENTISTA E MENOR DESPERDÍCIO DO MATERIAL. POSSUI ALTA RESISTÊNCIA AO ÁCIDO FOSFÓRICO.  MATERIAL DE FÁCIL MANUSEIO.  RADIOPACO; NÃO CONTÉM EUGENOL. AD",
-    "quantidade": 25.0,
-    "unidade": "FRASCO (FRC)",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001081/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente Pregão Eletrônico tem por objeto Material de Manutenção (SEGURANÇA DO TRABALHO), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e Filiais, conforme especificações e condições constantes deste edital e seus anexos.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-17T13:30:00",
-  "encerramento": "2026-12-09T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1081",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104102",
-  "total_itens": 46,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 36114\nEspecificação: LUVA DE PROCEDIMENTO NAO CIRURGICO, CONFECCIONADA EM VINIL, ISENTA DE TALCO (S/PO), LISA, TRANSPARENTE, TAMANHO M, NAO ESTERIL, AMBIDESTRA, CAIXA C/100 UNIDADES, COM C.A. PARA PROTECAO RISCOS BIOLOGICOS E REGISTRO DA ANVISA - \nUnidade: CAIXA",
-    "quantidade": 900.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 36115\nEspecificação: LUVA DE PROCEDIMENTO NAO CIRURGICO, CONFECCIONADA EM VINIL, ISENTA DE TALCO (S/PO), LISA, TRANSPARENTE, TAMANHO P, NAO ESTERIL, AMBIDESTRA, CAIXA C/100 UNIDADES, COM C.A. PARA PROTECAO RISCOS BIOLOGICOS E REGISTRO DA ANVISA - \nUnidade: CAIXA",
-    "quantidade": 480.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 36121\nEspecificação: LUVA DE PROCEDIMENTO NAO CIRURGICO, CONFECCIONADA EM VINIL, ISENTA DE TALCO (S/PO), LISA, TRANSPARENTE, TAMANHO G, NAO ESTERIL, AMBIDESTRA, CAIXA C/100 UNIDADES, COM C.A. PARA PROTECAO RISCOS BIOLOGICOS E REGISTRO DA ANVISA - \nUnidade: CAIXA",
-    "quantidade": 660.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 36110\nEspecificação: LUVA DE PROCEDIMENTO NAO CIRURGICO, EM LATEX NATURAL, ISENTA DE TALCO (S/PO), DESCARTAVEL, TAMANHO PP, NAO ESTERIL, AMBIDESTRA, CAIXA C/100 UNIDADES, COM C.A. PARA PROTECAO DE RISCO BIOLOGICO E REGISTRO NA ANVISA - \nUnidade: CAIXA",
-    "quantidade": 480.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 36112\nEspecificação: LUVA DE PROCEDIMENTO NAO CIRURGICO, EM LATEX NATURAL, ISENTA DE TALCO (S/PO), DESCARTAVEL, TAMANHO M, NAO ESTERIL, AMBIDESTRA, CAIXA C/100 UNIDADES, COM C.A. PARA PROTECAO DE RISCO BIOLOGICO E REGISTRO NA ANVISA - \nUnidade: CAIXA",
-    "quantidade": 600.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 36111\nEspecificação: LUVA DE PROCEDIMENTO NAO CIRURGICO, EM LATEX NATURAL, ISENTA DE TALCO (S/PO), DESCARTAVEL, TAMANHO P, NAO ESTERIL, AMBIDESTRA, CAIXA C/100 UNIDADES, COM C.A. PARA PROTECAO DE RISCO BIOLOGICO E REGISTRO NA ANVISA - \nUnidade: CAIXA",
-    "quantidade": 1140.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 36123\nEspecificação: LUVA DE PROCEDIMENTO NAO CIRURGICO, EM LATEX NATURAL, ISENTA DE TALCO (S/PO), DESCARTAVEL, TAMANHO G, NAO ESTERIL, AMBIDESTRA, CAIXA C/100 UNIDADES, COM C.A. PARA PROTECAO DE RISCO BIOLOGICO E REGISTRO NA ANVISA - \nUnidade: CAIXA",
-    "quantidade": 300.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001091/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente pregão tem por objeto Órteses e Próteses e Materiais Especiais (COMPONENTE PATELAR, FIXADORES, PARAFUSOS E OUTROS), sob forma de consignação, pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o HOSPITAL GERAL DE BONSUCESSO DO RIO DE JANEIRO, filial do GRUPO HOSPITALAR CONCEIÇÃO S.A., descritas no Anexo I neste Edital, conforme condições estabelecidas na Portaria GM/MS 2.036, de 04.11.2002.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-19T12:00:00",
-  "encerramento": "2026-12-09T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1091",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104225",
-  "total_itens": 11,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 93398387\nEspecificação: MINI PARAFUSO DE AUTO COMPRESSAO -\nANEXO: 5\nUnidade: UNIDADE",
-    "quantidade": 132.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
   "id": "00394452000103-1-025432/2026",
   "orgao": "COMANDO DO EXERCITO",
   "unidade": "HOSPITAL MILITAR DE ÁREA DE PORTO ALEGRE",
@@ -11791,6 +11482,103 @@
   "exclusiva_me": false
  },
  {
+  "id": "92963560000160-1-001625/2026",
+  "orgao": "MUNICIPIO DE PORTO ALEGRE",
+  "unidade": "DLC - Diretoria de Licitações e Contratos",
+  "cidade": "Porto Alegre",
+  "objeto": "[Portal de Compras Públicas] - Aquisição de aparelhos e materiais hospitalares - pinça crille, porta agulha, alça lep, cabos com sensor de oximetria, cunha, otoscópio, estadiômetro e esfigmomanômetro, para a Administração Pública Municipal.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": false,
+  "valor_estimado": 69590.69,
+  "abertura": "2026-12-08T18:00:00",
+  "encerramento": "2026-12-18T13:59:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/92963560000160/2026/1625",
+  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Porto-Alegre-206/PE-466-2026-2026-530940",
+  "total_itens": 14,
+  "itens_da_linha": [
+   {
+    "descricao": "Otoscopio completo, cabecote e cabo em metal cromado, 5 especulos",
+    "quantidade": 34.0,
+    "unidade": "unidade",
+    "valor_total": 10950.72,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cabo com sensor pediatrico para oximetria.",
+    "quantidade": 36.0,
+    "unidade": "unidade",
+    "valor_total": 12600.0,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Esfigmomanometro de pedestal",
+    "quantidade": 2.0,
+    "unidade": "unidade",
+    "valor_total": 1592.06,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Esfigmomanometro de parede cfe. esp. anexa",
+    "quantidade": 4.0,
+    "unidade": "unidade",
+    "valor_total": 3340.2,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Oftalmoscopio portatil, iluminacao com lampada xenon halogena",
+    "quantidade": 1.0,
+    "unidade": "unidade",
+    "valor_total": 729.2,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cabo com sensor oximetria adulto",
+    "quantidade": 36.0,
+    "unidade": "unidade",
+    "valor_total": 9309.24,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Seringa 1ml, tuberculina",
+    "quantidade": 5000.0,
+    "unidade": "unidade",
+    "valor_total": 18500.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 57021.42,
+  "itens_principais": 6,
+  "exclusiva_me": false
+ },
+ {
   "id": "87876801000101-1-000363/2026",
   "orgao": "MUNICIPIO DE TORRES",
   "unidade": "PREFEITURA MUNICIPAL DE TORRES - RS",
@@ -11873,6 +11661,37 @@
   "valor_itens_da_linha": 227771.28,
   "itens_principais": 0,
   "exclusiva_me": false
+ },
+ {
+  "id": "87455531000157-1-000440/2026",
+  "orgao": "MUNICIPIO DE PELOTAS",
+  "unidade": "Departamento de Compras Governamentais",
+  "cidade": "Pelotas",
+  "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL DE ENFERMAGEM - SMS",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": false,
+  "valor_estimado": 261800.0,
+  "abertura": "2026-12-09T08:00:00",
+  "encerramento": "2026-12-21T08:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/87455531000157/2026/440",
+  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Pelotas-54/PE-157-2026-2026-530925",
+  "total_itens": 3,
+  "itens_da_linha": [
+   {
+    "descricao": "COMPRESSA DE GAZE ESTÉRIL - conforme descrição do item 1 Anexo I Termo de Referência",
+    "quantidade": 120000.0,
+    "unidade": "Pacote",
+    "valor_total": 61200.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   }
+  ],
+  "valor_itens_da_linha": 61200.0,
+  "itens_principais": 0,
+  "exclusiva_me": true
  },
  {
   "id": "88201298000149-1-000935/2026",

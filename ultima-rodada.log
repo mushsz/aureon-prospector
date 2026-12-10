@@ -1,2 +1,121 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/48193988313 (schedule)
-08/12 21:13:13  Vigia: não consegui ler as marcas (o site está fora do ar ou a função das marcas ainda não foi publicada).
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/48441826411 (schedule)
+09/12 21:57:22     [79/166] Porto Alegre: 8 de 11 itens · 'AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S):\n0870-EQUIPAMENTOS/MATERIAIS MEDICO'
+09/12 21:57:23     [80/166] Pelotas: 1 de 16 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS, ODON'
+09/12 21:57:24     [81/166] Novo Hamburgo: 19 de 65 itens · 'PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE EQUIPAMENTOS MÉDICO-HOSPI'
+09/12 21:57:25     [82/166] Xangri-lá: 2 de 3 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE CARROS DE EMERGÊNCIA, BALA'
+09/12 21:57:27     [83/166] Caxias do Sul: 2 de 8 itens · 'Fornecimento, instalação, garantia e assistência técnica de materiais '
+09/12 21:57:28     [84/166] Porto Alegre: 3 de 19 itens · '[Portal de Compras Públicas] - Aquisição de material hospitalar - bald'
+09/12 21:58:18       falhou: https://pncp.gov.br/api/pncp/v1/orgaos/28976123000181/compras/2026/6/itens?pagina=1&tamanhoPagina=500 HTTP Error 404: Not Found
+09/12 21:58:21     [88/166] Porto Alegre: 1 de 3 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (CADE'
+09/12 21:58:23     [89/166] Porto Alegre: 1 de 8 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
+09/12 21:58:25     [91/166] Porto Alegre: 3 de 21 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+09/12 21:58:26     [92/166] Porto Alegre: 1 de 22 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+09/12 21:58:29     [94/166] Santa Maria: 1 de 92 itens · 'Aquisição medicamentos de uso veterinário (analgésico, antibiótico, cu'
+09/12 21:58:32     [95/166] São Borja: 3 de 388 itens · 'Objeto do presente processo licitatório é para fins de realizar a aqui'
+09/12 21:58:39     [98/166] Montenegro: 175 de 725 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAIS/EQUIPAMENTOS MÉD'
+09/12 21:58:44     [102/166] Santa Cruz do Sul: 22 de 64 itens · 'Registro de Precos para futura e eventual aquisicao de Materiais Ambul'
+09/12 21:58:45     [103/166] Santa Cruz do Sul: 22 de 64 itens · '[Portal de Compras Públicas] - Registro de Preços para futura e eventu'
+09/12 21:58:48     [106/166] Pelotas: 2 de 16 itens · 'Aquisição de Utensílios de Enfermagem'
+09/12 21:58:52     [109/166] Guaporé: 2 de 2 itens · 'AQUISICAO DE CADEIRAS DE RODAS DESTINADAS AO ATENDIMENTO DAS NECESSIDA'
+09/12 21:58:55     [112/166] Canguçu: 2 de 4 itens · 'REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CÂMARAS FRIAS E AUTOCLAVES PARA S'
+09/12 21:59:04     [115/166] Montenegro: 186 de 725 itens · 'MATERIAIS/EQUIPAMENTOS MÉDICO-HOSPITALARES'
+09/12 21:59:06     [117/166] Sapucaia do Sul: 3 de 23 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+09/12 21:59:09     [119/166] Bagé: 4 de 258 itens · 'A aquisição de insumos e reagentes laboratoriais'
+09/12 21:59:12     [121/166] Novo Hamburgo: 9 de 44 itens · 'PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE AQUISIÇÃO DE INSUMOS, EQU'
+09/12 21:59:13     [122/166] Torres: 1 de 1 itens · 'Monitor Multiparamétrico Portátil (para ambulância)'
+09/12 21:59:15     [123/166] Nova Palma: 12 de 102 itens · 'REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PARCELADA DE MOBIL'
+09/12 21:59:16     [124/166] Capão da Canoa: 2 de 7 itens · 'Aquisição de equipamentos médicos- hospitalares para o Hospital Santa '
+09/12 21:59:17     [125/166] Glorinha: 1 de 12 itens · '[Portal de Compras Públicas] - SMS - AQUISIÇÃO DE EQUIPAMENTOS DE SAÚD'
+09/12 21:59:18     [126/166] Dom Pedrito: 6 de 9 itens · '[Portal de Compras Públicas] - MATERIAL AMBULATORIAL PARA SECRETARIA D'
+09/12 21:59:19     [127/166] São Borja: 3 de 12 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de ma'
+09/12 21:59:22     [128/166] Cacequi: 80 de 202 itens · '[Portal de Compras Públicas] - Contratação de empresa para formação de'
+09/12 21:59:25     [131/166] Porto Alegre: 2 de 15 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+09/12 21:59:28     [133/166] Porto Alegre: 8 de 31 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+09/12 21:59:33     [137/166] Pelotas: 15 de 20 itens · '[Portal de Compras Públicas] - Aquisição de equipamentos médico-hospit'
+09/12 21:59:38     [141/166] Inhacorá: 6 de 13 itens · 'A presente licitação tem por objeto a aquisição de materiais permanent'
+09/12 21:59:43     [144/166] Nova Santa Rita: 1 de 68 itens · 'REGISTRO DE PREÇOS PARA SERVIÇOS VETERINÁRIOS DE CASTRAÇÃO E PROCEDIME'
+09/12 21:59:47     [148/166] Porto Alegre: 1 de 6 itens · 'O presente Edital tem por objeto a contratação de fornecimento de mate'
+09/12 21:59:52     [152/166] Pelotas: 1 de 3 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL DE ENFERMAGEM - S'
+09/12 21:59:53     [153/166] Porto Alegre: 7 de 14 itens · '[Portal de Compras Públicas] - Aquisição de aparelhos e materiais hosp'
+09/12 21:59:59     [157/166] Redentora: 47 de 161 itens · 'contratação através de SRP para futuro e eventual aquisição de materia'
+09/12 22:00:01     [159/166] Gravataí: 2 de 4 itens · ' Aquisição de bens comuns, por itens, de borrifador plástico, extensor'
+09/12 22:00:02     [160/166] Gravataí: 2 de 4 itens · '[Portal de Compras Públicas] - Aquisição de bens comuns, por itens, de'
+09/12 22:00:06     [163/166] Pelotas: 5 de 5 itens · 'Aquisição de Material Respiratório NEO'
+09/12 22:00:09     84 compras com itens da linha dele -> /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/dados/compras_abertas.json
+09/12 22:00:09     ok em 19.4 min
+09/12 22:00:09  == Google Maps: clínicas para equipamentos
+09/12 22:00:09     15 pesquisas nesta rodada (0 ainda nunca feitas).
+09/12 22:00:22     [1/15] hospital veterinário · Cavalhada, Porto Alegre: 12 resultados, 0 novos
+09/12 22:00:22        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 12}. Cartão de exemplo: 'Vet.Us 24h | Hospital Veterinário Vet.Us 24h | Hospital Veterinário 4,2(426) Veterinário · \ue934 · Av. da Cavalhada, 1957 Aberto 24 horas · +55 51 99517-5170 \ue80b Website \ue52e Rotas'
+09/12 22:00:34     [2/15] clínica veterinária · Cavalhada, Porto Alegre: 17 resultados, 0 novos
+09/12 22:00:34        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 16}. Cartão de exemplo: 'Vet.Us 24h | Hospital Veterinário Vet.Us 24h | Hospital Veterinário 4,2(426) Veterinário · \ue934 · Av. da Cavalhada, 1957 Aberto 24 horas · +55 51 99517-5170 \ue80b Website \ue52e Rotas'
+09/12 22:00:57     [3/15] casa de repouso · Cavalhada, Porto Alegre: 60 resultados, 0 novos
+09/12 22:00:57        nenhum lead novo. Descartados: {'sem telefone': 5, 'fechados': 0, 'já conhecidos': 55}. Cartão de exemplo: 'Geriatria Cavalhada Geriatria Cavalhada 5,0(18) Centro de bem-estar · \ue934 · Av. Otto Niemeyer, 3458 Aberto 24 horas · +55 51 99531-9220 \ue52e Rotas'
+09/12 22:01:07     [4/15] clínica de estética · Cavalhada, Porto Alegre: 7 resultados, 2 novos
+09/12 22:01:33     [5/15] hospital veterinário · Tristeza, Porto Alegre: 60 resultados, 0 novos
+09/12 22:01:33        nenhum lead novo. Descartados: {'sem telefone': 4, 'fechados': 0, 'já conhecidos': 56}. Cartão de exemplo: 'Hospital Veterinário Pet Support - Zona Sul Hospital Veterinário Pet Support - Zona Sul 4,5(868) Hospital Veterinário · \ue934 · R. Dr. Campos Velho, 1366 Aberto 24 horas · +55 51 3023-7111 \ue80b Website \ue52e Rotas'
+09/12 22:01:54     [6/15] clínica veterinária · Tristeza, Porto Alegre: 44 resultados, 1 novos
+09/12 22:02:20     [7/15] casa de repouso · Tristeza, Porto Alegre: 60 resultados, 0 novos
+09/12 22:02:20        nenhum lead novo. Descartados: {'sem telefone': 4, 'fechados': 0, 'já conhecidos': 56}. Cartão de exemplo: 'Casa de Repouso Village Renascence Casa de Repouso Village Renascence 4,8(27) Casa de repouso para idosos · \ue934 · Rua Pinaré, 95 Aberto 24 horas · +55 51 99906-7200 \ue80b Website \ue52e Rotas Serviços indisponíveis no local'
+09/12 22:02:44     [8/15] clínica de estética · Tristeza, Porto Alegre: 46 resultados, 5 novos
+09/12 22:03:08     [9/15] hospital veterinário · Vila Assunção, Porto Alegre: 60 resultados, 0 novos
+09/12 22:03:08        nenhum lead novo. Descartados: {'sem telefone': 4, 'fechados': 0, 'já conhecidos': 56}. Cartão de exemplo: 'Hospital Veterinário Pet Support - Zona Sul Hospital Veterinário Pet Support - Zona Sul 4,5(868) Hospital Veterinário · \ue934 · R. Dr. Campos Velho, 1366 Aberto 24 horas · +55 51 3023-7111 \ue80b Website \ue52e Rotas'
+09/12 22:03:21     [10/15] clínica veterinária · Vila Assunção, Porto Alegre: 19 resultados, 0 novos
+09/12 22:03:21        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 19}. Cartão de exemplo: 'Vets Clínica Veterinária Vets Clínica Veterinária 4,7(848) Veterinário · \uf54a · Av. Wenceslau Escobar, 1415 Fechado · Abre qui. às 07:30 · +55 51 3062-9911 \ue80b Website \ue52e Rotas'
+09/12 22:03:46     [11/15] casa de repouso · Vila Assunção, Porto Alegre: 60 resultados, 0 novos
+09/12 22:03:46        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 59}. Cartão de exemplo: 'Equilibrium Residencial Sênior Equilibrium Residencial Sênior 4,8(23) Casa de repouso para idosos · \ue934 · Rua Dr. Possidônio da Cunha, 272 Aberto 24 horas · +55 51 99396-3667 \ue80b Website \ue52e Rotas "Ambiente acolhedor e equipe '
+09/12 22:03:56     [12/15] clínica de estética · Vila Assunção, Porto Alegre: 2 resultados, 0 novos
+09/12 22:03:56        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 2}. Cartão de exemplo: 'Luxus Medi Luxus Medi 4,3(145) Clínica especializada · \ue934 · Próximo ao Shopping Paseo Zona Sul! - Av. Wenceslau Escobar, 1801 - Sl 01 Fechado · Abre qui. às 10:00'
+09/12 22:04:10     [13/15] hospital veterinário · Ipanema, Porto Alegre: 26 resultados, 0 novos
+09/12 22:04:10        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 26}. Cartão de exemplo: 'Ceron Centro Veterinário Ceron Centro Veterinário 4,2(367) Hospital Veterinário · Av. Juca Batista, 1636 Aberto 24 horas · +55 51 3019-8016 \ue80b Website \ue52e Rotas'
+09/12 22:04:32     [14/15] clínica veterinária · Ipanema, Porto Alegre: 0 resultados, 0 novos
+09/12 22:04:43     [15/15] casa de repouso · Ipanema, Porto Alegre: 6 resultados, 0 novos
+09/12 22:04:43        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 6}. Cartão de exemplo: 'Ipanema Lar de Idosos Ipanema Lar de Idosos 4,9(24) Residência geriátrica · \ue934 · Praça Sen. Alberto Pasqualine, 95 Aberto 24 horas · +55 51 3266-4903 \ue80b Website \ue52e Rotas'
+09/12 22:04:51     ok em 4.7 min
+09/12 22:04:51  == Google Maps: empresas para sites
+09/12 22:04:51     15 pesquisas nesta rodada (0 ainda nunca feitas).
+09/12 22:05:40     [1/15] fisioterapia · Farroupilha, Porto Alegre: 40 resultados, 19 com site no ar, 0 leads
+09/12 22:05:40        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 1, 'fechados': 0, 'já conhecidos': 13}. Cartão de exemplo: 'Clínica Santa Teresinha Clínica Santa Teresinha 4,7(244) Clínica de Fisioterapia · \ue934 · Av. José Bonifácio, 595 Fechado · Abre qui. às 07:30 · +55 51 99898-8859 \ue80b Website \ue52e Rotas'
+09/12 22:06:58     [2/15] psicólogo · Farroupilha, Porto Alegre: 40 resultados, 10 com site no ar, 0 leads
+09/12 22:06:58        nenhum lead novo. Descartados: {'sem telefone': 4, 'menos de 5 avaliações': 10, 'fechados': 0, 'já conhecidos': 10}. Cartão de exemplo: 'Luíza Pedroso - Psicanalista e Psicóloga em Porto Alegre Luíza Pedroso - Psicanalista e Psicóloga em Porto Alegre 5,0(38) Psicólogo · \ue934 · Av. José Bonifácio, 519 Fechado · Abre qui. às 09:00 · +55 51 98218-6121 \ue80b Website'
+09/12 22:08:00     [3/15] arquiteto · Farroupilha, Porto Alegre: 40 resultados, 20 com site no ar, 0 leads
+09/12 22:08:00        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 7, 'fechados': 0, 'já conhecidos': 7}. Cartão de exemplo: 'Fraga & Santos - Arquitetura Completa - Projeto, execução e gestão de obras Fraga & Santos - Arquitetura Completa - Projeto, execução e gestão de obras 4,8(132) Arquiteto · \ue934 · R. José de Alencar, 1188 - Sl 502 Aberto · '
+09/12 22:09:04     [4/15] estética automotiva · Farroupilha, Porto Alegre: 40 resultados, 7 com site no ar, 1 leads
+09/12 22:10:07     [5/15] móveis planejados · Esteio: 32 resultados, 8 com site no ar, 0 leads
+09/12 22:10:07        nenhum lead novo. Descartados: {'sem telefone': 3, 'menos de 5 avaliações': 9, 'fechados': 0, 'já conhecidos': 14}. Cartão de exemplo: "D'coração Móveis Planejados Italínea D'coração Móveis Planejados Italínea 4,8(79) Moveleiro · \ue934 · R. Bento Gonçalves, 149 Fechado · Abre qui. às 09:00 · +55 51 3458-7481"
+09/12 22:10:26     [6/15] energia solar · Esteio: 13 resultados, 5 com site no ar, 0 leads
+09/12 22:10:26        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 6, 'fechados': 0, 'já conhecidos': 2}. Cartão de exemplo: 'EcoPower Esteio: Energia Solar, Energia Fotovoltaica, Painel Solar em RS EcoPower Esteio: Energia Solar, Energia Fotovoltaica, Painel Solar em RS 4,9(16) Fornecedor de equipamentos a energia solar · \ue934 · R. 24 de Agosto, '
+09/12 22:10:49     [7/15] dedetizadora · Esteio: 0 resultados, 0 com site no ar, 0 leads
+09/12 22:12:14     [8/15] escritório de advocacia · Independência, Porto Alegre: 40 resultados, 18 com site no ar, 1 leads
+09/12 22:12:51     [9/15] escritório de contabilidade · Independência, Porto Alegre: 16 resultados, 12 com site no ar, 0 leads
+09/12 22:12:51        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 1, 'fechados': 0, 'já conhecidos': 3}. Cartão de exemplo: 'Giacomoni Contabilidade - Porto Alegre Giacomoni Contabilidade - Porto Alegre 5,0(91) Escritório de contabilidade · \ue934 · Av. Independência, 383 - Lj 108 Fechado · Abre qui. às 08:15 · +55 51 2391-0503 \ue80b Website \ue52e Rotas'
+09/12 22:13:12     [10/15] clínica de estética · Independência, Porto Alegre: 10 resultados, 5 com site no ar, 1 leads
+09/12 22:13:37     [11/15] fisioterapia · Independência, Porto Alegre: 18 resultados, 2 com site no ar, 1 leads
+09/12 22:14:08     [12/15] psicólogo · Independência, Porto Alegre: 40 resultados, 4 com site no ar, 2 leads
+09/12 22:14:55     [13/15] arquiteto · Independência, Porto Alegre: 40 resultados, 10 com site no ar, 1 leads
+09/12 22:15:15     [14/15] estética automotiva · Independência, Porto Alegre: 40 resultados, 1 com site no ar, 0 leads
+09/12 22:15:15        nenhum lead novo. Descartados: {'sem telefone': 4, 'menos de 5 avaliações': 3, 'fechados': 0, 'já conhecidos': 33}. Cartão de exemplo: 'AK Estética Automotiva AK Estética Automotiva 5,0(77) Lava-rápido · Est. Cristiano Kraemer, 151 Fechado · Abre qui. às 09:00 · +55 51 99571-0928 \ue80b Website \ue52e Rotas'
+09/12 22:16:07     [15/15] móveis planejados · Sapucaia do Sul: 32 resultados, 5 com site no ar, 1 leads
+09/12 22:16:15     ok em 11.4 min
+09/12 22:16:15  == Página de equipamentos
+09/12 22:16:15     83 compras abertas · 2266 empresas (427 quentes, 1499 celulares) · 50 hospitais
+09/12 22:16:15     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-09.html
+09/12 22:16:15     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+09/12 22:16:15     ok em 0.0 min
+09/12 22:16:15  == Página de sites
+09/12 22:16:15     Traceback (most recent call last):
+09/12 22:16:15       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 195, in <module>
+09/12 22:16:15         main()
+09/12 22:16:15       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 179, in main
+09/12 22:16:15         lista = leads(registros)
+09/12 22:16:15                 ^^^^^^^^^^^^^^^^
+09/12 22:16:15       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 163, in leads
+09/12 22:16:15         l["pontos"], l["a_favor"], l["atencao"] = pontuar(l)
+09/12 22:16:15                                                   ^^^^^^^^^^
+09/12 22:16:15       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 112, in pontuar
+09/12 22:16:15         respostas = sum(1 for r in l.get("reviews", []) if r.get("resposta"))
+09/12 22:16:15                                    ^^^^^^^^^^^^^^^^^^^^
+09/12 22:16:15     TypeError: 'NoneType' object is not iterable
+09/12 22:16:15     terminou com erro em 0.0 min
+09/12 22:16:15  Sem publicar (--sem-publicar).
+09/12 22:16:15  Rodada diária terminou
