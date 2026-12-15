@@ -1,2 +1,73 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/49212659825 (schedule)
-14/12 01:29:40  Vigia: não consegui ler as marcas (o site está fora do ar ou a função das marcas ainda não foi publicada).
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/49487969663 (schedule)
+15/12 04:26:36  Rodada diária começou (15 pesquisas por lista; fila com sites ?, equipamentos ?)
+15/12 04:26:36  == Licitações abertas (PNCP)
+15/12 04:27:25       falhou: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270703&uf=RS&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 HTTP Error 503: Service Unavailable
+15/12 04:28:13       falhou: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270703&uf=RS&codigoModalidadeContratacao=6&pagina=1&tamanhoPagina=50 HTTP Error 503: Service Unavailable
+15/12 04:29:02       falhou: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270703&uf=RS&codigoModalidadeContratacao=7&pagina=1&tamanhoPagina=50 HTTP Error 503: Service Unavailable
+15/12 04:29:50       falhou: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270703&uf=RS&codigoModalidadeContratacao=8&pagina=1&tamanhoPagina=50 HTTP Error 503: Service Unavailable
+15/12 04:29:50     0 compras abertas no RS; 0 candidatas pelo objeto. Conferindo itens...
+15/12 04:29:50     0 compras com itens da linha dele -> /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/dados/compras_abertas.json
+15/12 04:29:50     ok em 3.2 min
+15/12 04:29:50  == Google Maps: clínicas para equipamentos
+15/12 04:29:51     15 pesquisas nesta rodada (0 ainda nunca feitas).
+15/12 04:30:15     [1/15] clínica de estética · Centro, Novo Hamburgo: 60 resultados, 3 novos
+15/12 04:30:38     [2/15] hospital veterinário · Hamburgo Velho, Novo Hamburgo: 60 resultados, 0 novos
+15/12 04:30:38        nenhum lead novo. Descartados: {'sem telefone': 2, 'fechados': 0, 'já conhecidos': 58}. Cartão de exemplo: 'Hospital Veterinário Pet Support - Vale do Sinos Hospital Veterinário Pet Support - Vale do Sinos 4,8(804) Hospital Veterinário · \ue934 · R. Ibiruba, 454 Aberto 24 horas · +55 51 3023-7111 \ue80b Website \ue52e Rotas'
+15/12 04:31:03     [3/15] clínica veterinária · Hamburgo Velho, Novo Hamburgo: 60 resultados, 2 novos
+15/12 04:31:22     [4/15] casa de repouso · Hamburgo Velho, Novo Hamburgo: 41 resultados, 2 novos
+15/12 04:31:46     [5/15] clínica de estética · Hamburgo Velho, Novo Hamburgo: 60 resultados, 20 novos
+15/12 04:31:57     [6/15] hospital veterinário · Canudos, Novo Hamburgo: 4 resultados, 0 novos
+15/12 04:31:57        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 4}. Cartão de exemplo: 'Centro Clínico Veterinário UPA Vet Canudos Centro Clínico Veterinário UPA Vet Canudos 4,5(534) Hospital Veterinário · \ue934 · Av. Victor Hugo Kunz, 2285 Fechado · Abre às 08:00 · +55 51 99697-5858 \ue80b Website \ue52e Rotas'
+15/12 04:32:05     [7/15] clínica veterinária · Canudos, Novo Hamburgo: 3 resultados, 0 novos
+15/12 04:32:05        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 3}. Cartão de exemplo: 'Centro Clínico Veterinário UPA Vet Canudos Centro Clínico Veterinário UPA Vet Canudos 4,5(534) Veterinário · \ue934 · Av. Victor Hugo Kunz, 2285 Fechado · Abre às 08:00 · +55 51 99697-5858 \ue80b Website \ue52e Rotas'
+15/12 04:32:28     [8/15] casa de repouso · Canudos, Novo Hamburgo: 50 resultados, 2 novos
+15/12 04:32:54     [9/15] clínica de estética · Canudos, Novo Hamburgo: 60 resultados, 12 novos
+15/12 04:33:04     [10/15] hospital veterinário · Centro, São Leopoldo: 16 resultados, 0 novos
+15/12 04:33:04        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 15}. Cartão de exemplo: 'Hospital Veterinário 24h | CG Bravo | São Leopoldo Hospital Veterinário 24h | CG Bravo | São Leopoldo 4,5(530) Hospital Veterinário · \ue934 · Av. Feitoria, 2821 Aberto 24 horas · +55 51 3589-3693 \ue80b Website \ue52e Rotas'
+15/12 04:33:23     [11/15] clínica veterinária · Centro, São Leopoldo: 48 resultados, 1 novos
+15/12 04:33:40     [12/15] casa de repouso · Centro, São Leopoldo: 36 resultados, 2 novos
+15/12 04:34:06     [13/15] clínica de estética · Centro, São Leopoldo: 46 resultados, 6 novos
+15/12 04:34:31     [14/15] hospital veterinário · Morro do Espelho, São Leopoldo: 60 resultados, 1 novos
+15/12 04:34:55     [15/15] clínica veterinária · Morro do Espelho, São Leopoldo: 60 resultados, 1 novos
+15/12 04:35:01     ok em 5.2 min
+15/12 04:35:01  == Google Maps: empresas para sites
+15/12 04:35:01     15 pesquisas nesta rodada (0 ainda nunca feitas).
+15/12 04:35:06     [1/15] estética automotiva · Boa Vista, Porto Alegre: 5 resultados, 1 com site no ar, 0 leads
+15/12 04:35:06        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 0, 'fechados': 0, 'já conhecidos': 4}. Cartão de exemplo: 'Lavare - Estética Automotiva Lavare - Estética Automotiva 4,2(139) Lava-rápido · Rua Frei Henrique Golland Trindade, 645 Fechado · Abre às 08:00 · +55 51 3328-6113 \ue52e Rotas'
+15/12 04:40:06     [2/15] escritório de advocacia · Três Figueiras, Porto Alegre: 40 resultados, 20 com site no ar, 5 leads
+15/12 04:43:45     [3/15] escritório de contabilidade · Três Figueiras, Porto Alegre: 40 resultados, 24 com site no ar, 3 leads
+15/12 04:45:12     [4/15] clínica de estética · Três Figueiras, Porto Alegre: 15 resultados, 8 com site no ar, 4 leads
+15/12 04:46:26     [5/15] fisioterapia · Três Figueiras, Porto Alegre: 40 resultados, 12 com site no ar, 2 leads
+15/12 04:50:12     [6/15] psicólogo · Três Figueiras, Porto Alegre: 40 resultados, 9 com site no ar, 4 leads
+15/12 04:54:13     [7/15] arquiteto · Três Figueiras, Porto Alegre: 40 resultados, 15 com site no ar, 4 leads
+15/12 04:56:27     [8/15] estética automotiva · Três Figueiras, Porto Alegre: 40 resultados, 3 com site no ar, 2 leads
+15/12 04:58:25     [9/15] escritório de advocacia · Chácara das Pedras, Porto Alegre: 40 resultados, 14 com site no ar, 4 leads
+15/12 05:01:29     [10/15] escritório de contabilidade · Chácara das Pedras, Porto Alegre: 40 resultados, 12 com site no ar, 3 leads
+15/12 05:03:17     [11/15] clínica de estética · Chácara das Pedras, Porto Alegre: 7 resultados, 1 com site no ar, 2 leads
+15/12 05:06:07     [12/15] fisioterapia · Chácara das Pedras, Porto Alegre: 30 resultados, 1 com site no ar, 4 leads
+15/12 05:07:23     [13/15] psicólogo · Chácara das Pedras, Porto Alegre: 40 resultados, 3 com site no ar, 1 leads
+15/12 05:08:37     [14/15] arquiteto · Chácara das Pedras, Porto Alegre: 40 resultados, 9 com site no ar, 3 leads
+15/12 05:09:02     [15/15] estética automotiva · Chácara das Pedras, Porto Alegre: 33 resultados, 1 com site no ar, 1 leads
+15/12 05:09:08     ok em 34.1 min
+15/12 05:09:08  == Página de equipamentos
+15/12 05:09:08     0 compras abertas · 2315 empresas (432 quentes, 1537 celulares) · 50 hospitais
+15/12 05:09:08     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-15.html
+15/12 05:09:08     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+15/12 05:09:08     ok em 0.0 min
+15/12 05:09:08  == Página de sites
+15/12 05:09:08     Traceback (most recent call last):
+15/12 05:09:08       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 195, in <module>
+15/12 05:09:08         main()
+15/12 05:09:08       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 179, in main
+15/12 05:09:08         lista = leads(registros)
+15/12 05:09:08                 ^^^^^^^^^^^^^^^^
+15/12 05:09:08       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 163, in leads
+15/12 05:09:08         l["pontos"], l["a_favor"], l["atencao"] = pontuar(l)
+15/12 05:09:08                                                   ^^^^^^^^^^
+15/12 05:09:08       File "/home/runner/work/aureon-prospector/aureon-prospector/sites/gerar.py", line 112, in pontuar
+15/12 05:09:08         respostas = sum(1 for r in l.get("reviews", []) if r.get("resposta"))
+15/12 05:09:08                                    ^^^^^^^^^^^^^^^^^^^^
+15/12 05:09:08     TypeError: 'NoneType' object is not iterable
+15/12 05:09:08     terminou com erro em 0.0 min
+15/12 05:09:08  Sem publicar (--sem-publicar).
+15/12 05:09:08  Rodada diária terminou
