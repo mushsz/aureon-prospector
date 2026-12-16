@@ -1,1503 +1,5 @@
 [
  {
-  "id": "07664821000171-1-000083/2026",
-  "orgao": "CONSORCIO INTERMUNICIPAL DE SERVICOS DO VALE DO RIO PARDO - CISVALE",
-  "unidade": "CISVALE",
-  "cidade": "Santa Cruz do Sul",
-  "objeto": "Registro de Precos para futura e eventual aquisicao de Materiais Ambulatoriais.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-03T08:00:00",
-  "encerramento": "2026-12-16T08:25:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/07664821000171/2026/83",
-  "link_sistema": " ",
-  "total_itens": 64,
-  "itens_da_linha": [
-   {
-    "descricao": "Agulha 25x7 Descartavel Esterilizada. Agulha Hipodermica Material  Aco Inoxidavel Siliconizado Dimensao  22 G X 1  Tipo Ponta  Bisel Curto Trifacetado Tipo Conexao  Conector Luer Lock Em Plastico Tipo Fixacao  Protetor Plastico Caracteristica Adicional  Com Sistema Seguranca Segundo Nr 32 Tipo Uso  Esteril  Descartavel  Embalagem Individual. Caixa c  100 unidades",
-    "quantidade": 17038.0,
-    "unidade": "CAIXA",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Atadura crepom  tipo  cerca de 13 fios   cm   material  faixa de tecido 100  algodao  largura  cerca de 15 cm  comprimento em repouso  rolo cerca de 1 8 m  esterilidade  nao esteril. Embalagem Individual. ",
-    "quantidade": 95840.0,
-    "unidade": "ROLOS",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Atadura crepom  tipo  cerca de 13 fios   cm   material  faixa de tecido 100  algodao  largura cerca de 10 cm  comprimento em repouso  rolo cerca de 1 8 m  esterilidade  nao esteril. Embalagem Individual. ",
-    "quantidade": 83180.0,
-    "unidade": "ROLOS",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Atadura crepom  tipo  cerca de 13 fios   cm   material  faixa de tecido misto   algodao e sintetico  largura cerca de 6 cm  comprimento em repouso  rolo cerca de 1 8 m  esterilidade  nao esteril. Embalagem Individual. ",
-    "quantidade": 50350.0,
-    "unidade": "ROLOS",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Bandagem atadura Tipo  Elastica Modelo  Nao Aderente Material  Malha De Tecido Sintetico E Algodao Dimensao  Cerca De 10 Cm X 2 2 M Cor  C  Cor Embalagem  Embalagem Individual Em Rolo Tipo Uso  Uso Unico. Embalagem Individual. ",
-    "quantidade": 29320.0,
-    "unidade": "ROLOS",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Bandagem atadura Tipo  Elastica Modelo  Nao Aderente Material  Malha De Tecido Sintetico E Algodao Dimensao  Cerca De 12 Cm X 2 2 M Cor  C  Cor Embalagem  Embalagem Individual Em Rolo Tipo Uso  Uso Unico. Embalagem Individual. ",
-    "quantidade": 16070.0,
-    "unidade": "ROLOS",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter intravenoso n  14 com dispositivo de seguranca. Cateter Periferico Material Cateter  Polimero Radiopaco Aplicacao  Venoso Material Agulha  Agulha Aco Inox Diametro  14 GAU Comprimento  Cerca 50 MM Conector  Conector Padrao Componente 1  Camara Refluxo C  Filtro Componente 2  C  Sistema Seguranca Segundo Nr 32 Tipo Uso  Esteril  Descartavel  Embalagem Individual.",
-    "quantidade": 3047.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter intravenoso n  16 com dispositivo de seguranca. Cateter Periferico Material Cateter  Polimero Radiopaco Aplicacao  Venoso Material Agulha  Agulha Aco Inox Diametro  16 GAU Comprimento  Cerca 30 MM Conector  Conector Padrao Componente 1  Camara Refluxo C  Filtro Componente 2  C  Sistema Seguranca Segundo Nr 32 Tipo Uso  Esteril  Descartavel  Embalagem Individual. ",
-    "quantidade": 2997.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Nasal Para Oxigenio Modelo  Tipo Oculos Aplicacao  P Oxigenoterapia Material  Tubo E Pronga De Silicone Conector  Compativel C  Fonte O2 Tamanho  Adulto Comprimento  Cerca De 2 5 M Esterilidade  Nao Esteril  Uso Unico",
-    "quantidade": 7425.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Nasal Para Oxigenio Modelo  Tipo Oculos Aplicacao  P Oxigenoterapia Material  Tubo. E Pronga De Silicone Conector  Compativel C  Fonte O2 Tamanho  Infantil pediatrico Comprimento  Cerca De 2 5 M Esterilidade  Nao Esteril  Uso Unico",
-    "quantidade": 3873.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Periferico Aplicacao  Venoso Modelo  Tipo Escalpe Material Agulha  Agulha Aco Inox Diametro  21 GAU Componente Adicional  C  Asa De Fixacao  Tubo Extensor Conector  Conector Padrao C  Tampa Tipo Uso  Esteril  Descartavel  Embalagem Individual. ",
-    "quantidade": 14252.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Periferico Aplicacao  Venoso Modelo  Tipo Escalpe Material Agulha  Agulha Aco Inox Diametro  23 GAU Componente Adicional  C  Asa De Fixacao  Tubo Extensor Conector  Conector Padrao C  Tampa Tipo Uso  Esteril  Descartavel  Embalagem Individual. ",
-    "quantidade": 14402.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Periferico Aplicacao  Venoso Modelo  Tipo Escalpe Material Agulha  Agulha Aco Inox Diametro  25 GAU Componente Adicional  C  Asa De Fixacao  Tubo Extensor Conector  Conector Padrao C  Tampa Tipo Uso  Esteril  Descartavel  Embalagem Individual. ",
-    "quantidade": 8232.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Gaze Uso Em Saude  Modelo  Compressa C  Dobras E Camadas Material  Tecido 100  Algodao Densidade  Cerca De 13 Fios   Cm2 Radiopacidade  Sem Elemento Radiopaco Dimensao Fechada  Cerca De 10 X 10 Cm Esterilidade  Esteril  Uso Unico. Pacote com 10 unidades ",
-    "quantidade": 99315.0,
-    "unidade": "PACOTE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Gaze Uso Em Saude Modelo  Compressa C  Dobras E Camadas Material  Tecido 100  Algodao Densidade  Cerca De 13 Fios   Cm2 Radiopacidade  Sem Elemento Radiopaco Dimensao Fechada  Cerca De ",
-    "quantidade": 23960.0,
-    "unidade": "PACOTE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Lanceta Material Lamina  Aco Inoxidavel Ponta Afiada Trifacetada Uso  Descartavel Caracteristicas Adicionais  Esteril  Embalagem Individual Tipo  Com Sistema Retratil  Agulha 28G  Profundidade 1 5mm. Caixa c  100 unidades",
-    "quantidade": 10610.0,
-    "unidade": "CAIXA",
-    "valor_total": 0,
-    "linhas": [
-     "glicosímetro e tiras"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material  Polipropileno Capacidade  1 ML Tipo Bico  Bico Central Luer Lock Ou Slip Tipo Vedacao  Embolo De Borracha Adicional  Graduada  Escala Ml   Numerada Esterilidade  Esteril  Descartavel Apresentacao  Embalagem Individual",
-    "quantidade": 30500.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material  Polipropileno Capacidade  1 ML Tipo Bico  Bico Central Luer Lock Tipo Vedacao  Embolo De Borracha Adicional  Graduada  Escala Ml   Numerada Tipo Agulha  C  Agulha 26 G X 1 2  Esterilidade  Esteril  Descartavel Apresentacao  Embalagem Individual",
-    "quantidade": 52910.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material  Polipropileno Capacidade  20 ML Tipo Bico  Bico Central Luer Lock Tipo Vedacao  Embolo De Borracha Adicional  Graduada  Numerada Esterilidade  Esteril  Descartavel Apresentacao  Embalagem Individual",
-    "quantidade": 55400.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material  Polipropileno Capacidade  20 ML Tipo Bico  Bico Central Luer Slip Tipo Vedacao  Embolo De Borracha Adicional  Graduada  Numerada Esterilidade  Esteril  Descartavel Apresentacao  Embalagem Individual",
-    "quantidade": 70300.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material  Polipropileno Capacidade  3 ML Tipo Bico  Bico Central Luer Slip Tipo Vedacao  Embolo De Borracha Adicional  Graduada  Numerada Esterilidade  Esteril  Descartavel Apresentacao  Embalagem Individual",
-    "quantidade": 92700.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material  Polipropileno Capacidade  60 ML Tipo Bico  Bico Tipo Cateter Tipo Vedacao  Embolo De Borracha Adicional  Graduada  Numerada Esterilidade  Esteril  Descartavel Apresentacao  Embalagem Individual",
-    "quantidade": 8350.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "07664821000171-1-000084/2026",
-  "orgao": "CONSORCIO INTERMUNICIPAL DE SERVICOS DO VALE DO RIO PARDO - CISVALE",
-  "unidade": "CISVALE",
-  "cidade": "Santa Cruz do Sul",
-  "objeto": "[Portal de Compras Públicas] - Registro de Preços para futura e eventual aquisição de Materiais Ambulatoriais",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-03T08:00:00",
-  "encerramento": "2026-12-16T08:25:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/07664821000171/2026/84",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Consorcio-Intermunicipal-de-Servicos-do-Vale-do-Rio-Pardo-CISVALE-1030/RPE-13-2026-2026-529460",
-  "total_itens": 64,
-  "itens_da_linha": [
-   {
-    "descricao": "Agulha 25x7 Descartável Esterilizada. Agulha Hipodérmica Material: Aço Inoxidável Siliconizado Dimensão: 22 G X 1\" Tipo Ponta: Bisel Curto Trifacetado Tipo Conexão: Conector Luer Lock Em Plástico Tipo Fixação: Protetor Plástico Característica Adicional: Com Sistema Segurança Segundo Nr/32 Tipo Uso: Estéril, Descartável, Embalagem Individual. Caixa c/ 100 unidades",
-    "quantidade": 17038.0,
-    "unidade": "Caixa",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Atadura crepom, tipo: cerca de 13 fios / cm², material: faixa de tecido 100% algodão, largura: cerca de 15 cm, comprimento em repouso: rolo cerca de 1,8 m, esterilidade: não estéril. Embalagem Individual.",
-    "quantidade": 95840.0,
-    "unidade": "Rolo",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Atadura crepom, tipo: cerca de 13 fios / cm², material: faixa de tecido 100% algodão, largura:cerca de 10 cm, comprimento em repouso: rolo cerca de 1,8 m, esterilidade: não estéril. Embalagem Individual.",
-    "quantidade": 83180.0,
-    "unidade": "Rolo",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Atadura crepom, tipo: cerca de 13 fios / cm², material: faixa de tecido misto - algodão e sintético, largura:cerca de 6 cm, comprimento em repouso: rolo cerca de 1,8 m, esterilidade: não estéril. Embalagem Individual.",
-    "quantidade": 50350.0,
-    "unidade": "Rolo",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Bandagem/atadura Tipo: Elástica Modelo: Não Aderente Material: Malha De Tecido Sintético E Algodão Dimensão: Cerca De 10 Cm X 2,2 M Cor: C/ Cor Embalagem: Embalagem Individual Em Rolo Tipo Uso: Uso Único. Embalagem Individual.",
-    "quantidade": 29320.0,
-    "unidade": "Rolo",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Bandagem/atadura Tipo: Elástica Modelo: Não Aderente Material: Malha De Tecido Sintético E Algodão Dimensão: Cerca De 12 Cm X 2,2 M Cor: C/ Cor Embalagem: Embalagem Individual Em Rolo Tipo Uso: Uso Único. Embalagem Individual.",
-    "quantidade": 16070.0,
-    "unidade": "Rolo",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter intravenoso nº 14 com dispositivo de segurança. Cateter Periférico Material Cateter: Polímero Radiopaco Aplicação: Venoso Material Agulha: Agulha Aço Inox Diametro: 14 GAU Comprimento: Cerca 50 MM Conector: Conector Padrão Componente 1: Câmara Refluxo C/ Filtro Componente 2: C/ Sistema Segurança Segundo Nr/32 Tipo Uso: Estéril, Descartável, Embalagem Individual.",
-    "quantidade": 3047.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter intravenoso nº 16 com dispositivo de segurança. Cateter Periférico Material Cateter: Polímero Radiopaco Aplicação: Venoso Material Agulha: Agulha Aço Inox Diametro: 16 GAU Comprimento: Cerca 30 MM Conector: Conector Padrão Componente 1: Câmara Refluxo C/ Filtro Componente 2: C/ Sistema Segurança Segundo Nr/32 Tipo Uso: Estéril, Descartável, Embalagem Individual.",
-    "quantidade": 2997.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Nasal Para Oxigênio Modelo: Tipo Óculos Aplicação: P/Oxigenoterapia Material: Tubo E Pronga De Silicone Conector: Compatível C/ Fonte O2 Tamanho: Adulto Comprimento: Cerca De 2,5 M Esterilidade: Não Estéril, Uso Único",
-    "quantidade": 7425.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Nasal Para Oxigênio Modelo: Tipo Óculos Aplicação: P/Oxigenoterapia Material: Tubo. E Pronga De Silicone Conector: Compatível C/ Fonte O2 Tamanho: Infantil/pediátrico Comprimento: Cerca De 2,5 M Esterilidade: Não Estéril, Uso Único",
-    "quantidade": 3873.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Periférico Aplicação: Venoso Modelo: Tipo Escalpe Material Agulha: Agulha Aço Inox Diametro: 21 GAU Componente Adicional: C/ Asa De Fixação, Tubo Extensor Conector: Conector Padrão C/ Tampa Tipo Uso: Estéril, Descartável, Embalagem Individual.",
-    "quantidade": 14252.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Periférico Aplicação: Venoso Modelo: Tipo Escalpe Material Agulha: Agulha Aço Inox Diametro: 23 GAU Componente Adicional: C/ Asa De Fixação, Tubo Extensor Conector: Conector Padrão C/ Tampa Tipo Uso: Estéril, Descartável, Embalagem Individual.",
-    "quantidade": 14402.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter Periférico Aplicação: Venoso Modelo: Tipo Escalpe Material Agulha: Agulha Aço Inox Diametro: 25 GAU Componente Adicional: C/ Asa De Fixação, Tubo Extensor Conector: Conector Padrão C/ Tampa Tipo Uso: Estéril, Descartável, Embalagem Individual.",
-    "quantidade": 8232.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Gaze Uso Em Saúde  Modelo: Compressa C/ Dobras E Camadas Material: Tecido 100% Algodão Densidade: Cerca De 13 Fios / Cm2 Radiopacidade: Sem Elemento Radiopaco Dimensão Fechada: Cerca De 10 X 10 Cm Esterilidade: Estéril, Uso Único. Pacote com 10 unidades",
-    "quantidade": 99315.0,
-    "unidade": "Pacote",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Gaze Uso Em Saúde Modelo: Compressa C/ Dobras E Camadas Material: Tecido 100% Algodão Densidade: Cerca De 13 Fios / Cm2 Radiopacidade: Sem Elemento Radiopaco Dimensão Fechada: Cerca De 7,5 X 7,5 Cm Esterilidade: Não Estéril, Uso Único. Pacote c/ 500 unidades",
-    "quantidade": 23960.0,
-    "unidade": "Pacote",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Lanceta Material Lâmina: Aço Inoxidável,Ponta Afiada,Trifacetada Uso: Descartável Características Adicionais: Estéril, Embalagem Individual Tipo: Com Sistema Retrátil, Agulha 28G, Profundidade 1,5mm. Caixa c/ 100 unidades",
-    "quantidade": 10610.0,
-    "unidade": "Caixa",
-    "valor_total": 0,
-    "linhas": [
-     "glicosímetro e tiras"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material: Polipropileno Capacidade: 1 ML Tipo Bico: Bico Central Luer Lock Ou Slip Tipo Vedação: Êmbolo De Borracha Adicional: Graduada (Escala Ml), Numerada Esterilidade: Estéril, Descartável Apresentação: Embalagem Individual",
-    "quantidade": 30500.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material: Polipropileno Capacidade: 1 ML Tipo Bico: Bico Central Luer Lock Tipo Vedação: Êmbolo De Borracha Adicional: Graduada (Escala Ml), Numerada Tipo Agulha: C/ Agulha 26 G X 1/2\" Esterilidade: Estéril, Descartável Apresentação: Embalagem Individual",
-    "quantidade": 52910.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material: Polipropileno Capacidade: 20 ML Tipo Bico: Bico Central Luer Lock Tipo Vedação: Êmbolo De Borracha Adicional: Graduada, Numerada Esterilidade: Estéril, Descartável Apresentação: Embalagem Individual",
-    "quantidade": 55400.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material: Polipropileno Capacidade: 20 ML Tipo Bico: Bico Central Luer Slip Tipo Vedação: Êmbolo De Borracha Adicional: Graduada, Numerada Esterilidade: Estéril, Descartável Apresentação: Embalagem Individual",
-    "quantidade": 70300.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material: Polipropileno Capacidade: 3 ML Tipo Bico: Bico Central Luer Slip Tipo Vedação: Êmbolo De Borracha Adicional: Graduada, Numerada Esterilidade: Estéril, Descartável Apresentação: Embalagem Individual",
-    "quantidade": 92700.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa Material: Polipropileno Capacidade: 60 ML Tipo Bico: Bico Tipo Cateter Tipo Vedação: Êmbolo De Borracha Adicional: Graduada, Numerada Esterilidade: Estéril, Descartável Apresentação: Embalagem Individual",
-    "quantidade": 8350.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "91338558000137-1-000125/2026",
-  "orgao": "MUNICIPIO DE GLORINHA",
-  "unidade": "Setor de Compras e Licitações",
-  "cidade": "Glorinha",
-  "objeto": "[Portal de Compras Públicas] - SMS - AQUISIÇÃO DE EQUIPAMENTOS DE SAÚDE (CADEIRA GINECOLÓGICA ELÉTRICA, NEGATOSCÓPIO E DETECTOR FETAL PORTATIL, AQUISIÇÃO DE EQUIPAMENTOS PARA A FÁRMACIA MUNICIPAL)",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 81973.05,
-  "abertura": "2026-12-03T10:00:00",
-  "encerramento": "2026-12-16T08:29:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/91338558000137/2026/125",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Glorinha-281/RPE-58-2026-2026-529829",
-  "total_itens": 12,
-  "itens_da_linha": [
-   {
-    "descricao": "Negatoscopio de 1 corpo, com chapa de aco esmaltada, com frente em acrilico translucido leitoso de alta difusao luminosa, Iluminacao por LED de alta eficiencia, com luz branca e uniforme, Sistema de fixacao de radiografias por presilhas ou roletes de pressao. Dimensoes aproximadas da area util: 0,37m largura x 0,47m altura. Garantia de 12 meses. Tensao 220V. Registro na ANVISA",
-    "quantidade": 2.0,
-    "unidade": "Unidade",
-    "valor_total": 831.52,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 831.52,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "87482535000124-1-002395/2026",
-  "orgao": "MUNICIPIO DE DOM PEDRITO",
-  "unidade": "Prefeitura Municipal de Dom Pedrito",
-  "cidade": "Dom Pedrito",
-  "objeto": "[Portal de Compras Públicas] - MATERIAL AMBULATORIAL PARA SECRETARIA DE SAÚDE- REGISTRO DE PREÇO",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-04T15:00:00",
-  "encerramento": "2026-12-16T08:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/87482535000124/2026/2395",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Dom-Pedrito-1520/RPE-174-2026-2026-530258",
-  "total_itens": 9,
-  "itens_da_linha": [
-   {
-    "descricao": "Esfigmomanometro para Obeso- Esfigmomanometro para obeso- Aparelho aneroide com bracadeira de nylon reforcada e fecho em velcro, projetado para bracos com maior circunferencia, geralmente acima de 18-20 cm. Possui manguito em PVC de alta durabilidade, manometro preciso (0-300 mmHg) com selo INMETRO, garantindo leituras confiaveis para pacientes com sobrepeso.",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva de procedimento com po tamanho M- luva de procedimento descartavel, nao esteril. latex. atoxica, levemente entalcada, antiderrapante, maior sensibilidade, ajuste adequado, resistencia e conforto, com registro na Anvisa, caixa com 100 unidades.",
-    "quantidade": 2500.0,
-    "unidade": "Caixa",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva de procedimento com po tamanho P- luva de procedimento descartavel, nao esteril. latex. atoxica, levemente entalcada, antiderrapante, maior sensibilidade, ajuste adequado, resistencia e conforto, com registro na Anvisa, caixa com 100 unidades.",
-    "quantidade": 2000.0,
-    "unidade": "Caixa",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva de procedimento com po tamanho PP/XP- luva de procedimento descartavel, nao esteril. latex. atoxica, levemente entalcada, antiderrapante, maior sensibilidade, ajuste adequado, resistencia e conforto, com registro na Anvisa, caixa com 100 unidades.",
-    "quantidade": 2000.0,
-    "unidade": "Caixa",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva de procedimento com po tamanho G- luva de procedimento descartavel, nao esteril. latex. atoxica, levemente entalcada, antiderrapante, maior sensibilidade, ajuste adequado, resistencia e conforto, com registro na Anvisa, caixa com 100 unidades.",
-    "quantidade": 2300.0,
-    "unidade": "Caixa",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva de procedimento com po tamanho GG - luva de procedimento descartavel, nao esteril. latex. atoxica, levemente entalcada, antiderrapante, maior sensibilidade, ajuste adequado, resistencia e conforto, com registro na Anvisa, caixa com 100 unidades.",
-    "quantidade": 1800.0,
-    "unidade": "Caixa",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": true
- },
- {
-  "id": "87958658000199-1-001237/2026",
-  "orgao": "SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES",
-  "unidade": "CELIC - SUBSECRETARIA DA ADMINISTRAÇÃO CENTRAL DE LICITAÇÕES",
-  "cidade": "Porto Alegre",
-  "objeto": "AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S): 0870-EQUIPAMENTOS/MATERIAIS MEDICO-HOSPITALARES/ENFERMAGEM;",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 479081.14,
-  "abertura": "2026-12-01T09:00:00",
-  "encerramento": "2026-12-16T09:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/87958658000199/2026/1237",
-  "link_sistema": "https://www.compras.rs.gov.br/editais/0624_2026/360197",
-  "total_itens": 11,
-  "itens_da_linha": [
-   {
-    "descricao": "AGULHA HIPODERMICA - 25MM X 0,7MM (22 GAUGES X 1 POLEGADA) DESCARTAVEL",
-    "quantidade": 22832.0,
-    "unidade": "cx",
-    "valor_total": 431524.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO CIRÚRGICO - POLIAMIDA (NYLON) 4.0 COM AGULHA 2,0 CM 3/8 CIRCULO 45CM",
-    "quantidade": 8732.0,
-    "unidade": "un",
-    "valor_total": 13359.96,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "FIO CIRÚRGICO - POLIGLACTINA 0 AGULHA 3.5 A 3.7 CM 5/8 CIRCULO",
-    "quantidade": 278.0,
-    "unidade": "un",
-    "valor_total": 3091.36,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "FIO CIRÚRGICO - POLIGLACTINA 2.0 AGULHA 4,0 CM 1/2 CIRCULO CILINDRICA",
-    "quantidade": 334.0,
-    "unidade": "un",
-    "valor_total": 2952.56,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "FIO CIRÚRGICO - POLIGLACTINA 3.0 AGULHA 2,0 CM 1/2 CIRCULO",
-    "quantidade": 264.0,
-    "unidade": "un",
-    "valor_total": 2653.2,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "FIO CIRÚRGICO - POLIPROPILENO 3.0 BIAGULHADO 2,5 CM 1/2 CIRCULO",
-    "quantidade": 144.0,
-    "unidade": "un",
-    "valor_total": 967.68,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "FIO CIRÚRGICO - POLIPROPILENO 5.0 BIAGULHADO 1,5 CM 1/2 CÍRCULO",
-    "quantidade": 120.0,
-    "unidade": "un",
-    "valor_total": 1188.0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "FIO CIRÚRGICO - SEDA 2.0 COM AGULHA 3,0 CM 3/8 CIRCULO",
-    "quantidade": 1052.0,
-    "unidade": "un",
-    "valor_total": 3987.08,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 459724.64,
-  "itens_principais": 7,
-  "exclusiva_me": false
- },
- {
-  "id": "13016717000173-1-000282/2026",
-  "orgao": "FUNDACAO DE SAUDE PUBLICA SAO CAMILO DE ESTEIO - FSPSCE",
-  "unidade": "Fundação de Saúde Pública São Camilo de Esteio",
-  "cidade": "Esteio",
-  "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL MÉDICO DIVERSOS, PARA UM PERÍODO DE 12 MESES",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 856050.2,
-  "abertura": "2026-11-16T15:00:00",
-  "encerramento": "2026-12-16T09:20:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/13016717000173/2026/282",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Fundacao-de-Saude-Publica-Sao-Camilo-de-Esteio-1126/PE-95-2026-2026-525691",
-  "total_itens": 95,
-  "itens_da_linha": [
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 10,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 436000",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 263.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 12,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 436001",
-    "quantidade": 60.0,
-    "unidade": "Unidade",
-    "valor_total": 270.6,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 14  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 435995",
-    "quantidade": 200.0,
-    "unidade": "Unidade",
-    "valor_total": 972.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 16,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 435999",
-    "quantidade": 2000.0,
-    "unidade": "Unidade",
-    "valor_total": 9900.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 18,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 435997",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 4250.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 20  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 436078",
-    "quantidade": 180.0,
-    "unidade": "Unidade",
-    "valor_total": 892.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 22,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 436077",
-    "quantidade": 120.0,
-    "unidade": "Unidade",
-    "valor_total": 580.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 24,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 436836",
-    "quantidade": 30.0,
-    "unidade": "Unidade",
-    "valor_total": 154.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 3 vias,  em látex  siliconizada , descartável, estéril nº 16,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 436838",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 698.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 3 vias,  em látex  siliconizada , descartável, estéril nº 18  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 436837",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 695.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 3 vias,  em látex  siliconizada , descartável, estéril nº 20  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 438578",
-    "quantidade": 60.0,
-    "unidade": "Unidade",
-    "valor_total": 417.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 3 vias,  em látex  siliconizada , descartável, estéril nº 22  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 438575",
-    "quantidade": 40.0,
-    "unidade": "Unidade",
-    "valor_total": 266.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 3 vias,  em látex  siliconizada , descartável, estéril nº 24  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 438576",
-    "quantidade": 40.0,
-    "unidade": "Unidade",
-    "valor_total": 252.4,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta estéril, nº 6. , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 435903",
-    "quantidade": 600.0,
-    "unidade": "Unidade",
-    "valor_total": 708.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta estéril, nº 4 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 435905",
-    "quantidade": 400.0,
-    "unidade": "Unidade",
-    "valor_total": 424.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta estéril, nº8 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 435904",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 550.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa  estéril, nº10. , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT438983",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 750.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa estéril, nº14 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 438985",
-    "quantidade": 300.0,
-    "unidade": "Unidade",
-    "valor_total": 552.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa estéril, nº18 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT438987",
-    "quantidade": 300.0,
-    "unidade": "Unidade",
-    "valor_total": 702.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa estéril, nº20 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 435911",
-    "quantidade": 300.0,
-    "unidade": "Unidade",
-    "valor_total": 780.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 6,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 435996",
-    "quantidade": 200.0,
-    "unidade": "Unidade",
-    "valor_total": 1254.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 8,  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 435998",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 605.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda vesical de demora Folley 2 vias,  em látex  siliconizada , descartável, estéril nº 26  embalada individualmente , validade mínima de 24 meses. com registro na ANVISA. CATMAT 438574",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 151.2,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda uretral, siliconizada para sondagem de alívio, número 10. Validade mínima de  36 meses. Estéril. com registro na ANVISA. CATMAT 438412",
-    "quantidade": 600.0,
-    "unidade": "Unidade",
-    "valor_total": 750.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda Uretral, siliconizada para sondagem de alívio, número 12. Validade mínima de 36  meses. Estéril. CATMAT 437443",
-    "quantidade": 2000.0,
-    "unidade": "Unidade",
-    "valor_total": 2220.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda Uretral, siliconizada para sondagem de alívio, número 14. Validade mínima de 36 meses. Estéril. Embaladas individualmete, com registro da ANVISA. CATMAT 438410",
-    "quantidade": 360.0,
-    "unidade": "Unidade",
-    "valor_total": 406.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda Uretral, siliconizada para sondagem de alívio, número 16. Validade mínima de 36 meses. Estéril. Embaladas individualmete, com registro da ANVISA. CATMAT 438411",
-    "quantidade": 120.0,
-    "unidade": "Unidade",
-    "valor_total": 211.2,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda Uretral, siliconizada para sondagem de alívio, número 18. Validade mínima de 36 meses. Estéril. Embaladas individualmete, com registro da ANVISA. CATMAT 437438",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 155.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta estéril, nº 12. , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 438397",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 600.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa estéril, nº12 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT438984",
-    "quantidade": 300.0,
-    "unidade": "Unidade",
-    "valor_total": 510.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa estéril, nº16 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT438986",
-    "quantidade": 300.0,
-    "unidade": "Unidade",
-    "valor_total": 690.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa estéril, nº22  , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT435912",
-    "quantidade": 300.0,
-    "unidade": "Unidade",
-    "valor_total": 894.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda Uretral, siliconizada para sondagem de alívio, número 04. Validade mínima de 36 meses. Estéril. Embaladas individualmete, com registro da ANVISA. CATMAT 439069",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 495.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda Uretral, siliconizada para sondagem de alívio, número 06. Validade mínima de 36 meses. Estéril. Embaladas individualmete, com registro da ANVISA. CATMAT 437437",
-    "quantidade": 600.0,
-    "unidade": "Unidade",
-    "valor_total": 672.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda Uretral, siliconizada para sondagem de alívio, número 08. Validade mínima de 36 meses. Estéril. Embaladas individualmete, com registro da ANVISA. CATMAT 437440",
-    "quantidade": 600.0,
-    "unidade": "Unidade",
-    "valor_total": 654.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda Uretral, siliconizada para sondagem de alívio, número 20. Validade mínima de 36 meses. Estéril. Embaladas individualmete, com registro da ANVISA. CATMAT 437444",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 158.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta  estéril, n°10 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 435906",
-    "quantidade": 200.0,
-    "unidade": "Unidade",
-    "valor_total": 262.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta  estéril, nº14 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 438398",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 1630.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta estéril, nº16 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 438399",
-    "quantidade": 200.0,
-    "unidade": "Unidade",
-    "valor_total": 306.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta  estéril, nº18 , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 438400",
-    "quantidade": 200.0,
-    "unidade": "Unidade",
-    "valor_total": 420.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica curta  estéril, nº20  , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 438951",
-    "quantidade": 200.0,
-    "unidade": "Unidade",
-    "valor_total": 410.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa  estéril, nº 4  , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT 438401",
-    "quantidade": 200.0,
-    "unidade": "Unidade",
-    "valor_total": 304.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Sonda nasogástrica longa estéril, nº6  , descartável, em PVC, conector padrão com  tampa, ponta distal com orifícios laterais, embalagem individual  Validade mínima de 36 meses. com registro na ANVISA. CATMAT437216",
-    "quantidade": 200.0,
-    "unidade": "Unidade",
-    "valor_total": 322.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Caneta Eletrocirúrgica, MONOPOLAR, descartável, com desenho ergonômico, teclas de comando manual para corte e coagulação, cabo de encaixe com conector perfeitamente compatível ao equipamento de eletrocoagulação do tipo bisturi elétrico, 3 PINOS, esteriliz",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 16410.0,
-    "linhas": [
-     "foco e mesa cirúrgica"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Atadura algodão ortopédico 10cm x 1,80 m. 100% algodão . Não estéril,  enroladas em papel apropriado. Com registro na ANVISA. Embaladas em pacotes com 12 unidades. CATMAT 448246.",
-    "quantidade": 1800.0,
-    "unidade": "Rolo",
-    "valor_total": 2142.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Atadura algodão ortopédico 20cm x 1,80 m. 100% algodão . Não estéril,  enroladas em papel apropriado. Com registro na ANVISA. Embaladas em pacotes com 12 unidades. CATMAT(448248)",
-    "quantidade": 4000.0,
-    "unidade": "Rolo",
-    "valor_total": 7240.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SISTEMA FECHADO COM SONDA ATRAUMÁTICA DE PONTA ARREDONDADA ENVOLTA EM LUVA DE PVC SILICONIZADO 6FR - Sonda de aspiração traqueal calibre nº 6, em PVC , flexível, transparente, ponta atraumática, com escala graduada, orifícios na extremidade para aspiração",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 4827.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SISTEMA FECHADO COM SONDA ATRAUMÁTICA DE PONTA ARREDONDADA ENVOLTA EM LUVA DE PVC SILICONIZADO 8FR - Sonda de aspiração traqueal calibre nº 8, em PVC , flexível, transparente, ponta atraumática, com escala graduada, orifícios na extremidade para aspiração",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 4123.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SISTEMA FECHADO COM SONDA ATRAUMÁTICA DE PONTA ARREDONDADA ENVOLTA EM LUVA DE PVC SILICONIZADO 10FR - Sonda de aspiração traqueal calibre nº 10, em PVC , flexível, transparente, ponta atraumática, com escala graduada, orifícios na extremidade para aspiraç",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 1637.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SISTEMA FECHADO COM SONDA ATRAUMÁTICA DE PONTA ARREDONDADA ENVOLTA EM LUVA DE PVC SILICONIZADO 14FR - Sonda de aspiração traqueal calibre nº 14, em PVC , flexível, transparente, ponta atraumática, com escala graduada, orifícios na extremidade para aspiraç",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 3146.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SISTEMA FECHADO COM SONDA ATRAUMÁTICA DE PONTA ARREDONDADA ENVOLTA EM LUVA DE PVC SILICONIZADO 16FR - Sonda de aspiração traqueal calibre nº 16, em PVC , flexível, transparente, ponta atraumática, com escala graduada, orifícios na extremidade para aspiraç",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 3096.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 80780.9,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001120/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar (CATETERES, FIOS, SONDAS, TUBOS E OUTROS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e Filiais, conforme especificações e condições constantes deste edital e seus anexos.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-25T12:00:00",
-  "encerramento": "2026-12-16T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1120",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104530",
-  "total_itens": 55,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 27368\nEspecificação: CATETER INTRAVENOSO RADIOPACO PERIFERICO N.18, PRONTO USO DESCARTAVEL, C/SISTEMA DE SEGURANCA QUE ATENDA A NR.32 - \nUnidade: UNIDADE",
-    "quantidade": 56760.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 31698\nEspecificação: LUVA CIRURGICA HIPOALERGENICA EM BORRACHA SINTETICA ISENTA DE LATEX, SEM TALCO (SEM PO), C/ALTA SENSIBILIDADE TATIL, C/BAINHA, FORMATO ANATOMICO, ESTERIL, DESCARTAVEL, PAR, TAM. N.6,5 - C/C.A. - \nUnidade: PAR",
-    "quantidade": 13800.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001124/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospitalar (PINÇAS E OUTROS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e Filiais, conforme especificações e condições constantes deste edital e seus anexos.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-01T09:00:00",
-  "encerramento": "2026-12-16T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1124",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104617",
-  "total_itens": 17,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 14803\nEspecificação: RESERVATORIO DE O2 P/ RESSUSCITADOR C/ CAPACIDADE DE 2300 a 2600ml,\nEM POLIPROPILENO, C/ VALVULA COMPATIVEL P/ ENCAIXE NO RESSUSCITADOR MANUAL DA\nMARCA AMBU, REPROCESSAVEL -\nUnidade: UNIDADE",
-    "quantidade": 84.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001127/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente pregão tem por objeto Órteses e Próteses e Materiais Especiais (PICCS COM COMODATO), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e Filiais, descritas no Anexo I neste Edital, conforme condições estabelecidas na Portaria GM/MS 2.036, de 04.11.2002.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-11-30T16:45:00",
-  "encerramento": "2026-12-16T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1127",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104722",
-  "total_itens": 5,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 39479\nEspecificação: CATETER DE ACESSO VENOSO CENTRAL P/ INSERCAO PERIFERICA (PICC), 4F, MONO LUMEN C/ MICROINTRODUTOR RADIOPLACO, S/ LATEX, EMB. ESTERIL. EM COMODATO 2 EQUIP. DE ULTRASSOM - Fio-guia em nitinol, cateter introdutor 20g, agulha introdutora 21g, bisturi, seringa, tampa de extremidade, estabilizador de cateter, banda elástica, fita métrica, conj. de derivações.\nUnidade: UN",
-    "quantidade": 72.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 39480\nEspecificação: CATETER DE ACESSO VENOSO CENTRAL POR INSERCAO PERIFERICA (PICC) 5F, MONO LUMEN C/MICROINTRODUTOR RADIOPACO, S/ LATEX, EMBLAGEM ESTERIL.EM COMODATO 2 EQUIPAMENTOS DE ULTRASSOM - Poliuretano, fio guia nitinol, introdutor 20G, agulha introdutora 21G, bisturi, seringa, banda elástica, cj de derivações ECG, suporte sensor na ponta, alta pressão e volume.\nUnidade: UNIDAD",
-    "quantidade": 24.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 39477\nEspecificação: CATETER DE ACESSO VENOSO CENTRAL POR INSERCAO PERIFERICA (PICC) 5F, POLIURETANO, FIO GUIA NITINOL, INTRODUTOR 20G, DUPLO LUMEN C/MICROINTRODUTOR RADIOPACO, SEM LATEX, EMBLAGEM ESTERIL.  - Com agulha introdutora 21G, bisturi, seringa, tampa, banda elástica, fita métrica, cj derivações ECG, sensor na ponta, alta pressão e volume. Em comodato 2 aparelhos de ultrassom.",
-    "quantidade": 204.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "87862397000109-1-001040/2026",
-  "orgao": "MUNICIPIO DE GUAPORE",
-  "unidade": "PREFEITURA MUNICIPAL",
-  "cidade": "Guaporé",
-  "objeto": "AQUISICAO DE CADEIRAS DE RODAS DESTINADAS AO ATENDIMENTO DAS NECESSIDADES DOS DIFERENTES SETORES DA SECRETARIA MUNICIPAL DE SAUDE DE GUAPORE RS COM RECURSOS PROVENIENTES DA EMENDA IMPOSITIVA N 48 DE AUTORIA DO VEREADOR EDELVAN BALBINOTTI.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 14715.66,
-  "abertura": "2026-12-03T09:00:00",
-  "encerramento": "2026-12-16T13:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/87862397000109/2026/1040",
-  "link_sistema": " ",
-  "total_itens": 2,
-  "itens_da_linha": [
-   {
-    "descricao": "Cadeira de rodas  capacidade para ate 120kg  com as seguintes especificacoes tecnicas aproximadas     Construida em aco    Estrutura dobravel em duplo X tubular    Pintura eletrostatica epoxi cor padrao preto    Assento e encosto nylon almofadado    Rodas traseiras de 24  rolamentadas  injetadas em nylon com pneus macicos    Rodas dianteiras de 6  macicas rolamentadas. Garfos dianteiros em nylon  ",
-    "quantidade": 21.0,
-    "unidade": "UNIDADE",
-    "valor_total": 10662.54,
-    "linhas": [
-     "cadeira de rodas/banho"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CADEIRA DE BANHO EM ACO CARBONO PARA USO SANITARIO E CHUVEIRO  COM ASSENTO SANITARIO REMOVIVEL  APOIO PARA OS BRACOS FIXOS  APOIO PARA OS PES ESCAMOTEAVEIS  FREIOS BILATERAIS  RODAS TRASEIRAS ARO 06  GIRATORIAS COM PNEUS MACICOS  RODAS DIANTEIRAS ARO 06  COM PNEUS MACICOS POSICIONADAS NA PARTE INTERNA DA CADEIRA  ENCOSTO EM NYLON  LARGURA DO ASSENTO  39 CM  PROFUNDIDADE DO ASSENTO  40 CM  ALTURA D",
-    "quantidade": 24.0,
-    "unidade": "UNIDADE",
-    "valor_total": 4053.12,
-    "linhas": [
-     "cadeira de rodas/banho"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 14715.66,
-  "itens_principais": 2,
-  "exclusiva_me": false
- },
- {
   "id": "93244606000153-1-000136/2026",
   "orgao": "MUNICIPIO DE INHACORA",
   "unidade": "Fundo Municipal da Saude",
@@ -10523,6 +9025,37 @@
   "exclusiva_me": false
  },
  {
+  "id": "91566885000146-1-000084/2026",
+  "orgao": "MUNICIPIO DE PROTASIO ALVES",
+  "unidade": "MUNICIPIO DE PROTASIO ALVES",
+  "cidade": "Protásio Alves",
+  "objeto": "AQUISIÇÃO DE 02 (DOIS) VEÍCULOS AUTOMOTORES TIPO MINIVAN, COM CAPACIDADE PARA 07 (SETE) OCUPANTES E 01 (UM) VEÍCULO TIPO VAN COM ACESSIBILIDADE ATRAVÉS DE PLATAFORMA, COM CAPACIDADE MÍNIMA DE 02 (DOIS) USUÁRIOS EM CADEIRA DE RODAS, DESTINADOS À SECRETARIA MUNICIPAL DE SAÚDE DE PROTÁSIO ALVES/RS. AQUISIÇÃO DE 02 (DOIS) VEÍCULOS, TIPO PICAPE, COM CAPACIDADE PARA 02 (DOIS) OCUPANTES, INCLUINDO O MOTORISTA, DESTINADOS À SECRETARIA MUNICIPAL DE OBRAS E TRÂNSITO DE PROTÁSIO ALVES/RS.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": false,
+  "valor_estimado": 974270.37,
+  "abertura": "2026-12-16T15:30:00",
+  "encerramento": "2026-12-30T08:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/91566885000146/2026/84",
+  "link_sistema": null,
+  "total_itens": 3,
+  "itens_da_linha": [
+   {
+    "descricao": "VEÍCULO - Veículo automotor tipo VAN, novo, zero quilômetro, sem uso anterior;\r\nAno de fabricação mínimo 2026 modelo 2027;\r\nCarroceria original de fábrica, destinada ao transporte de passageiros;\r\nTeto alto, proporcionando espaço interno adequado para circulação e acomodação dos passageiros;\r\nMotorização a diesel;\r\nMotor turboalimentado;\r\nPotência mínima de 130 CV; Transmissão manual ou automática",
+    "quantidade": 1.0,
+    "unidade": "UN",
+    "valor_total": 427770.87,
+    "linhas": [
+     "cadeira de rodas/banho"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 427770.87,
+  "itens_principais": 1,
+  "exclusiva_me": false
+ },
+ {
   "id": "92787118000120-1-001140/2026",
   "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
   "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
@@ -11048,6 +9581,92 @@
   "valor_itens_da_linha": 0,
   "itens_principais": 0,
   "exclusiva_me": false
+ },
+ {
+  "id": "88489786000101-1-000229/2026",
+  "orgao": "MUNICIPIO DE SAO BORJA",
+  "unidade": "Prefeitura Municipal de São Borja",
+  "cidade": "São Borja",
+  "objeto": "[Portal de Compras Públicas] - Registro de preços para aquisição de equipamentos médico-hospitalares e ambulatoriais.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 121408.34,
+  "abertura": "2026-12-16T10:00:00",
+  "encerramento": "2027-01-07T08:29:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/88489786000101/2026/229",
+  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Sao-Borja-1482/RPE-71-2026-2026-530892",
+  "total_itens": 16,
+  "itens_da_linha": [
+   {
+    "descricao": "NEBULIZADOR PORTATIL, ALIMENTACAO: BIVOLT - NEBULIZADOR PORTATIL, ALIMENTACAO: BIVOLT  METODO DE NEBULIZACAO: CAVITACAO POR ULTRASSOM  POTENCIA DE ENTRADA: 25-35VA, FREQUENCIA DE OSCILACAO: 2,4MHZ, ACIONAMENTO: BOTAO LIGA/DESLIGA, LED INDICADOR: INALADOR/NEBULIZADOR LIGADO E FALTA DE AGUA  TAMANHO DAS PARTiCULAS: 80% MENORES DO QUE 5 MICRA (1000 MICRA = 1MM) FUSiVEIS: FUSiVEL 2,0 A 250V~ACAO RETAR",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 1499.7,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "OTOSCOPIO CLiNICO, MODELO PORTATIL - OTOSCOPIO CLiNICO, MODELO PORTATIL, ALIMENTACAO A PILHA, COM LAMPADA DE FIBRA OTICA E LENTE DE AUMENTO.VOLTAGEM: NAO APLICAVEL. UTILIZA 2 PILHAS AA. DIMENSOES DO PRODUTO (CM): 16,5 X 2,8 X 4,4 CM. FUNCIONAMENTO SEM FIO (REQUER DUAS PILHAS AA). DESLIGAMENTO AUTOMATICO. DIAMETRO DO CABO: 2,3 CM. ALTURA TOTAL: 16,5 CM. PESO DO APARELHO (SEM PILHAS): 60 G. AJUSTE D",
+    "quantidade": 16.0,
+    "unidade": "Unidade",
+    "valor_total": 3323.36,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "OXiMETRO DIGITAL DEDO, PORTATIL - OXiMETRO DIGITAL DEDO, PORTATIL, TELA COM DESLIGAMENTO AUTOMATICO, INFORMA SATURACAO E FREQUENCIA CARDiACA.MATERIAL ABS, FORMATO DE EXIBICAO: DISPLAY LED, DISPLAY DE SATURACAO DE OXIGENIO:70-100%, EXIBICAO DE TAXA DE PULSO: 30-240 BPM, FONTE DE ALIMENTACAO: 2 PILHAS AA (NAO INCLUiDAS), FAIXA DE TENSAO: 2.6-3.6V, CONSUMO DE ENERGIA:MENOS DE 30MA, SATURACAO DE OXIGE",
+    "quantidade": 55.0,
+    "unidade": "Unidade",
+    "valor_total": 3304.4,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "CAIXA TERMICA COM TERMOMETRO DIGITAL CAPACIDADE 15 LITROS - CAIXA TERMICA COM TERMOMETRO DIGITAL EXTERNO QUE MEDE A TEMPERATURA ATUAL, MAXIMA E MiNIMA DO CONTEuDO INTERNO CAPACIDADE 15 LITROS, DIMENSOES INTERNAS: APROXIMADAMENTE 24X21,7X31,5CM, DIMENSOES EXTERNAS APROXIMADAMENTE: 29,5X26X38,5CM, ALCA EM PP (POLIPROPILENO) PAREDE EXTERNA EM PAD (POLIETILENO DE ALTA DENSIDADE) ENTRE PAREDES DE PU (P",
+    "quantidade": 11.0,
+    "unidade": "Unidade",
+    "valor_total": 2715.79,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "MACA GINECOLOGICA - MACA GINECOLOGICA COM GABINETE,ESTRUTURA: FABRICADA EM MDF DE 15MM COM REVESTIMENTO MELAMiNICO DE BAIXA PRESSAO, OFERECE GBINETE COM 2 PORTAS E 3 GAVETAS PARA ARMAZENAMENTO DE INSTRUMENTAL E MATERIAIS UTILIZADOS NA REALIZACAO DOS EXAMES; NA COR BRANCA; LEITO ACOLCHOADO, CONFECCIONADO EM ESPUMA DE DENSIDADE 28KG/M (D28), REVESTIDO EM COURVIN OU CORINO,NA COR ROSA CLARO;DIMENSOES",
+    "quantidade": 4.0,
+    "unidade": "Unidade",
+    "valor_total": 17684.12,
+    "linhas": [
+     "maca"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "ESTETOSCOPIO DUPLO, POSSUI DOIS TIPOS DE AUSCULTADORES - ESTETOSCOPIO DUPLO ADULTO E PEDIATRICO, EM ACO INOX, DE ALTA SENSIBILIDADE.POSSUIR ASCULTADOR PARA MEDICAO DE ALTA E BAIXA FREQUENCIA,COM OTIMA PERFORMANCE,DESIGN AVANCADO,OLIVAS MACIAS E ANATOMICAS EM SILICONE.COMPOSICAO: ASCULTADOR:ACO INOX DE ALTA QUALIDADE, DURABILIDADE E FACIL DESINFECCAO,COM DIAFRAGMAS EM AMBOS OS LADOS,PARA USO ADULTO",
+    "quantidade": 50.0,
+    "unidade": "Unidade",
+    "valor_total": 14162.5,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   }
+  ],
+  "valor_itens_da_linha": 42689.87,
+  "itens_principais": 6,
+  "exclusiva_me": true
  },
  {
   "id": "15126437000305-1-004847/2026",
@@ -12728,5 +11347,564 @@
   "valor_itens_da_linha": 0,
   "itens_principais": 6,
   "exclusiva_me": false
+ },
+ {
+  "id": "00394429000100-1-003376/2026",
+  "orgao": "COMANDO DA AERONAUTICA",
+  "unidade": "BASE AÉREA DE SANTA MARIA",
+  "cidade": "Santa Maria",
+  "objeto": "AQUISIÇÃO DE MATERIAL DE CONSUMO HOSPITALAR",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 602990.76,
+  "abertura": "2026-12-16T08:00:00",
+  "encerramento": "2027-03-08T09:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/00394429000100/2026/3376",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=12064305001432026",
+  "total_itens": 178,
+  "itens_da_linha": [
+   {
+    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 25 g x 3/4\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 500.0,
+    "unidade": "Caixa 100 UN",
+    "valor_total": 8900.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 25 g x 1/2\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock em plástico, tipo fixação: protetor plástico, característica adicional: com sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 500.0,
+    "unidade": "Caixa 100 UN",
+    "valor_total": 9400.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 18 g x 1 1/2\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 1000.0,
+    "unidade": "Caixa 100 UN",
+    "valor_total": 20360.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Atadura Crepom tipo: cerca de 13 fios / cm², material: faixa de tecido 100% algodão, largura: cerca de 30 cm, comprimento em repouso: rolo cerca de 1,8 m, esterilidade: estéril",
+    "quantidade": 150.0,
+    "unidade": "Embalagem 1 UN",
+    "valor_total": 318.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Atadura Crepom tipo: cerca de 13 fios / cm², material: faixa de tecido 100% algodão, largura: cerca de 10 cm, comprimento em repouso: rolo cerca de 1,8 m, esterilidade: estéril",
+    "quantidade": 300.0,
+    "unidade": "Embalagem 1 UN",
+    "valor_total": 570.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Atadura Crepom tipo: cerca de 13 fios / cm², material: faixa de tecido 100% algodão, largura: cerca de 20 cm, comprimento em repouso: rolo cerca de 1,8 m, esterilidade: estéril",
+    "quantidade": 200.0,
+    "unidade": "Embalagem 1 UN",
+    "valor_total": 400.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Atadura Crepom tipo: cerca de 13 fios / cm², material: faixa de tecido 100% algodão, largura: cerca de 6 cm, comprimento em repouso: rolo cerca de 1,8 m, esterilidade: estéril",
+    "quantidade": 300.0,
+    "unidade": "Embalagem 1 UN",
+    "valor_total": 450.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 14, comprimento: cerca 50, conector: conector padrão, componente 1: câmara refluxo c/ filtro, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 150.0,
+    "unidade": "Unidade",
+    "valor_total": 415.5,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 16, comprimento: cerca 50, conector: conector padrão, componente 1: câmara refluxo c/ filtro, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 150.0,
+    "unidade": "Unidade",
+    "valor_total": 415.5,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 18, comprimento: cerca 30, componente adicional: c/ asa de fixação, tubo extensor c/ clamp, conector: conector padrão c/ injetor lateral, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 250.0,
+    "unidade": "Unidade",
+    "valor_total": 457.5,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 20, comprimento: cerca 30, conector: conector padrão, componente 1: câmara refluxo c/ filtro, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 2000.0,
+    "unidade": "Unidade",
+    "valor_total": 5440.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 22, comprimento: cerca 25, conector: conector padrão, componente 1: câmara refluxo c/ filtro, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 4000.0,
+    "unidade": "Unidade",
+    "valor_total": 11600.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 24, comprimento: cerca 20, conector: conector padrão, componente 1: câmara refluxo c/ filtro, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 1500.0,
+    "unidade": "Unidade",
+    "valor_total": 4350.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Nasal Para Oxigênio modelo: tipo óculos, aplicação: p/ oxigenoterapia, material: tubo e pronga de silicone, conector: compatível c/ fonte o2, tamanho: adulto, comprimento: cerca de 2,5 m, esterilidade: não estéril, uso único",
+    "quantidade": 100.0,
+    "unidade": "Unidade",
+    "valor_total": 497.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Nasal Para Oxigênio modelo: tipo óculos, aplicação: p/ oxigenoterapia, material: tubo e pronga de silicone, conector: compatível c/ fonte o2, tamanho: infantil, comprimento: cerca de 2,5 m, esterilidade: não estéril, uso único",
+    "quantidade": 50.0,
+    "unidade": "Unidade",
+    "valor_total": 154.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Gaze Uso Em Saúde modelo: compressa c/ dobras e camadas, material: tecido 100% viscose / rayon, densidade: cerca de 13 fios / cm2, radiopacidade: sem elemento radiopaco, dimensão fechada: cerca de 7,5 x 7,5 cm, esterilidade: estéril, uso único",
+    "quantidade": 4000.0,
+    "unidade": "Embalagem 10 UN",
+    "valor_total": 3600.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Gaze Uso Em Saúde modelo: compressa c/ dobras e camadas, material: tecido 100% algodão, densidade: cerca de 13 fios / cm2, radiopacidade: sem elemento radiopaco, dimensão fechada: cerca de 7,5 x 7,5 cm, esterilidade: estéril, uso único",
+    "quantidade": 100.0,
+    "unidade": "Embalagem 500 UN",
+    "valor_total": 3200.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Compressa Campo Operatório tipo: sem pré-encolhimento, dimensão: cerca de 45 x 50, material: 100% algodão, radiopacidade: c/ elemento radiopaco, fixação: c/ dispositivo de fixação, esterilidade: estéril, uso único",
+    "quantidade": 100.0,
+    "unidade": "Embalagem 50 UN",
+    "valor_total": 11500.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fita Adesiva - Uso Cutâneo tipo: esparadrapo impermeável, material dorso: à base de algodão e fibra sintética, tipo de adesivo: c/ látex natural, largura da fita: cerca de 100 mm, cor: c/ cor, apresentação: rolo c/ capa protetora, esterilidade: não estéril",
+    "quantidade": 100.0,
+    "unidade": "Unidade",
+    "valor_total": 1490.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fita Adesiva - Uso Cutâneo tipo: esparadrapo impermeável, material dorso: à base de algodão e fibra sintética, tipo de adesivo: c/ látex natural, largura da fita: cerca de 50 mm, cor: c/ cor, apresentação: rolo c/ capa protetora, esterilidade: não estéril",
+    "quantidade": 80.0,
+    "unidade": "Unidade",
+    "valor_total": 583.2,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: poliglactina violeta, modelo fio: multifilamentar, diâmetro fio: 0 / 1-0, comprimento fio: cerca de 70, tipo agulha: agulha 3/8 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 30, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 48.0,
+    "unidade": "Unidade",
+    "valor_total": 705.6,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: catgut simples, modelo fio: multifilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 20, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 96.0,
+    "unidade": "Unidade",
+    "valor_total": 1340.16,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: catgut simples, modelo fio: multifilamentar, diâmetro fio: 0 / 1-0, comprimento fio: cerca de 150, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 40, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 48.0,
+    "unidade": "Unidade",
+    "valor_total": 438.24,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: poliglactina violeta, modelo fio: multifilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cortante, comprimento agulha: cerca de 16, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 48.0,
+    "unidade": "Unidade",
+    "valor_total": 1056.0,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: seda preto, modelo fio: multifilamentar, diâmetro fio: 4-0, comprimento fio: cerca de 70, tipo agulha: agulha 1/2 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 20, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 24.0,
+    "unidade": "Unidade",
+    "valor_total": 110.88,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 2-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 30, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 60.0,
+    "unidade": "Unidade",
+    "valor_total": 366.0,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 3-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 24, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 96.0,
+    "unidade": "Unidade",
+    "valor_total": 249.6,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 3-0, comprimento fio: cerca de 70, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 20, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 144.0,
+    "unidade": "Unidade",
+    "valor_total": 381.6,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 5-0, comprimento fio: cerca de 70, tipo agulha: agulha 3/8 círculo, modelo agulha: cilíndrica, comprimento agulha: cerca de 14, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 96.0,
+    "unidade": "Unidade",
+    "valor_total": 374.4,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Fio De Sutura Agulhado material fio: nylon / poliamida preto, modelo fio: monofilamentar, diâmetro fio: 6-0, comprimento fio: cerca de 45, tipo agulha: agulha 3/8 círculo, modelo agulha: cortante reversa / invertida, comprimento agulha: cerca de 20, esterilidade: estéril, apresentação: embalagem individual",
+    "quantidade": 48.0,
+    "unidade": "Unidade",
+    "valor_total": 185.28,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Curativo / Cobertura aplicação: p/ ferida, aspecto físico: malha / gaze, composição: à base de celulose, componente 1: c/ acetato de celulose / rayon, componentes 5: c/ age, dimensão: cerca de 7,5 x 15, esterilidade: estéril",
+    "quantidade": 200.0,
+    "unidade": "Unidade",
+    "valor_total": 1740.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Lâmpada Halógena tensão nominal: 2,5, aplicação: otoscópio, modelo: 03400 welch allyn",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 407.52,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Lâmpada - Laringoscópio tipo: universal, tensão: 2,5, potência nominal: 3",
+    "quantidade": 5.0,
+    "unidade": "Unidade",
+    "valor_total": 164.2,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Lanceta material lâmina: aço inoxidável,ponta afiada,trifacetada, uso: descartável, características adicionais: estéril, embalagem individual, tipo: com sistema retrátil",
+    "quantidade": 700.0,
+    "unidade": "Unidade",
+    "valor_total": 252.0,
+    "linhas": [
+     "glicosímetro e tiras"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha natural - látex, superfície: superfície lisa, formato: anatômico, pó: com pó bioabsorvível, cor: c/ cor, tamanho: nº 6,5, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 100.0,
+    "unidade": "Par",
+    "valor_total": 242.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha natural - látex, superfície: superfície lisa, formato: anatômico, pó: com pó bioabsorvível, cor: c/ cor, tamanho: nº 7,0, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 110.0,
+    "unidade": "Par",
+    "valor_total": 266.2,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha natural - látex, superfície: superfície lisa, formato: anatômico, pó: com pó bioabsorvível, cor: c/ cor, tamanho: nº 7,5, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 100.0,
+    "unidade": "Par",
+    "valor_total": 200.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha natural - látex, superfície: superfície lisa, formato: anatômico, pó: com pó bioabsorvível, cor: c/ cor, tamanho: nº 8,0, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 50.0,
+    "unidade": "Par",
+    "valor_total": 97.5,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha natural - látex, superfície: superfície lisa, formato: anatômico, pó: com pó bioabsorvível, cor: c/ cor, tamanho: nº 8,5, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 50.0,
+    "unidade": "Par",
+    "valor_total": 108.5,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Pá Para Desfibrilador tipo equipamento: externo automático - dea, modelo: tipo eletrodo, adesiva, tamanho: adulto, apresentação*: par, compatibilidade: c/ compatibilidade específica, esterilidade: descartável",
+    "quantidade": 20.0,
+    "unidade": "Par",
+    "valor_total": 12740.0,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Pá Para Desfibrilador aplicação: externa, tamanho: infantil, apresentação*: par, compatibilidade: c/ compatibilidade específica, esterilidade: reutilizável",
+    "quantidade": 10.0,
+    "unidade": "Par",
+    "valor_total": 6000.0,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Seringa material: polipropileno, capacidade: 10, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, esterilidade: estéril, descartável, apresentação: embalagem individual",
+    "quantidade": 3000.0,
+    "unidade": "Unidade",
+    "valor_total": 1440.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Seringa material: polipropileno, capacidade: 1, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada (escala ui), numerada, esterilidade: estéril, descartável, apresentação: embalagem individual",
+    "quantidade": 600.0,
+    "unidade": "Unidade",
+    "valor_total": 300.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Seringa material: polipropileno, capacidade: 20, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, esterilidade: estéril, descartável, apresentação: embalagem individual",
+    "quantidade": 3000.0,
+    "unidade": "Unidade",
+    "valor_total": 1920.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Seringa material: polipropileno, capacidade: 3, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, esterilidade: estéril, descartável, apresentação: embalagem individual",
+    "quantidade": 4000.0,
+    "unidade": "Unidade",
+    "valor_total": 1800.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Seringa material: polipropileno, capacidade: 5, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, esterilidade: estéril, descartável, apresentação: embalagem individual",
+    "quantidade": 500.0,
+    "unidade": "Unidade",
+    "valor_total": 255.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Seringa material: polipropileno, capacidade: 60, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, esterilidade: estéril, descartável, apresentação: embalagem individual",
+    "quantidade": 30.0,
+    "unidade": "Unidade",
+    "valor_total": 118.5,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Tampa Protetora Uso Médico aplicação 1: p/ conectores - equipo, extensor, seringa, cateter, tipo: luer lock, material: polímero, tipo uso: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 15.0,
+    "unidade": "Unidade",
+    "valor_total": 504.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Termômetro Clínico ajuste: digital, escala: até 45, tipo*: uso axilar e oral, componentes: c/ alarmes, memória: memória última medição, embalagem: embalagem individual",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 260.0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   }
+  ],
+  "valor_itens_da_linha": 118123.88,
+  "itens_principais": 16,
+  "exclusiva_me": true
  }
 ]
