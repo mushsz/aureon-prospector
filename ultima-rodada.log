@@ -1,121 +1,96 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/49964605323 (push)
-17/12 00:08:32     [9/139] Santa Maria: 8 de 24 itens · 'Aquisição eventual e parcelada de instrumentais cirúrgicos para cirurg'
-17/12 00:08:35     [11/139] Caxias do Sul: 3 de 20 itens · 'Fornecimento de materiais médico-hospitalares processo 9.'
-17/12 00:08:37     [12/139] Montenegro: 8 de 500 itens · 'Material hospitalar, ambulatorial ou odontológico'
-17/12 00:08:39     [13/139] Bento Gonçalves: 21 de 191 itens · 'Aquisição de vacinas, medicamentos e materiais veterinários para os Ca'
-17/12 00:08:41     [14/139] Santa Maria: 16 de 71 itens · 'AQUISIÇÃO DE DISPOSITIVOS MÉDICOS - MATERIAIS NÃO COTADOS NOS PREGÕES '
-17/12 00:08:42     [15/139] Giruá: 1 de 1 itens · 'SOLICITAMOS REGISTRO DE PREÇO PARA AQUISIÇÃO DE OTOSCÓPIOS VISANDO ATE'
-17/12 00:08:45     [18/139] Porto Alegre: 9 de 58 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
-17/12 00:08:47     [20/139] Porto Alegre: 4 de 34 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
-17/12 00:08:48     [21/139] Pelotas: 1 de 16 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS, ODON'
-17/12 00:08:49     [22/139] Xangri-lá: 2 de 3 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE CARROS DE EMERGÊNCIA, BALA'
-17/12 00:08:50     [23/139] Porto Alegre: 3 de 19 itens · '[Portal de Compras Públicas] - Aquisição de material hospitalar - bald'
-17/12 00:08:51     [24/139] Porto Alegre: 1 de 8 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
-17/12 00:08:52     [25/139] Porto Alegre: 3 de 21 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
-17/12 00:08:54     [26/139] Porto Alegre: 1 de 22 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
-17/12 00:08:58     [30/139] Canguçu: 2 de 4 itens · 'REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CÂMARAS FRIAS E AUTOCLAVES PARA S'
-17/12 00:09:04     [33/139] Montenegro: 186 de 725 itens · 'MATERIAIS/EQUIPAMENTOS MÉDICO-HOSPITALARES'
-17/12 00:09:06     [34/139] Sapucaia do Sul: 3 de 23 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
-17/12 00:09:08     [36/139] Bagé: 4 de 258 itens · 'A aquisição de insumos e reagentes laboratoriais'
-17/12 00:09:09     [37/139] Novo Hamburgo: 9 de 44 itens · 'PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE AQUISIÇÃO DE INSUMOS, EQU'
-17/12 00:09:10     [38/139] Torres: 1 de 1 itens · 'Monitor Multiparamétrico Portátil (para ambulância)'
-17/12 00:09:12     [39/139] Nova Palma: 12 de 102 itens · 'REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PARCELADA DE MOBIL'
-17/12 00:09:13     [40/139] Capão da Canoa: 2 de 7 itens · 'Aquisição de equipamentos médicos- hospitalares para o Hospital Santa '
-17/12 00:09:14     [41/139] São Borja: 3 de 12 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de ma'
-17/12 00:09:15     [42/139] Cacequi: 80 de 202 itens · '[Portal de Compras Públicas] - Contratação de empresa para formação de'
-17/12 00:09:18     [45/139] Porto Alegre: 2 de 15 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
-17/12 00:09:20     [47/139] Porto Alegre: 8 de 31 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
-17/12 00:09:25     [51/139] Pelotas: 15 de 20 itens · '[Portal de Compras Públicas] - Aquisição de equipamentos médico-hospit'
-17/12 00:09:29     [55/139] Inhacorá: 6 de 13 itens · 'A presente licitação tem por objeto a aquisição de materiais permanent'
-17/12 00:09:33     [58/139] Nova Santa Rita: 1 de 68 itens · 'REGISTRO DE PREÇOS PARA SERVIÇOS VETERINÁRIOS DE CASTRAÇÃO E PROCEDIME'
-17/12 00:09:37     [62/139] Pelotas: 1 de 3 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL DE ENFERMAGEM - S'
-17/12 00:09:38     [63/139] Porto Alegre: 7 de 14 itens · '[Portal de Compras Públicas] - Aquisição de aparelhos e materiais hosp'
-17/12 00:09:44     [67/139] Montenegro: 9 de 500 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL ODONTOLÓGICO'
-17/12 00:09:46     [69/139] Porto Alegre: 6 de 8 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (Cent'
-17/12 00:09:47     [70/139] Porto Alegre: 18 de 37 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
-17/12 00:09:48     [71/139] Porto Alegre: 2 de 25 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
-17/12 00:09:56     [75/139] Nonoai: 2 de 1066 itens · '[Portal de Compras Públicas] - aquisição de medicamentos'
-17/12 00:09:57     [76/139] Agudo: 3 de 36 itens · 'Constitui objeto da presente licitacao a contratacao de empresa s  esp'
-17/12 00:09:58     [77/139] Pelotas: 57 de 148 itens · 'aquisição de Materiais Hospitalares considerados essenciais e de alto '
-17/12 00:10:02     [80/139] Ijuí: 10 de 135 itens · '[Portal de Compras Públicas] - Constitui objeto da presente licitação '
-17/12 00:10:07     [85/139] Porto Alegre: 3 de 29 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
-17/12 00:10:09     [87/139] Sapucaia do Sul: 1 de 40 itens · 'AQUISIÇÃO DE MATERIAIS DE CONFECÇÃO E COSTURA PARA A FUNDAÇÃO HOSPITAL'
-17/12 00:10:11     [89/139] Erechim: 1 de 10 itens · '[Portal de Compras Públicas] - A aquisição, pela Fundação Hospitalar S'
-17/12 00:10:22     [97/139] Montenegro: 175 de 725 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAIS/EQUIPAMENTOS MÉD'
-17/12 00:10:23     [98/139] Passo Fundo: 5 de 21 itens · '[Portal de Compras Públicas] - Aquisição de materiais, equipamentos e '
-17/12 00:10:26     [101/139] Porto Alegre: 7 de 19 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
-17/12 00:10:27     [102/139] Porto Alegre: 6 de 21 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
-17/12 00:10:28     [103/139] Porto Alegre: 8 de 24 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
-17/12 00:10:29     [104/139] Porto Alegre: 10 de 35 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
-17/12 00:10:33     [108/139] Sapucaia do Sul: 5 de 10 itens · 'AQUISIÇÃO DE MATERIAL DE PERMANENTE (MOBILIARIO, MATERIAIS HOSPITALARE'
-17/12 00:10:35     [110/139] Novo Hamburgo: 2 de 3 itens · 'PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE INDICADORES BIOLÓGICOS, I'
-17/12 00:10:38     [113/139] Capão do Leão: 1 de 1 itens · '[Portal de Compras Públicas] - Constitui objeto da presente licitação '
-17/12 00:10:40     [115/139] Sapucaia do Sul: 1 de 22 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
-17/12 00:10:41     [116/139] Sapucaia do Sul: 5 de 14 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
-17/12 00:10:43     [117/139] Santa Maria: 49 de 178 itens · 'AQUISIÇÃO DE MATERIAL DE CONSUMO HOSPITALAR'
-17/12 00:10:46     [119/139] São Borja: 6 de 16 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de eq'
-17/12 00:10:49     [122/139] Protásio Alves: 1 de 3 itens · 'AQUISIÇÃO DE 02 (DOIS) VEÍCULOS AUTOMOTORES TIPO MINIVAN, COM CAPACIDA'
-17/12 00:10:50     [123/139] Redentora: 47 de 161 itens · 'contratação através de SRP para futuro e eventual aquisição de materia'
-17/12 00:10:51     [124/139] Porto Alegre: 1 de 1 itens · '[Portal de Compras Públicas] - Contratação Direta para Aquisição de se'
-17/12 00:10:59     [132/139] Porto Alegre: 1 de 1 itens · 'AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S):\r\n0870-EQUIPAMENTOS/MATERIAIS MEDIC'
-17/12 00:11:01     [134/139] Pinheiro Machado: 7 de 14 itens · '[Portal de Compras Públicas] - Aquisição de materiais e insumos hospit'
-17/12 00:11:06     [139/139] Pelotas: 2 de 9 itens · 'AQUISIÇÃO DE BISTURIS E LÂMINAS'
-17/12 00:11:06     63 compras com itens da linha dele -> /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/dados/compras_abertas.json
-17/12 00:11:06     ok em 5.9 min
-17/12 00:11:06  == Google Maps: clínicas para equipamentos
-17/12 00:11:06     14 pesquisas nesta rodada (0 ainda nunca feitas).
-17/12 00:11:19     [1/14] hospital veterinário · Centro, Esteio: 15 resultados, 0 novos
-17/12 00:11:19        nenhum lead novo. Descartados: {'sem telefone': 3, 'fechados': 0, 'já conhecidos': 12}. Cartão de exemplo: 'Clínica Veterinária Espaço Animal 24 Horas | Esteio Clínica Veterinária Espaço Animal 24 Horas | Esteio 4,5(576) Veterinário · \ue934 · R. Dom Pedro, 678 Aberto 24 horas · +55 51 3473-5650 \ue80b Website \ue52e Rotas'
-17/12 00:11:31     [2/14] clínica veterinária · Centro, Esteio: 16 resultados, 0 novos
-17/12 00:11:31        nenhum lead novo. Descartados: {'sem telefone': 4, 'fechados': 0, 'já conhecidos': 12}. Cartão de exemplo: 'Clínica Veterinária Espaço Animal 24 Horas | Esteio Clínica Veterinária Espaço Animal 24 Horas | Esteio 4,5(576) Veterinário · \ue934 · R. Dom Pedro, 678 Aberto 24 horas · +55 51 3473-5650 \ue80b Website \ue52e Rotas'
-17/12 00:11:42     [3/14] casa de repouso · Centro, Esteio: 5 resultados, 0 novos
-17/12 00:11:42        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 4}. Cartão de exemplo: 'Orquídeas Lar de Idosos LTDA Orquídeas Lar de Idosos LTDA 5,0(16) Casa de repouso para idosos · \ue934 · R. Dom Pedro, 880 Aberto 24 horas · +55 51 98141-6332 \ue52e Rotas'
-17/12 00:12:05     [4/14] clínica de estética · Centro, Esteio: 60 resultados, 7 novos
-17/12 00:12:31     [5/14] clínica de estética · Sapucaia do Sul: 60 resultados, 4 novos
-17/12 00:12:43     [6/14] hospital veterinário · Centro, Sapucaia do Sul: 9 resultados, 0 novos
-17/12 00:12:43        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 9}. Cartão de exemplo: 'Bundchen Clínica Veterinária 24h Bundchen Clínica Veterinária 24h 4,4(530) Serviço veterinário de emergência · \ue934 · Av. João Pereira de Vargas, 751 Aberto 24 horas · +55 51 3034-6277 \ue80b Website \ue52e Rotas'
-17/12 00:12:54     [7/14] clínica veterinária · Centro, Sapucaia do Sul: 15 resultados, 0 novos
-17/12 00:12:54        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 15}. Cartão de exemplo: 'Bundchen Clínica Veterinária 24h Bundchen Clínica Veterinária 24h 4,4(530) Serviço veterinário de emergência · \ue934 · Av. João Pereira de Vargas, 751 Aberto 24 horas · +55 51 3034-6277 \ue80b Website \ue52e Rotas'
-17/12 00:13:03     [8/14] casa de repouso · Centro, Sapucaia do Sul: 6 resultados, 0 novos
-17/12 00:13:03        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 6}. Cartão de exemplo: 'Anjos do Sul - Lar para Senhoras Anjos do Sul - Lar para Senhoras 5,0(15) Casa de repouso para idosos · \ue934 · Av. Rubem Berta, 1370 Aberto 24 horas · +55 51 99280-8498 \ue80b Website \ue52e Rotas'
-17/12 00:13:28     [9/14] clínica de estética · Centro, Sapucaia do Sul: 60 resultados, 10 novos
-17/12 00:13:54     [10/14] clínica de estética · Guaíba: 46 resultados, 7 novos
-17/12 00:14:03     [11/14] hospital veterinário · Centro, Guaíba: 10 resultados, 0 novos
-17/12 00:14:03        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 10}. Cartão de exemplo: 'Hospital Veterinário Bichos do Sul Hospital Veterinário Bichos do Sul 4,6(861) Hospital Veterinário · \ue934 · Av. Comendador Ismael Chaves Barcelos, 401 Aberto 24 horas · +55 51 3491-6100 \ue52e Rotas'
-17/12 00:14:14     [12/14] clínica veterinária · Centro, Guaíba: 20 resultados, 0 novos
-17/12 00:14:14        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 20}. Cartão de exemplo: 'Hospital Veterinário Bichos do Sul Hospital Veterinário Bichos do Sul 4,6(861) Hospital Veterinário · \ue934 · Av. Comendador Ismael Chaves Barcelos, 401 Aberto 24 horas · +55 51 3491-6100 \ue52e Rotas'
-17/12 00:14:26     [13/14] casa de repouso · Centro, Guaíba: 5 resultados, 0 novos
-17/12 00:14:26        nenhum lead novo. Descartados: {'sem telefone': 2, 'fechados': 0, 'já conhecidos': 3}. Cartão de exemplo: 'Casa Rosada _ espaço Sênior Casa Rosada _ espaço Sênior Nenhuma avaliação Serviços de cuidados para idosos · \ue934 · Av. Sete de Setembro, 569 Aberto 24 horas \ue52e Rotas'
-17/12 00:14:50     [14/14] clínica de estética · Centro, Guaíba: 46 resultados, 5 novos
-17/12 00:14:57     ok em 3.9 min
-17/12 00:14:57  == Google Maps: empresas para sites
-17/12 00:14:58     15 pesquisas nesta rodada (336 ainda nunca feitas).
-17/12 00:17:10     [1/15] vidraçaria · Novo Hamburgo: 40 resultados, 16 com site no ar, 18 leads
-17/12 00:18:56     [2/15] esquadrias de alumínio · Novo Hamburgo: 36 resultados, 10 com site no ar, 8 leads
-17/12 00:20:42     [3/15] marmoraria · Novo Hamburgo: 40 resultados, 6 com site no ar, 14 leads
-17/12 00:21:38     [4/15] serralheria · Novo Hamburgo: 40 resultados, 4 com site no ar, 7 leads
-17/12 00:23:30     [5/15] empresa de reformas · Novo Hamburgo: 40 resultados, 9 com site no ar, 12 leads
-17/12 00:25:33     [6/15] instalação de ar condicionado · Novo Hamburgo: 40 resultados, 15 com site no ar, 17 leads
-17/12 00:26:22     [7/15] piscinas construção · Novo Hamburgo: 19 resultados, 5 com site no ar, 6 leads
-17/12 00:26:55     [8/15] toldos e coberturas · Novo Hamburgo: 19 resultados, 3 com site no ar, 4 leads
-17/12 00:29:55     [9/15] câmeras de segurança alarme instalação · Novo Hamburgo: 40 resultados, 15 com site no ar, 13 leads
-17/12 00:31:10     [10/15] empresa de mudanças · Novo Hamburgo: 26 resultados, 10 com site no ar, 8 leads
-17/12 00:31:21     [11/15] desentupidora · Novo Hamburgo: 4 resultados, 2 com site no ar, 0 leads
-17/12 00:31:21        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 2, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'Desentupidora Nh Haus Desentupidora Nh Haus 5,0(75) Desentupidora · R. Tadeu Carou Zogbi, 185 Fechado · Abre às 07:30 · +55 51 99960-4358 \ue80b Website \ue52e Rotas'
-17/12 00:32:09     [12/15] guincho 24 horas · Novo Hamburgo: 10 resultados, 2 com site no ar, 5 leads
-17/12 00:34:26     [13/15] paisagismo e jardinagem · Novo Hamburgo: 40 resultados, 8 com site no ar, 17 leads
-17/12 00:34:51     [14/15] autoescola · Novo Hamburgo: 6 resultados, 0 com site no ar, 2 leads
-17/12 00:36:20     [15/15] vidraçaria · São Leopoldo: 32 resultados, 7 com site no ar, 10 leads
-17/12 00:36:29     ok em 21.5 min
-17/12 00:36:29  == Página de equipamentos
-17/12 00:36:29     63 compras abertas · 2344 empresas (433 quentes, 1564 celulares) · 50 hospitais
-17/12 00:36:29     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-17.html
-17/12 00:36:29     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
-17/12 00:36:29     ok em 0.0 min
-17/12 00:36:29  == Página de sites
-17/12 00:37:21     275 leads (115 quentes, 275 celulares)
-17/12 00:37:21     /home/runner/work/aureon-prospector/aureon-prospector/sites/saida/leads-sites-2026-12-17.html
-17/12 00:37:21     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/sites.html
-17/12 00:37:21     ok em 0.9 min
-17/12 00:37:21  Sem publicar (--sem-publicar).
-17/12 00:37:21  Rodada diária terminou
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/50099597382 (schedule)
+17/12 13:20:56  Rodada diária começou (15 pesquisas por lista; fila com sites 140, equipamentos 2058)
+17/12 13:20:56  == Licitações abertas (PNCP)
+17/12 13:22:26     2607 compras abertas no RS; 135 candidatas pelo objeto. Conferindo itens...
+17/12 13:22:28     [1/135] Lavras do Sul: 96 de 319 itens · 'SISTEMA DE REGISTRO DE PREÇOS (SRP) PARA POSSÍVEL E EVENTUAL AQUISIÇÃO'
+17/12 13:22:32     [4/135] Pelotas: 1 de 72 itens · 'Registro de Preços para a Aquisição de Enxoval Hospitalar'
+17/12 13:22:38     [8/135] Santa Maria: 8 de 24 itens · 'Aquisição eventual e parcelada de instrumentais cirúrgicos para cirurg'
+17/12 13:22:40     [10/135] Caxias do Sul: 3 de 20 itens · 'Fornecimento de materiais médico-hospitalares processo 9.'
+17/12 13:22:44     [11/135] Montenegro: 8 de 500 itens · 'Material hospitalar, ambulatorial ou odontológico'
+17/12 13:22:46     [12/135] Bento Gonçalves: 21 de 191 itens · 'Aquisição de vacinas, medicamentos e materiais veterinários para os Ca'
+17/12 13:22:47     [13/135] Santa Maria: 16 de 71 itens · 'AQUISIÇÃO DE DISPOSITIVOS MÉDICOS - MATERIAIS NÃO COTADOS NOS PREGÕES '
+17/12 13:22:48     [14/135] Giruá: 1 de 1 itens · 'SOLICITAMOS REGISTRO DE PREÇO PARA AQUISIÇÃO DE OTOSCÓPIOS VISANDO ATE'
+17/12 13:22:52     [17/135] Pelotas: 1 de 16 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS, ODON'
+17/12 13:22:53     [18/135] Xangri-lá: 2 de 3 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE CARROS DE EMERGÊNCIA, BALA'
+17/12 13:22:54     [19/135] Porto Alegre: 3 de 19 itens · '[Portal de Compras Públicas] - Aquisição de material hospitalar - bald'
+17/12 13:22:55     [20/135] Porto Alegre: 1 de 8 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
+17/12 13:22:57     [21/135] Porto Alegre: 3 de 21 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+17/12 13:22:58     [22/135] Porto Alegre: 1 de 22 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+17/12 13:23:03     [26/135] Canguçu: 2 de 4 itens · 'REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CÂMARAS FRIAS E AUTOCLAVES PARA S'
+17/12 13:23:10     [29/135] Montenegro: 186 de 725 itens · 'MATERIAIS/EQUIPAMENTOS MÉDICO-HOSPITALARES'
+17/12 13:23:11     [30/135] Sapucaia do Sul: 3 de 23 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+17/12 13:23:14     [32/135] Torres: 1 de 1 itens · 'Monitor Multiparamétrico Portátil (para ambulância)'
+17/12 13:23:15     [33/135] Nova Palma: 12 de 102 itens · 'REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PARCELADA DE MOBIL'
+17/12 13:23:16     [34/135] Capão da Canoa: 2 de 7 itens · 'Aquisição de equipamentos médicos- hospitalares para o Hospital Santa '
+17/12 13:23:17     [35/135] São Borja: 3 de 12 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de ma'
+17/12 13:23:19     [36/135] Cacequi: 80 de 202 itens · '[Portal de Compras Públicas] - Contratação de empresa para formação de'
+17/12 13:23:21     [38/135] Porto Alegre: 2 de 15 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+17/12 13:23:23     [40/135] Porto Alegre: 8 de 31 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+17/12 13:23:28     [43/135] Pelotas: 15 de 20 itens · '[Portal de Compras Públicas] - Aquisição de equipamentos médico-hospit'
+17/12 13:23:36     [49/135] Nova Santa Rita: 1 de 68 itens · 'REGISTRO DE PREÇOS PARA SERVIÇOS VETERINÁRIOS DE CASTRAÇÃO E PROCEDIME'
+17/12 13:23:41     [53/135] Pelotas: 1 de 3 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL DE ENFERMAGEM - S'
+17/12 13:23:42     [54/135] Porto Alegre: 7 de 14 itens · '[Portal de Compras Públicas] - Aquisição de aparelhos e materiais hosp'
+17/12 13:23:50     [58/135] Montenegro: 9 de 500 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL ODONTOLÓGICO'
+17/12 13:23:53     [60/135] Porto Alegre: 6 de 8 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (Cent'
+17/12 13:23:54     [61/135] Porto Alegre: 18 de 37 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+17/12 13:23:56     [62/135] Porto Alegre: 2 de 25 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
+17/12 13:24:05     [66/135] Nonoai: 2 de 1066 itens · '[Portal de Compras Públicas] - aquisição de medicamentos'
+17/12 13:24:07     [67/135] Agudo: 3 de 36 itens · 'Constitui objeto da presente licitacao a contratacao de empresa s  esp'
+17/12 13:24:09     [68/135] Pelotas: 57 de 148 itens · 'aquisição de Materiais Hospitalares considerados essenciais e de alto '
+17/12 13:24:13     [71/135] Ijuí: 10 de 135 itens · '[Portal de Compras Públicas] - Constitui objeto da presente licitação '
+17/12 13:24:19     [76/135] Porto Alegre: 3 de 29 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+17/12 13:24:24     [78/135] Sapucaia do Sul: 1 de 40 itens · 'AQUISIÇÃO DE MATERIAIS DE CONFECÇÃO E COSTURA PARA A FUNDAÇÃO HOSPITAL'
+17/12 13:24:26     [80/135] Erechim: 1 de 10 itens · '[Portal de Compras Públicas] - A aquisição, pela Fundação Hospitalar S'
+17/12 13:24:38     [88/135] Montenegro: 175 de 725 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAIS/EQUIPAMENTOS MÉD'
+17/12 13:24:39     [89/135] Passo Fundo: 5 de 21 itens · '[Portal de Compras Públicas] - Aquisição de materiais, equipamentos e '
+17/12 13:24:43     [92/135] Porto Alegre: 7 de 19 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+17/12 13:24:44     [93/135] Porto Alegre: 6 de 21 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+17/12 13:24:45     [94/135] Porto Alegre: 8 de 24 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+17/12 13:24:46     [95/135] Porto Alegre: 10 de 35 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+17/12 13:24:52     [99/135] Sapucaia do Sul: 5 de 10 itens · 'AQUISIÇÃO DE MATERIAL DE PERMANENTE (MOBILIARIO, MATERIAIS HOSPITALARE'
+17/12 13:24:54     [101/135] Novo Hamburgo: 2 de 3 itens · 'PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE INDICADORES BIOLÓGICOS, I'
+17/12 13:24:57     [104/135] Capão do Leão: 1 de 1 itens · '[Portal de Compras Públicas] - Constitui objeto da presente licitação '
+17/12 13:25:00     [106/135] Sapucaia do Sul: 1 de 22 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+17/12 13:25:01     [107/135] Sapucaia do Sul: 5 de 14 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+17/12 13:25:03     [108/135] Santa Maria: 49 de 178 itens · 'AQUISIÇÃO DE MATERIAL DE CONSUMO HOSPITALAR'
+17/12 13:25:07     [110/135] São Borja: 6 de 16 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de eq'
+17/12 13:25:10     [113/135] Protásio Alves: 1 de 3 itens · 'AQUISIÇÃO DE 02 (DOIS) VEÍCULOS AUTOMOTORES TIPO MINIVAN, COM CAPACIDA'
+17/12 13:25:20     [120/135] Redentora: 47 de 161 itens · 'contratação através de SRP para futuro e eventual aquisição de materia'
+17/12 13:25:30     [128/135] Pinheiro Machado: 7 de 14 itens · '[Portal de Compras Públicas] - Aquisição de materiais e insumos hospit'
+17/12 13:25:35     [133/135] Pelotas: 2 de 9 itens · 'AQUISIÇÃO DE BISTURIS E LÂMINAS'
+17/12 13:25:37     [134/135] Pelotas: 1 de 8 itens · 'Aquisição de Material de Uso Geral (Placa Eletrocirúrgica, Fio de Sutu'
+17/12 13:25:38     57 compras com itens da linha dele -> /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/dados/compras_abertas.json
+17/12 13:25:38     ok em 4.7 min
+17/12 13:25:38  == Google Maps: clínicas para equipamentos
+17/12 13:25:38     0 pesquisas nesta rodada (0 ainda nunca feitas).
+17/12 13:25:41     ok em 0.1 min
+17/12 13:25:41  == Google Maps: empresas para sites
+17/12 13:25:42     15 pesquisas nesta rodada (321 ainda nunca feitas).
+17/12 13:26:47     [1/15] esquadrias de alumínio · São Leopoldo: 40 resultados, 15 com site no ar, 6 leads
+17/12 13:28:24     [2/15] marmoraria · São Leopoldo: 39 resultados, 7 com site no ar, 8 leads
+17/12 13:29:24     [3/15] serralheria · São Leopoldo: 18 resultados, 1 com site no ar, 7 leads
+17/12 13:31:05     [4/15] empresa de reformas · São Leopoldo: 40 resultados, 7 com site no ar, 11 leads
+17/12 13:33:41     [5/15] instalação de ar condicionado · São Leopoldo: 40 resultados, 7 com site no ar, 23 leads
+17/12 13:34:39     [6/15] piscinas construção · São Leopoldo: 7 resultados, 2 com site no ar, 5 leads
+17/12 13:35:54     [7/15] toldos e coberturas · São Leopoldo: 12 resultados, 1 com site no ar, 6 leads
+17/12 13:37:50     [8/15] câmeras de segurança alarme instalação · São Leopoldo: 40 resultados, 17 com site no ar, 12 leads
+17/12 13:39:08     [9/15] empresa de mudanças · São Leopoldo: 20 resultados, 2 com site no ar, 11 leads
+17/12 13:39:28     [10/15] desentupidora · São Leopoldo: 8 resultados, 5 com site no ar, 1 leads
+17/12 13:40:48     [11/15] guincho 24 horas · São Leopoldo: 15 resultados, 2 com site no ar, 12 leads
+17/12 13:42:32     [12/15] paisagismo e jardinagem · São Leopoldo: 40 resultados, 9 com site no ar, 8 leads
+17/12 13:42:58     [13/15] autoescola · São Leopoldo: 6 resultados, 4 com site no ar, 1 leads
+17/12 13:45:07     [14/15] vidraçaria · Gravataí: 40 resultados, 8 com site no ar, 18 leads
+17/12 13:46:12     [15/15] esquadrias de alumínio · Gravataí: 36 resultados, 9 com site no ar, 7 leads
+17/12 13:46:18     ok em 20.6 min
+17/12 13:46:18  == Página de equipamentos
+17/12 13:46:19     57 compras abertas · 2344 empresas (433 quentes, 1564 celulares) · 50 hospitais
+17/12 13:46:19     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-17.html
+17/12 13:46:19     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+17/12 13:46:19     ok em 0.0 min
+17/12 13:46:19  == Página de sites
+17/12 13:47:11     305 leads (130 quentes, 305 celulares)
+17/12 13:47:11     /home/runner/work/aureon-prospector/aureon-prospector/sites/saida/leads-sites-2026-12-17.html
+17/12 13:47:11     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/sites.html
+17/12 13:47:11     ok em 0.9 min
+17/12 13:47:11  Sem publicar (--sem-publicar).
+17/12 13:47:11  Rodada diária terminou
