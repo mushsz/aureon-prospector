@@ -1,0 +1,10 @@
+{
+  "cleanUrls": false,
+  "headers": [{ "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },
+              { "source": "/", "headers": [{ "key": "Cache-Control", "value": "no-cache" }, { "key": "Vary", "value": "Cookie" }] }],
+  "rewrites": [
+    { "source": "/api/marcas", "destination": "https://aureonprospecto.netlify.app/api/marcas" },
+    { "source": "/", "has": [{ "type": "cookie", "key": "lista_equip", "value": "1" }], "destination": "/p/equipamentos.html" },
+    { "source": "/", "destination": "/p/sites.html" }
+  ]
+}

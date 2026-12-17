@@ -6,6 +6,7 @@ as feitas há mais de 30 dias, que trazem as empresas que apareceram no Maps dep
 
 import datetime as dt
 import json
+from pathlib import Path
 
 ZONAS_POA = ["Zona Norte", "Zona Sul", "Zona Leste", "Centro"]
 BASE = "2026-10-20"  # data das primeiras coletas, que não gravavam o dia
@@ -24,6 +25,13 @@ def marcar_vistos(listas, arq):
     arq.write_text(json.dumps(vistos, ensure_ascii=False), encoding="utf-8")
 
 
+def gravar_dados(nome, pacote):
+    """publicar/dados/<nome>.json: a página no ar lê este arquivo direto do GitHub, então lead novo não precisa de publicação."""
+    arq = Path(__file__).resolve().parent / "publicar" / "dados" / f"{nome}.json"
+    arq.parent.mkdir(parents=True, exist_ok=True)
+    arq.write_text(json.dumps(pacote, ensure_ascii=False), encoding="utf-8")
+
+
 def bairros():
     """Porto Alegre inteira, as zonas e cada bairro, mais as cidades vizinhas e seus bairros (os do coletar.py)."""
     import coletar as co
@@ -37,6 +45,11 @@ def cidades():
     """Só a cidade inteira: para nicho com pouca empresa, pesquisar por bairro repete os mesmos resultados."""
     import coletar as co
     return [(None, "Porto Alegre")] + [(None, c) for c, _ in co.CIDADES_VIZINHAS]
+
+
+# Fora da região metropolitana: só a lista de sites usa, depois que as pesquisas da região acabam (quem faz site atende de longe)
+OUTRAS_CIDADES = ["Caxias do Sul", "Bento Gonçalves", "Farroupilha", "Gramado", "Canela", "Lajeado", "Santa Cruz do Sul", "Passo Fundo",
+                  "Santa Maria", "Pelotas", "Rio Grande", "Capão da Canoa", "Torres", "Tramandaí"]
 
 
 def chave(pesquisa):

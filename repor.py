@@ -18,8 +18,8 @@ import urllib.request
 from pathlib import Path
 
 PASTA = Path(__file__).resolve().parent
-SITE = "https://aureon-prospeccao-2d44fa.netlify.app"
-LIMITE = 50
+SITE = "https://aureonprospecto.netlify.app"
+LIMITE = 100
 
 
 def _carregar(nome, arquivo):

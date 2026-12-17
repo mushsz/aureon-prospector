@@ -28,17 +28,29 @@ sys.path.insert(0, str(LEADS))  # a pasta Leads, onde está o coletar.py
 import coletar as co  # noqa: E402
 import plano_diario as pd  # noqa: E402
 
-# (termo do Maps, segmento, onde). Odonto fica de fora: é o público da própria Aureon.
+FORA_DA_REGIAO = [(None, c) for c in pd.OUTRAS_CIDADES]
+# (termo do Maps, segmento, onde). Saúde e odonto ficam de fora: a lista é de obra, casa e serviços (16/dez/2026).
 # Nicho com muita empresa vai bairro por bairro. Buffet saiu: a lista do Maps não mostra o telefone deles.
 PLANO = [
     ("escritório de advocacia", "advocacia", pd.bairros()),
     ("escritório de contabilidade", "contabilidade", pd.bairros()),
-    ("clínica de estética", "estética", pd.bairros()),
-    ("fisioterapia", "fisioterapia", pd.bairros()),
-    ("psicólogo", "psicologia", pd.bairros()),
     ("arquiteto", "arquitetura e interiores", pd.bairros()),
     ("estética automotiva", "estética automotiva", pd.bairros()),
-    ("móveis planejados", "móveis planejados", pd.cidades()),
+    ("móveis planejados", "móveis planejados", pd.cidades() + FORA_DA_REGIAO),
+    ("vidraçaria", "vidraçaria", pd.cidades() + FORA_DA_REGIAO),
+    ("esquadrias de alumínio", "esquadrias", pd.cidades() + FORA_DA_REGIAO),
+    ("marmoraria", "marmoraria", pd.cidades() + FORA_DA_REGIAO),
+    ("serralheria", "serralheria e portões", pd.cidades() + FORA_DA_REGIAO),
+    ("empresa de reformas", "reformas e construção", pd.cidades() + FORA_DA_REGIAO),
+    ("instalação de ar condicionado", "ar-condicionado", pd.cidades() + FORA_DA_REGIAO),
+    ("piscinas construção", "piscinas", pd.cidades() + FORA_DA_REGIAO),
+    ("toldos e coberturas", "toldos e coberturas", pd.cidades() + FORA_DA_REGIAO),
+    ("câmeras de segurança alarme instalação", "segurança eletrônica", pd.cidades() + FORA_DA_REGIAO),
+    ("empresa de mudanças", "mudanças e fretes", pd.cidades() + FORA_DA_REGIAO),
+    ("desentupidora", "desentupidora", pd.cidades() + FORA_DA_REGIAO),
+    ("guincho 24 horas", "guincho", pd.cidades() + FORA_DA_REGIAO),
+    ("paisagismo e jardinagem", "paisagismo e jardinagem", pd.cidades() + FORA_DA_REGIAO),
+    ("autoescola", "autoescola", pd.cidades() + FORA_DA_REGIAO),
     ("energia solar", "energia solar", pd.cidades()),
     ("dedetizadora", "dedetização", pd.cidades()),
 ]
@@ -164,7 +176,7 @@ def pesquisar(chrome, termo, segmento, bairro, cidade, conhecidos):
             continue
         endereco = ficha.get("endereco") or item["endereco"]
         b, c = co.bairro_e_cidade(endereco)
-        if c and c not in co.CIDADES_DA_REGIAO:
+        if c and c not in co.CIDADES_DA_REGIAO and c not in pd.OUTRAS_CIDADES:
             continue
         site = ficha.get("site") or item["site"]
         if site != item["site"]:

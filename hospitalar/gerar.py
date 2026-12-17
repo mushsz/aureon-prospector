@@ -230,6 +230,7 @@ def main():
     pd.marcar_vistos([pacote["compras"], pacote["empresas"], pacote["hospitais"]], dados / "vistos_em.json")
     modelo =(Path(__file__).with_name("modelo.html")).read_text(encoding="utf-8")
     arq.parent.mkdir(parents=True, exist_ok=True)
+    pd.gravar_dados("equipamentos", pacote)
     pagina = modelo.replace("{{DADOS}}", json.dumps(pacote, ensure_ascii=False).replace("</", "<\\/"))
     arq.write_text(pagina, encoding="utf-8")
     PUBLICAR.parent.mkdir(parents=True, exist_ok=True)

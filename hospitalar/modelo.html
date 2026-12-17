@@ -173,8 +173,14 @@ details.mais summary:hover{color:var(--text)}
     <p>A mensagem do WhatsApp vem em duas partes. Mande só a primeira: ela pergunta quem cuida das compras, sem oferta. A segunda, em "Se responder", é só para quem respondeu. Quem não responde não recebe mais nada: é isso que evita bloqueio e banimento do número.</p>
   </details>
 </main>
-<script>
-const D = {{DADOS}};
+<script type="module">
+let D = {{DADOS}};
+// os leads de hoje vêm do GitHub, onde a busca diária grava; sem conexão com ele, vale a cópia que veio na página
+try {
+  const r = await fetch("https://raw.githubusercontent.com/mushsz/aureon-prospector/main/publicar/dados/equipamentos.json", { signal: AbortSignal.timeout(8000) });
+  const novos = r.ok ? await r.json() : null;
+  if (novos && novos.atualizado > D.atualizado) D = novos;
+} catch (e) {}
 const PREFIXO = "hosp-";
 /* um link só: o endereço é sempre "/". O cookie lista_equip diz ao servidor qual lista entregar; a escolha também fica
    no navegador (o Safari apaga cookie de página em 7 dias). ?lista=equip ou ?lista=sites vêm dos endereços antigos. */
@@ -305,14 +311,15 @@ let loteInfo = { pendentes: 0, feitos: 0 };
 function loteDoDia(candidatos, gravar = true) {
   const dia = candidatos.filter(livreHoje).sort((a, b) => novo(b) - novo(a) || b.pontos - a.pontos).slice(0, LOTE);
   // antes da primeira conversa com a Netlify o lote é só uma prévia, e com filtro a pessoa só está olhando: não grava nada
-  if (gravar && (sincronizado || semConexao)) for (const l of dia) if (!diaVisto(l.id)) marcar("visto", l.id, true, hojeISO());
+  // sem nome salvo é robô ou visita: não gasta o lote
+  if (gravar && eu() && (sincronizado || semConexao)) for (const l of dia) if (!diaVisto(l.id)) marcar("visto", l.id, true, hojeISO());
   // o que já foi enviado do lote de hoje continua na lista, riscado, para quem divide a lista ver para onde já foi mensagem
   const feitos = candidatos.filter(l => marcado("enviado", l.id) && diaVisto(l.id) === hojeISO()).sort((a, b) => b.pontos - a.pontos);
   loteInfo = { pendentes: dia.length, feitos: feitos.length };
   return [...dia, ...feitos];
 }
 const textoLote = (sufixo, restam) => `Lote de hoje: ${loteInfo.pendentes} ${sufixo}` + (loteInfo.feitos ? ` · ${loteInfo.feitos} já enviados hoje (riscados)` : "") + ` · ${textoRestam(restam)}`;
-const textoRestam = r => `restam ${r} na fila` + (r <= 50 ? " (a busca traz mais sozinha quando o PC estiver ligado)" : "");
+const textoRestam = r => `restam ${r} na fila` + (r <= 50 ? " (a busca traz mais sozinha)" : "");
 
 /* os botões "Equipamentos | Sites" guardam qual lista abrir e recarregam o mesmo endereço ("/") */
 document.querySelectorAll(".trocar a").forEach(a => a.addEventListener("click", ev => {

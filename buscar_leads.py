@@ -62,6 +62,7 @@ TERMOS = [
 PERFIS = {
     "instagram.com": "Instagram",
     "facebook.com": "Facebook",
+    "facebook.com.br": "Facebook",
     "fb.com": "Facebook",
     "wa.me": "WhatsApp",
     "whatsapp.com": "WhatsApp",
