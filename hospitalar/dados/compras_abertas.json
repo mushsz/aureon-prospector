@@ -4076,6 +4076,48 @@
   "exclusiva_me": false
  },
  {
+  "id": "15126437000305-1-005135/2026",
+  "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+  "unidade": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS",
+  "cidade": "Pelotas",
+  "objeto": "AQUISIÇÃO DE BISTURIS E LÂMINAS",
+  "modalidade": "Dispensa",
+  "srp": false,
+  "valor_estimado": 0.0,
+  "abertura": "2026-12-16T18:00:00",
+  "encerramento": "2026-12-22T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/5135",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590106001622026",
+  "total_itens": 9,
+  "itens_da_linha": [
+   {
+    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 22 g x 1\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 7000.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 26 g x 1/2\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual",
+    "quantidade": 7000.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 0,
+  "exclusiva_me": false
+ },
+ {
   "id": "90836693000140-1-000924/2026",
   "orgao": "MUNICIPIO DE CAPAO DA CANOA",
   "unidade": "Secretaria de Gestão, Inovação e Planejamento",
