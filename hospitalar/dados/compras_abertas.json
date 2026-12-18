@@ -1,1926 +1,5 @@
 [
  {
-  "id": "94436474000124-1-000316/2026",
-  "orgao": "MUNICIPIO DE XANGRI-LA",
-  "unidade": "Secretaria Municipal de Administração",
-  "cidade": "Xangri-lá",
-  "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE CARROS DE EMERGÊNCIA, BALANÇAS DIGITAIS PROFISSIONAIS PORTÁTEIS E OXÍMETROS DE PULSO PORTÁTEIS",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 45859.2,
-  "abertura": "2026-12-07T12:30:00",
-  "encerramento": "2026-12-17T13:29:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/94436474000124/2026/316",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Xangri-La-61/PE-206-2026-2026-529303",
-  "total_itens": 3,
-  "itens_da_linha": [
-   {
-    "descricao": "CARRO DE EMERGENCIA",
-    "quantidade": 5.0,
-    "unidade": "UN",
-    "valor_total": 13628.5,
-    "linhas": [
-     "carro de emergência"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "OXiMETRO DE PULSO  PORTATIL",
-    "quantidade": 10.0,
-    "unidade": "UN",
-    "valor_total": 24675.5,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 38304.0,
-  "itens_principais": 2,
-  "exclusiva_me": true
- },
- {
-  "id": "88488358000156-1-000147/2026",
-  "orgao": "MUNICIPIO DE NOVA PALMA",
-  "unidade": "Prefeitura Municipal de Nova Palma - RS",
-  "cidade": "Nova Palma",
-  "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PARCELADA DE MOBILIÁRIOS, EQUIPAMENTOS MÉDICO-ASSISTENCIAIS, DE INFORMÁTICA E ELETROELETRÔNICOS, ELETRODOMÉSTICOS, UTENSÍLIOS, EQUIPAMENTOS E MATERIAIS TERAPÊUTICOS, PEDAGÓGICOS E RECREATIVOS E DEMAIS BENS PERMANENTES E MATERIAIS DE CONSUMO, DESTINADOS ÀS SECRETARIAS MUNICIPAIS DE SAÚDE E ASSISTÊNCIA SOCIAL E DE EDUCAÇÃO DE NOVA PALMA/RS",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 410596.23,
-  "abertura": "2026-12-07T07:30:00",
-  "encerramento": "2026-12-18T07:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88488358000156/2026/147",
-  "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]kowJKA3tr/mRxqSkwPR9XOtc5r9erFbxktaBz2n3owR_1NPVEBEQ1jaMJHjj/JIkEUuzYc6s3sk0zIbFpbMs2uz9luTL4l5kLaCZgUp5jh8=",
-  "total_itens": 102,
-  "itens_da_linha": [
-   {
-    "descricao": "AUTOCLAVE HORIZONTAL DE MESA (ATÉ 75 LITROS), CÂMARA DE ESTERILIZAÇÃO EM AÇO INOXIDÁVEL, MODO DE OPERAÇÃO DIGITAL, CAPACIDADE DE 25 LITROS.",
-    "quantidade": 2.0,
-    "unidade": "un",
-    "valor_total": 12827.4,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "DEA-DESFIBRILADOR EXTERNO AUTOMATICO",
-    "quantidade": 1.0,
-    "unidade": "un",
-    "valor_total": 11607.11,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "DETECTOR FETAL PORTATIL",
-    "quantidade": 5.0,
-    "unidade": "un",
-    "valor_total": 9475.15,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ESCADA 2 DEGRAUS, ESTRUTURA E PISO EM ACO INOX",
-    "quantidade": 3.0,
-    "unidade": "un",
-    "valor_total": 799.65,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "PULVERIZADOR DE COMPRESSÃO PRÉVIA",
-    "quantidade": 1.0,
-    "unidade": "un",
-    "valor_total": 1955.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "BIOMBO TRIPLO COM RODIZIOS EM AÇO INOX",
-    "quantidade": 1.0,
-    "unidade": "un",
-    "valor_total": 767.57,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "BALANÇA ANTROPOMÉTRICA INFANTIL (mesa até 30 kg)",
-    "quantidade": 3.0,
-    "unidade": "un",
-    "valor_total": 2548.98,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "OXÍMETRO DE PULSO PORTÁTIL ",
-    "quantidade": 5.0,
-    "unidade": "un",
-    "valor_total": 1421.55,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "OXIMETRO DE PULSO PARA DEDO ADULTO ",
-    "quantidade": 4.0,
-    "unidade": "un",
-    "valor_total": 433.4,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "MESA GINECOLÓGICA SIMPLES ",
-    "quantidade": 1.0,
-    "unidade": "un",
-    "valor_total": 1712.6,
-    "linhas": [
-     "foco e mesa cirúrgica"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "BALANÇA ANTROPOMÉTRICA DIGITAL ADULTO",
-    "quantidade": 1.0,
-    "unidade": "un",
-    "valor_total": 1152.89,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "MACA FIXA PARA ATENDIMENTO COM ABERTURA FACIAL, DIMENSÕES 190X70X82 (C X L X A).",
-    "quantidade": 1.0,
-    "unidade": "un",
-    "valor_total": 937.22,
-    "linhas": [
-     "maca"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 45638.52,
-  "itens_principais": 11,
-  "exclusiva_me": false
- },
- {
-  "id": "88084942000146-1-000652/2026",
-  "orgao": "MUNICIPIO DE PINHEIRO MACHADO",
-  "unidade": "Prefeitura Municipal de Pinheiro Machado",
-  "cidade": "Pinheiro Machado",
-  "objeto": "[Portal de Compras Públicas] - Aquisição de materiais e insumos hospitalares e odontológicos, por meio de Dispensa de Licitação na forma eletrônica, destinados ao abastecimento, à manutenção e ao adequado funcionamento das unidades de saúde, consultórios odontológicos, Estratégias de Saúde da Família ESFs, Unidades Básicas de Saúde UBSs e demais pontos de atendimento vinculados à rede municipal de saúde, com julgamento pelo critério de menor preço por item.",
-  "modalidade": "Dispensa",
-  "srp": false,
-  "valor_estimado": 28610.23,
-  "abertura": "2026-12-15T15:10:00",
-  "encerramento": "2026-12-18T07:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88084942000146/2026/652",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Pinheiro-Machado-1612/DE-532-2026-2026-532348",
-  "total_itens": 14,
-  "itens_da_linha": [
-   {
-    "descricao": "Seringa 3 ml: descartavel, esteril, de uso unico, sem agulha, confeccionada em polipropileno transparente, atoxico, apirogenico e livre de latex. Validade minima de 12 meses a partir da data de entrega.",
-    "quantidade": 7.0,
-    "unidade": "Caixa",
-    "valor_total": 236.11,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa descartavel 5 ml, sem agulha esteril, de uso unico, sem agulha, conforme TR",
-    "quantidade": 7.0,
-    "unidade": "Caixa",
-    "valor_total": 308.77,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa 10 ml: descartavel, esteril, de uso unico, sem agulha, confeccionada em polipropileno transparente, atoxico, apirogenico e livre de latex. Validade minima de 12 meses a partir da data de entrega",
-    "quantidade": 5.0,
-    "unidade": "Caixa",
-    "valor_total": 366.65,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha 21 G: agulha hipodermica descartavel, esteril, de uso unico, medindo 25 x 8 mm (25 mm de comprimento x 0,80 mm de diametro), confeccionada em aco inoxidavel de alta qualidade, com canula siliconizada, bisel trifacetado e afiado. Caixa com 100 unidades. Validade minima de 12 meses a partir da data de entrega",
-    "quantidade": 10.0,
-    "unidade": "Caixa",
-    "valor_total": 138.7,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha 24 G: agulha hipodermica descartavel, esteril, de uso unico, medindo 20 x 0,55 mm (20 mm de comprimento x 0,55 mm de diametro), confeccionada em aco inoxidavel de alta qualidade, com canula siliconizada, bisel trifacetado e afiado. Caixa com 100 unidades",
-    "quantidade": 10.0,
-    "unidade": "Caixa",
-    "valor_total": 146.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fita adesiva para autoclave: para esterilizacao em autoclave, medindo 19 mm de largura por 30 metros de comprimento, destinada ao fechamento de embalagens e pacotes submetidos ao processo de esterilizacao. Validade minima de 12 meses a partir da data de entrega",
-    "quantidade": 30.0,
-    "unidade": "Rolo",
-    "valor_total": 144.9,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Lanceta automatica de seguranca 26G, esteril, descartavel e de uso unico, com agulha retratil, que realiza a retracao automatica da agulha apos a puncao, impedindo sua exposicao e reutilizacao e reduzindo o risco de acidentes com perfurocortantes. Indicada para puncao digital ou no pe para obtencao de amostras de sangue capilar. Embalagem contendo 100 unidades.",
-    "quantidade": 80.0,
-    "unidade": "Caixa",
-    "valor_total": 4065.6,
-    "linhas": [
-     "glicosímetro e tiras"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 5407.53,
-  "itens_principais": 2,
-  "exclusiva_me": true
- },
- {
-  "id": "88861430000149-1-001184/2026",
-  "orgao": "MUNICIPIO DE CANGUCU",
-  "unidade": "PREFEITURA MUNICIPAL DE CANGUÇU - RS",
-  "cidade": "Canguçu",
-  "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CÂMARAS FRIAS E AUTOCLAVES PARA SEREM UTILIZADAS PELAS UNIDADES BÁSICAS DE SAÚDE DO MUNICÍPIO.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 218774.22,
-  "abertura": "2026-12-04T09:00:00",
-  "encerramento": "2026-12-18T08:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88861430000149/2026/1184",
-  "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]csGfPjH6AqZObTE9mfoa0NTRebApl9ciqU0XrfgN5MWcF/BzFvIPVNdmEG5rTxOTCnOVGPMgIRhNqTJUd8DFmQ5p19JWO76VkzaNl3F48VQ=",
-  "total_itens": 4,
-  "itens_da_linha": [
-   {
-    "descricao": "AUTOCLAVE HORIZONTAL DE MESA MICRO PROCESSADA, COMPACTA, TOTALMENTE AUTOMÁTICA, CAPACIDADE PARA 21 LITROS, 06 CICLOS PROGRAMÁVEIS DE ACORDO COM O TIPO DE MATERIAL, 05 CICLOS DE 2 SECAGEM COM PORTA FECHADA, RESERVATÓRIO DE ÁGUA PARA 3 LITROS, 2 BANDEJAS (PRATELEIRAS), CÂMARA CILÍNDRICA EM AÇO INOX, CONSTRUÍDA DE ACORDO COM AS NORMAS DA ABNT, EQUIPADA COM TRANSDUTOR DE PRESSÃO, SENSOR, DISPLAY, CHAV",
-    "quantidade": 15.0,
-    "unidade": "UN",
-    "valor_total": 49369.05,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "AUTOCLAVE HORIZONTAL DE MESA (ANALÓGICA/DIGITAL MICROPROCESSADA), CAPACIDADE 75 LITROS, CÂMARA DE ESTERILIZAÇÃO: CILÍNDRICA, CONFECCIONADA EM AÇO INOXIDÁVEL AISI 304, COM ACABAMENTO POLIDO E TESTADA HIDROSTATICAMENTE. ESTRUTURA EXTERNA EM AÇO COM TRATAMENTO ANTICORROSIVO E PINTURA ELETROSTÁTICA, MONTADA SOBRE PÉS REGULÁVEIS DE BORRACHA, PORTA EM AÇO INOX FUNDIDO OU LAMINADO, COM SISTEMA DE FECHAME",
-    "quantidade": 1.0,
-    "unidade": "UN",
-    "valor_total": 6995.17,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 56364.22,
-  "itens_principais": 2,
-  "exclusiva_me": false
- },
- {
-  "id": "10637926000146-1-000340/2026",
-  "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO RIO GRANDE DO SUL",
-  "unidade": "INST.FED.DE EDUC.,CIENC.E TEC.DO R GRANDE SUL",
-  "cidade": "Bento Gonçalves",
-  "objeto": "Aquisição de vacinas, medicamentos e materiais veterinários para os Campi do IFRS.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 902096.78,
-  "abertura": "2026-12-08T08:00:00",
-  "encerramento": "2026-12-18T08:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/10637926000146/2026/340",
-  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15814105004012026",
-  "total_itens": 191,
-  "itens_da_linha": [
-   {
-    "descricao": "Agulha P/ Fio De Sutura aplicação: p/ uso veterinário / necrópsia, comprimento agulha: cerca de 120, material: aço inoxidável, modelo agulha: cortante, tipo agulha: em forma de ?s? IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 26.0,
-    "unidade": "Unidade",
-    "valor_total": 673.66,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 26 g x 1/2\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock em plástico, tipo fixação: protetor plástico, característica adicional: com sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1.,",
-    "quantidade": 4.0,
-    "unidade": "Caixa UN",
-    "valor_total": 74.52,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 21 g x 1 1/2\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.\n",
-    "quantidade": 14.0,
-    "unidade": "Caixa UN",
-    "valor_total": 518.56,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 18 g x 1 1/2\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 29.0,
-    "unidade": "Caixa UN",
-    "valor_total": 1055.02,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 16 g x 1 1/2\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 20.0,
-    "unidade": "Caixa UN",
-    "valor_total": 1071.6,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter Periférico aplicação: venoso, componente 1: câmara refluxo c/ filtro, comprimento: cerca 50, conector: conector padrão, diametro: 14, material agulha: agulha aço inox, material cateter: polímero radiopaco, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 8771.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 16, comprimento: cerca 30, conector: conector padrão, componente 1: câmara refluxo c/ filtro, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1",
-    "quantidade": 74.0,
-    "unidade": "Unidade",
-    "valor_total": 9663.66,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 20, comprimento: longo, acima de 60, conector: conector padrão, componente 1: câmara refluxo c/ filtro, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência,",
-    "quantidade": 70.0,
-    "unidade": "Unidade",
-    "valor_total": 9198.7,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 22, comprimento: longo, acima de 60, conector: conector padrão, componente 1: câmara refluxo c/ filtro, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência,",
-    "quantidade": 74.0,
-    "unidade": "Unidade",
-    "valor_total": 9686.6,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter Periférico material cateter: polímero radiopaco, aplicação: venoso, material agulha: agulha aço inox, diametro: 24, comprimento: cerca 20, componente adicional: c/ asa de fixação, tubo extensor c/ clamp, conector: conector em y, c/ 1 via p/ alta pressão, componente 2: c/ sistema segurança segundo nr/32, tipo uso: estéril, descartável, embalagem individual IMPORTANTE: Verificar descrição de",
-    "quantidade": 70.0,
-    "unidade": "Unidade",
-    "valor_total": 9185.4,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio De Sutura S/ Agulha material: catgut cromado, modelo: multifilamentar, diâmetro: nº 4, comprimento: cerca de 150, esterilidade: estéril, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 13.0,
-    "unidade": "Unidade",
-    "valor_total": 2432.04,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio De Sutura S/ Agulha material: aço inoxidável, modelo: monofilamentar, diâmetro: n° 2, comprimento: 3 x cerca de 60, esterilidade: estéril, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 8.0,
-    "unidade": "Unidade",
-    "valor_total": 2082.24,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio De Sutura S/ Agulha material: catgut cromado, modelo: multifilamentar, diâmetro: 0 / 1-0, comprimento: cerca de 150, esterilidade: estéril, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 8.0,
-    "unidade": "Unidade",
-    "valor_total": 1680.72,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio De Sutura S/ Agulha material: catgut cromado, modelo: multifilamentar, diâmetro: nº 1, comprimento: cerca de 150, esterilidade: estéril, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 8.0,
-    "unidade": "Unidade",
-    "valor_total": 624.56,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio De Sutura S/ Agulha material: nylon / poliamida preto, modelo: monofilamentar, diâmetro: 0 / 1-0, comprimento: cerca de 150, esterilidade: estéril, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 8.0,
-    "unidade": "Unidade",
-    "valor_total": 1082.0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio De Sutura S/ Agulha material: nylon / poliamida preto, modelo: monofilamentar, diâmetro: 2-0, comprimento: cerca de 150, esterilidade: estéril, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 8.0,
-    "unidade": "Unidade",
-    "valor_total": 1034.32,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Mesa Cirúrgica acabamento tampo leito: c/ sistema de aquecimento por infravermelho, aplicação: p/ pesquisa em animais, características adicionais: estabilizadores e posicionadores magnéticos, dimensões: cerca de 30 x 40 cm, outros componentes: conjunto completo, tipo estrutura: aço inoxidável IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital ",
-    "quantidade": 4.0,
-    "unidade": "Unidade",
-    "valor_total": 8626.88,
-    "linhas": [
-     "foco e mesa cirúrgica"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa material: polipropileno, capacidade: 60, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, esterilidade: estéril, descartável, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 510.0,
-    "unidade": "Unidade",
-    "valor_total": 1943.1,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa material: polipropileno, capacidade: 20, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, modelo: p/ transferência de soluções parenterais, componente: c/ 2 conectores p/ uso sem agulha, compatibilidade: compatível c/ sistema automatizado, esterilidade: estéril, descartável IMPORTANTE: Verificar descrição detalhada do item no Termo",
-    "quantidade": 15.0,
-    "unidade": "Embalagem UN",
-    "valor_total": 2178.6,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa material: polipropileno, capacidade: 10, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, tipo agulha: c/ agulha 20 g x 1\", componente adicional: c/ sistema segurança segundo nr/32, esterilidade: estéril, descartável, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subite",
-    "quantidade": 12.0,
-    "unidade": "Embalagem UN",
-    "valor_total": 986.64,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa material: polipropileno, capacidade: 5, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, princípio ativo: c/ solução salina, esterilidade: estéril, descartável, apresentação: embalagem individual IMPORTANTE: Verificar descrição detalhada do item no Termo de Referência, subitem 1.1., Anexo I do Edital nº 401/2026.",
-    "quantidade": 17.0,
-    "unidade": "Embalagem UN",
-    "valor_total": 1217.2,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 73787.02,
-  "itens_principais": 8,
-  "exclusiva_me": true
- },
- {
-  "id": "88830609000139-1-000704/2026",
-  "orgao": "MUNICIPIO DE CAXIAS DO SUL",
-  "unidade": "MRS-PREFEITURA MUNICIPAL DE CAXIAS DO SUL",
-  "cidade": "Caxias do Sul",
-  "objeto": "Fornecimento de materiais médico-hospitalares processo 9.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 313883.4,
-  "abertura": "2026-11-26T08:00:00",
-  "encerramento": "2026-12-18T09:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88830609000139/2026/704",
-  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98859905002232026",
-  "total_itens": 20,
-  "itens_da_linha": [
-   {
-    "descricao": "Conector Uso Médico aplicação: p/ sonda vesical, material 1: polímero, modelo: escalonado, tamanho: único, tipo uso: estéril, uso único",
-    "quantidade": 10.0,
-    "unidade": "Unidade",
-    "valor_total": 22.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Conector Uso Médico aplicação: p/ sonda vesical, material 1: polímero, modelo: escalonado, tamanho: único, tipo uso: estéril, uso único",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 64.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Conector Uso Médico aplicação: p/ sonda vesical, material 1: polímero, modelo: escalonado, tamanho: único, tipo uso: estéril, uso único",
-    "quantidade": 400.0,
-    "unidade": "Unidade",
-    "valor_total": 1024.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 1111.3,
-  "itens_principais": 0,
-  "exclusiva_me": true
- },
- {
-  "id": "13183513000127-1-000225/2026",
-  "orgao": "FUNDACAO DE SAUDE SAPUCAIA DO SUL",
-  "unidade": "FUNDAÇÃO DE SAÚDE SAPUCAIA DO SUL",
-  "cidade": "Sapucaia do Sul",
-  "objeto": "AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-04T08:00:00",
-  "encerramento": "2026-12-18T09:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/13183513000127/2026/225",
-  "link_sistema": "https://pregaobanrisul.com.br/editais/0194_2026/360425",
-  "total_itens": 23,
-  "itens_da_linha": [
-   {
-    "descricao": "1939\tCAPA PARA  VIDEOLAPAROSCOPIA /",
-    "quantidade": 2400.0,
-    "unidade": "un",
-    "valor_total": 0,
-    "linhas": [
-     "torre de vídeo"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "5545\tEXTENSOR PARA BOMBA DE INFUSAO DE SERINGA DE 120 CM 3 FR / EXTENSOR PARA BOMBA DE INFUSAO DE SERINGA DE 120 CM 3 FR. TUBO TRANPARENTE EM POLIETILENO, CONECTOR DISTAL LUER FÊMEA COM TAMPA PROTETORA, ESTÉRIL, APIROGÊNICO, EMBALADO EM GRAU CIRÚRGICO. COM REGISTRO DA ANVISA",
-    "quantidade": 1200.0,
-    "unidade": "un",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "2169\tEXTENSOR PARA EQUIPO PERFUSOR NEONATAL 20CM 3F / Equipo extensor para uso em bomba de seringa perfusor, em PVC, com diametro reduzido, volume de preenchimento de 0,35ml, terminação luer femea  em uma ponta e luer lock na outra.",
-    "quantidade": 18000.0,
-    "unidade": "un",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001133/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente pregão tem por objeto Órteses e Próteses e Materiais Especiais (MEIAS E SUTIÃS), sob forma de consignação, pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e Filiais, descritas no Anexo I neste Edital, conforme condições estabelecidas na Portaria GM/MS 2.036, de 04.11.2002.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-01T12:00:00",
-  "encerramento": "2026-12-18T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1133",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104799",
-  "total_itens": 8,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 42636\nEspecificação: MEIA ELASTICA 7/8 C/ COMPRESSAO TERAPEUTICA DE 20 A 30mmHg (POS-OPERATORIO DE VARIZES), NO TAMANHO P AO XG, COM FORMATO ANATOMICO, EM POLIAMIDA E ELASTANO, PONTEIRA DOS DEDOS ABERTA, COR NATURAL/BEGE, UNISSEX - Fornecedor devera dispor de toda grade de tamanhos do P ao XG para entrega conforme a solicitação do setor\nANEXO:  \nUnidade: UNIDADE",
-    "quantidade": 360.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001135/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar (CÂNULAS, FIOS E DIVERSOS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o HOSPITAL GERAL DE BONSUCESSO, filial do GRUPO HOSPITALAR CONCEIÇÃO S.A., conforme especificações e condições constantes deste edital e seus anexos.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-01T12:00:00",
-  "encerramento": "2026-12-18T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1135",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104849",
-  "total_itens": 21,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 38017\nEspecificação: AGULHA HIPODERMICA DESCARTAVEL 30 X 0,7MM C/ DISPOSITIVO DE SEGURANCA QUE ATENDA A NR 32, EMBALAGEM INDIVIDUAL, ESTERIL, USO UNICO. - Cânula em aço inoxidável, bisel tri facetado, canhão em polipropileno de cor respectiva a numeração e que permita conexão c/ seringas luer slip e luer lock.\nUnidade: UNIDADE",
-    "quantidade": 156000.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 273\nEspecificação: CATETER NASAL TIPO OCULOS ADULTO P/OXIGENIOTERAPIA, EM PVC/SILICONE TRANSLUCIDO ATOXICO E S/ LATEX, C/ PRONGA NASAL ANATOMICA /MACIA E ATRAUMATICA, C/REGULADOR DE TAMANHO FLEXIVEL, C/COMP. DE 2M APROX., EMBALAGEM INDIVIDUAL, ESTERIL, DESCARTAVEL -\nANEXO:\nUnidade: UNIDADE",
-    "quantidade": 18000.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Código GHC: 38394\nEspecificação: FIO CIRURGICO DE POLIESTER N. 5, COR VERDE, C/ 2 AG. CILINDRICAS DE 48MM (VARIACAO DE +/-0,1MM) E ½ DE CIRCULO, C/ 75 CM COMPRIMENTO APROX., ESTERIL, EMBALAGEM INDIVIDUAL - fornecedor devera apresentar relatório de ensaio segundo a ABNT NBR 13904/2003\nANEXO:\nUnidade: UNIDADE",
-    "quantidade": 720.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "92787118000120-1-001136/2026",
-  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
-  "cidade": "Porto Alegre",
-  "objeto": "O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospitalar (CANULAS, COPO DE BECKER E PINÇAS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o HOSPITAL GERAL DE BONSUCESSO, filial do GRUPO HOSPITALAR CONCEIÇÃO S.A., conforme especificações e condições constantes deste edital e seus anexos.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-01T12:00:00",
-  "encerramento": "2026-12-18T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1136",
-  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104852",
-  "total_itens": 22,
-  "itens_da_linha": [
-   {
-    "descricao": "Código GHC: 3894\nEspecificação: ESCOVA P/LIMPEZA DE ENDOSCOPIO CANAL 2.8mm C/MOLA DE METAL 1.6 A 1.7mm C/160cm DE COMPRIMENTO - ENDOSCOPIA - \nUnidade: UNIDADE",
-    "quantidade": 156.0,
-    "unidade": "UNIDADE",
-    "valor_total": 0,
-    "linhas": [
-     "torre de vídeo"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "88604897000103-1-000076/2026",
-  "orgao": "MUNICIPIO DE CACEQUI",
-  "unidade": "Prefeitura Municipal de Cacequi",
-  "cidade": "Cacequi",
-  "objeto": "[Portal de Compras Públicas] - Contratação de empresa para formação de REGISTRO DE PREÇO para fornecimento de material de enfermagem para a Prefeitura Municipal de Cacequi.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 1430741.65,
-  "abertura": "2026-12-07T10:00:00",
-  "encerramento": "2026-12-18T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88604897000103/2026/76",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Cacequi-1082/RPE-65-2026-2026-530326",
-  "total_itens": 202,
-  "itens_da_linha": [
-   {
-    "descricao": "Agulha hipodérmica descartável 40x12 cx c/ 100.",
-    "quantidade": 2000.0,
-    "unidade": "Caixa",
-    "valor_total": 22440.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha hipodérmica descartável nº 25 x 7 (22 gx 1``) caixa c/ 100 unid.",
-    "quantidade": 2000.0,
-    "unidade": "Caixa",
-    "valor_total": 13900.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha hipodermica descartável para insulina tamanho 13x4,5 (26 gx 1/2) cx c/100 unid.",
-    "quantidade": 1000.0,
-    "unidade": "Caixa",
-    "valor_total": 6290.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha hipodérmica descartável tamanho 20x5,5 (24 gx 3/4``) cx c/ 100 unid.",
-    "quantidade": 2000.0,
-    "unidade": "Caixa",
-    "valor_total": 13540.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Agulha hipodérmica descartável tamanho 25x8 (verde) c/ 100.",
-    "quantidade": 1000.0,
-    "unidade": "Caixa",
-    "valor_total": 6180.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Atadura crepom 15 cm 13 fios x 1,80m, pacote com 12 unidades.",
-    "quantidade": 5000.0,
-    "unidade": "Pacote",
-    "valor_total": 35650.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Atadura crepom 20 cm 13 fios x 1,80m, pacote com 12 un.",
-    "quantidade": 5000.0,
-    "unidade": "Pacote",
-    "valor_total": 29600.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Atadura crepom 8cm 13 fios x 1,80m, pacote com 12 un.",
-    "quantidade": 5000.0,
-    "unidade": "Pacote",
-    "valor_total": 21100.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Atadura elástica 15 cm x 2,20m",
-    "quantidade": 5000.0,
-    "unidade": "Unidade",
-    "valor_total": 7350.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Atadura elástica 20 cm x 2,20m. (validade mínima de 24 meses da data de entrega).",
-    "quantidade": 5000.0,
-    "unidade": "Unidade",
-    "valor_total": 9600.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Atadura elástica 6 cm x 4,5 m.",
-    "quantidade": 15000.0,
-    "unidade": "Unidade",
-    "valor_total": 9600.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Atadura elástica 8 cm x 2,20m.",
-    "quantidade": 15000.0,
-    "unidade": "Unidade",
-    "valor_total": 16200.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter intravenoso flexível (tipo abocath) n°24 (validade mínima de 24 meses da data de entrega).",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 710.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter intravenoso flexível (tipo abocath) n°22 (validade mínima de 24 meses da data de entrega).",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 680.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter nasal oxigênio n 12",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 172.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter nasal oxigênio n 4",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 111.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Cateter nasal tipo óculos infantil.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 69.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Compressa de gaze 7,5 x 7,5 13 fios - pct c/ 500 unid. Peso mínimo de 500gr pacote nas normas abnt.",
-    "quantidade": 1500.0,
-    "unidade": "Pacote",
-    "valor_total": 34380.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Equipo macrogotas (validade mínima de 24 meses da data de entrega).",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 680.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Equipo para dieta enteral",
-    "quantidade": 5000.0,
-    "unidade": "Unidade",
-    "valor_total": 4300.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Esparadrapo impermeável branco 2,5 cm x 4,5 m.",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 1905.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Esparadrapo rolo 10cm x 4,5m. (validade mínima 24 meses da data de entrega).",
-    "quantidade": 1500.0,
-    "unidade": "Unidade",
-    "valor_total": 11145.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio catgut cromado 2-0 c/ agulha 3cm cx 24.",
-    "quantidade": 50.0,
-    "unidade": "Caixa",
-    "valor_total": 4028.0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio catgut simples 4-0/ agulha - cil 2,0cm x 7,0cm.",
-    "quantidade": 50.0,
-    "unidade": "Caixa",
-    "valor_total": 4753.5,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio nylon agulhado para sutura 2/0 - caixa com 24",
-    "quantidade": 10.0,
-    "unidade": "Caixa",
-    "valor_total": 307.7,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio nylon agulhado para sutura 3/0 - caixa com 24",
-    "quantidade": 10.0,
-    "unidade": "Caixa",
-    "valor_total": 255.1,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio nylon agulhado para sutura 4/0 - caixa com 24",
-    "quantidade": 10.0,
-    "unidade": "Caixa",
-    "valor_total": 295.7,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Fio nylon agulhado para sutura 5/0 – 24",
-    "quantidade": 10.0,
-    "unidade": "Caixa",
-    "valor_total": 286.3,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Gaze vaselinada, 10x10 cm.",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 11420.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Gaze para esterilizar, 8 camadas, 5 dobras, 11 fios/cm² 7,5cmx7,5cm pacote de 500 un.",
-    "quantidade": 300.0,
-    "unidade": "Pacote",
-    "valor_total": 8049.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Gaze estéril, 8 camadas, 5 dobras, 11 fios/cm² 7,5cmx7,5cm pacote 10 un.",
-    "quantidade": 5000.0,
-    "unidade": "Pacote",
-    "valor_total": 2900.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Gaze tipo queijo rolo, 8 camadas, 3 dobras, 9 fios/cm² 91cm x 91m.",
-    "quantidade": 1000.0,
-    "unidade": "Rolo",
-    "valor_total": 63830.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Integradores químicos classe 5 ou 6 para autoclave (teste químico). Embalagem com 50 unidades",
-    "quantidade": 1000.0,
-    "unidade": "Caixa",
-    "valor_total": 27740.0,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Lâmina de bisturi n° 11 cx c/100.",
-    "quantidade": 50.0,
-    "unidade": "Caixa",
-    "valor_total": 1124.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Lâmina de bisturi n° 24 – caixa com 100 unid.",
-    "quantidade": 50.0,
-    "unidade": "Caixa",
-    "valor_total": 1306.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Lanceta de segurança 28gr c/ 100 unidades.",
-    "quantidade": 2000.0,
-    "unidade": "Caixa",
-    "valor_total": 37300.0,
-    "linhas": [
-     "glicosímetro e tiras"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva cirúrgica de látex estéril individual nº 6.5.",
-    "quantidade": 200.0,
-    "unidade": "Par",
-    "valor_total": 226.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva cirúrgica de látex estéril individual nº 7.0",
-    "quantidade": 200.0,
-    "unidade": "Par",
-    "valor_total": 204.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva cirúrgica de látex estéril individual nº 7.5.",
-    "quantidade": 200.0,
-    "unidade": "Par",
-    "valor_total": 206.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva cirúrgica de látex individual estéril nº 8.0.",
-    "quantidade": 200.0,
-    "unidade": "Par",
-    "valor_total": 220.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Luva cirúrgica de látex individual estéril nº 8.5.",
-    "quantidade": 50.0,
-    "unidade": "Par",
-    "valor_total": 53.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Micropore branca 12mm x 4,5 m.",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 865.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Papel para eletrocardiograma.  (eletrocardiógrafo – lepu medical – neoecg t180)",
-    "quantidade": 500.0,
-    "unidade": "Rolo",
-    "valor_total": 13970.0,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Pilha glicosimetro",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 1210.0,
-    "linhas": [
-     "glicosímetro e tiras"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Scalp intravenoso n° 23 cx com 100 (validade mínima 24 meses da data de entrega).",
-    "quantidade": 1000.0,
-    "unidade": "Caixa",
-    "valor_total": 21740.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa com bico tipo cateter 60ml.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 92.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa de insulina descartável com agulha 01 ml cx c/ 100.",
-    "quantidade": 500.0,
-    "unidade": "Caixa",
-    "valor_total": 10165.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa descartável 10 ml c/ agulha.",
-    "quantidade": 10000.0,
-    "unidade": "Unidade",
-    "valor_total": 3000.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa descartável 20 ml c/ agulha.",
-    "quantidade": 2000.0,
-    "unidade": "Unidade",
-    "valor_total": 1280.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa descartável 3 ml c/ agulha.",
-    "quantidade": 10000.0,
-    "unidade": "Unidade",
-    "valor_total": 2500.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Seringa descartável 5 ml c/ agulha.",
-    "quantidade": 10000.0,
-    "unidade": "Unidade",
-    "valor_total": 4000.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda de aspiração n06",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 27.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda de aspiração n10",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 28.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda de aspiração traqueal nº 08",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 10.2,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda de aspiração traqueal nº 12",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 12.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda de aspiração traqueal tamanho 14",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 13.2,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda de aspiração traqueal tamanho 16.",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 13.2,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda de aspiração traqueal tamanho 4",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 10.2,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda foley vesical n° 12 2 vias.",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 221.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda foley vesical nº 14 2 vias.",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 1020.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda foley vesical nº 16 2 vias",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 1970.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda foley vesical nº 18 2 vias",
-    "quantidade": 1000.0,
-    "unidade": "Unidade",
-    "valor_total": 1970.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda foley vesical nº 20 2 vias",
-    "quantidade": 500.0,
-    "unidade": "Unidade",
-    "valor_total": 1145.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda foley vesical nº 22 2 vias",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 116.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda foley vesical nº 24 2 vias.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 119.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda nasogástrica n 04 - longa",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 42.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda nasogástrica n 06 - longa",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 35.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda nasogástrica n 08 - longa",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 43.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda nasogástrica n 10 - longa.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 48.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda nasogástrica n 12 - longa.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 46.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda nasogástrica n 16 - longa",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 55.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda nasogástrica nº 14. Um",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 49.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda nasogástrica nº 16",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 53.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda uretral n 16 estéril por raio gama, embalagem verde.",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 70.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda uretral n° 6 estéril por raio gama, embalagem verde.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 25.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda uretral n08 estéril por raio gama, embalagem verde.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 32.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda uretral nº 10 estéril por raio gama. Embalagem verde.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 31.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda uretral nº 12 estéril por raio gama. Embalagem verde.",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 27.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda uretral nº 14 estéril por raio gama. Embalagem verde.",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 54.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "Sonda uretral nº 18 estéril por raio gama, embalagem verde.",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 86.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 476304.4,
-  "itens_principais": 10,
-  "exclusiva_me": true
- },
- {
-  "id": "87455531000157-1-000433/2026",
-  "orgao": "MUNICIPIO DE PELOTAS",
-  "unidade": "Departamento de Compras Governamentais",
-  "cidade": "Pelotas",
-  "objeto": "[Portal de Compras Públicas] - Aquisição de equipamentos médico-hospitalares, mobiliário assistencial e equipamentos de apoio II - SMS",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 125742.95,
-  "abertura": "2026-12-07T12:00:00",
-  "encerramento": "2026-12-18T09:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/87455531000157/2026/433",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Pelotas-54/PE-234-2026-2026-530469",
-  "total_itens": 20,
-  "itens_da_linha": [
-   {
-    "descricao": "ELETROCARDIÓGRAFO DE CONSOLE - descritivo conforme item 01, anexo I do edital.",
-    "quantidade": 6.0,
-    "unidade": "Unidade",
-    "valor_total": 31747.26,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "ELETROCARDIÓGRAFO PORTÁTIL - descritivo conforme item 02, anexo I do edital.",
-    "quantidade": 1.0,
-    "unidade": "Unidade",
-    "valor_total": 3460.49,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "ESFIGMOMANÔMETRO AUTOMÁTICO - descritivo conforme item 03, anexo I do edital.",
-    "quantidade": 2.0,
-    "unidade": "Unidade",
-    "valor_total": 203.62,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "ESFIGMOMANÔMETRO ANERÓIDE OBESO - descritivo conforme item 04, anexo I do edital",
-    "quantidade": 5.0,
-    "unidade": "Unidade",
-    "valor_total": 430.4,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "ESFIGMOMANÔMETRO ANERÓIDE INFANTIL - descritivo conforme item 05, anexo I do edital",
-    "quantidade": 3.0,
-    "unidade": "Unidade",
-    "valor_total": 206.64,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "ESFIGMOMANÔMETRO ANERÓIDE ADULTO - descritivo conforme item 06, anexo I do edital",
-    "quantidade": 6.0,
-    "unidade": "Unidade",
-    "valor_total": 389.28,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "MACA FIXA COM ABERTURA FACIAL - descritivo conforme item 09, anexo I do edital",
-    "quantidade": 4.0,
-    "unidade": "Unidade",
-    "valor_total": 3113.32,
-    "linhas": [
-     "maca"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "MACA GINECOLÓGICA - descritivo conforme item 11, anexo I do edital",
-    "quantidade": 9.0,
-    "unidade": "Unidade",
-    "valor_total": 12863.97,
-    "linhas": [
-     "maca"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "MACA PARA EXAME CLINICO INFANTIL - descritivo conforme item 12, anexo I do edital",
-    "quantidade": 1.0,
-    "unidade": "Unidade",
-    "valor_total": 477.0,
-    "linhas": [
-     "maca"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "MESA DE MAYO - descritivo conforme item 14, anexo I do edital",
-    "quantidade": 4.0,
-    "unidade": "Unidade",
-    "valor_total": 1100.6,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "MESA AUXILIAR HOSPITALAR PARA URGÊNCIA E EMERGÊNCIA - descritivo conforme item 15, anexo I do edital",
-    "quantidade": 2.0,
-    "unidade": "Unidade",
-    "valor_total": 2025.76,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "MESA AUXILIAR HOSPITALAR DE APOIO - descritivo conforme item 16, anexo I do edital",
-    "quantidade": 1.0,
-    "unidade": "Unidade",
-    "valor_total": 392.33,
-    "linhas": [
-     "mobiliário hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "OTOSCÓPIO PORTÁTIL - descritivo conforme item 17, anexo I do edital",
-    "quantidade": 31.0,
-    "unidade": "Unidade",
-    "valor_total": 6333.92,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "OXÍMETRO DE PULSO PORTÁTIL - descritivo conforme item 18, anexo I do edital.",
-    "quantidade": 2.0,
-    "unidade": "Unidade",
-    "valor_total": 2456.0,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "OXÍMETRO DE MESA - descritivo conforme item 19, anexo I do edital.",
-    "quantidade": 3.0,
-    "unidade": "Unidade",
-    "valor_total": 9162.03,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 74362.62,
-  "itens_principais": 15,
-  "exclusiva_me": true
- },
- {
-  "id": "15126437000305-1-004740/2026",
-  "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-  "unidade": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS",
-  "cidade": "Pelotas",
-  "objeto": "Registro de Preços para a Aquisição de Enxoval Hospitalar",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-07T08:00:00",
-  "encerramento": "2026-12-18T10:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/4740",
-  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590105001342026",
-  "total_itens": 72,
-  "itens_da_linha": [
-   {
-    "descricao": "Capa Capa, Tipo:Solteiro, Material:Napa, Comprimento:1,88 CM, Largura:0,78 CM, Altura:18 CM, Características Adicionais:Impermeável, Com Zíper Lateral, Cor:Azul, Aplicação:Colchão Capa protetora impermeável com zíper para colchão de maca hospitalar; Material: bagum, courvin, corino ou napa; Cor: azul escuro; Dimensões: comprimento 1,88m, altura base 7cm, largura 50cm",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "maca"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
   "id": "92963560000160-1-001625/2026",
   "orgao": "MUNICIPIO DE PORTO ALEGRE",
   "unidade": "DLC - Diretoria de Licitações e Contratos",
@@ -8765,6 +6844,59 @@
   "exclusiva_me": false
  },
  {
+  "id": "01640339000115-1-000090/2026",
+  "orgao": "MUNICIPIO DE DOM PEDRO DE ALCANTARA",
+  "unidade": "PREFEITURA MUNICIPAL DE DOM PEDRO DE ALCÂNTARA - RS",
+  "cidade": "Dom Pedro de Alcântara",
+  "objeto": "Pregão Eletrônico para Contratação de Empresa, pelo Sistema de Registro de Preços, para a eventual e futura aquisição de equipamentos permanentes (freezers comerciais em aço inox, maca fixa, câmaras portáteis de vacinas, aparelhos de pressão digital, oxímetros adulto e infantil), embalagem química (bombona PEAD) e insumos médicos descartáveis (frascos para alimentação enteral), destinados às Secretarias Municipais de Educação e Cultura, Saúde e Bem-Estar e Obras, Viação e Trânsito.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 105129.81,
+  "abertura": "2026-12-18T08:00:00",
+  "encerramento": "2027-01-05T13:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/01640339000115/2026/90",
+  "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]fptJb9OYK8ONojcWTPBETQrUS1rReDY5UcDrrsCpV8hLxbGsDyS84RZS_Y6Yj6WsZoZ2BuxqrzCyc5v4g/xKB1BHFvjWO1wOmF_8OnZXWOc=",
+  "total_itens": 8,
+  "itens_da_linha": [
+   {
+    "descricao": "Maca Fixa em Madeira para Terapias (com orifício facial)",
+    "quantidade": 1.0,
+    "unidade": "Unidade",
+    "valor_total": 1822.03,
+    "linhas": [
+     "maca"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Oxímetro Adulto de Dedo (Display OLED, SpO2, PRbpm e curva pletismográfica)",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 2003.7,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Oxímetro Infantil de Dedo (dedos a partir de 7 mm, até 12 anos, Display OLED)",
+    "quantidade": 6.0,
+    "unidade": "Unidade",
+    "valor_total": 762.54,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 4588.27,
+  "itens_principais": 3,
+  "exclusiva_me": false
+ },
+ {
   "id": "13183513000127-1-000230/2026",
   "orgao": "FUNDACAO DE SAUDE SAPUCAIA DO SUL",
   "unidade": "FUNDAÇÃO DE SAÚDE SAPUCAIA DO SUL",
@@ -9605,6 +7737,59 @@
   "exclusiva_me": false
  },
  {
+  "id": "92787118000120-1-001173/2026",
+  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
+  "cidade": "Porto Alegre",
+  "objeto": "O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospitalar (CANULAS, ASPIRADORES, PINÇAS E OUTROS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o HOSPITAL GERAL DE BONSUCESSO, filial do GRUPO HOSPITALAR CONCEIÇÃO S.A., conforme especificações e condições constantes deste edital e seus anexos.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.0,
+  "abertura": "2026-12-16T12:00:00",
+  "encerramento": "2027-01-08T09:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1173",
+  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105445",
+  "total_itens": 28,
+  "itens_da_linha": [
+   {
+    "descricao": "Código GHC: 32830\nEspecificação: CONJUNTO DE ANESTESIA PEDIATRICA TOTALMENTE ISENTO DE LATEX, DUPLO T BARAKA C/BALAO DE REINALACAO 500ML 1 TRAQUEIA APROX.30CM C/2 INTERMEDIARIOS T DE AYRE 1 MASCARA TIPO RANDEL BACKER, 1 CONECTOR P/SIST.BARAKA ESTERILIZAVEL EM AUTOCLAVE A VAPOR - \nUnidade: UNIDADE",
+    "quantidade": 36.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 3831\nEspecificação: LAMINA P/LARINGOSCOPIO CURVA N.4 - MEDIDAS EXTERNAS 13,5 A 14,5cm,EM ACO INOX C/ACABAMENTO FOSCO E EXTREMIDADES EM FORMATO ARREDONDADO,ENCAIXE DE PADRAO INTERNACIONAL - \nUnidade: UNIDADE",
+    "quantidade": 84.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 3204\nEspecificação: SERINGA CARPULE C/ SISTEMA DE REFLUXO, C/ ENCAIXE P/ TUBETE ANESTESICO DE 1,8 ML, EM ACO INOX, AUTOCLAVAVEL A 134ºC - ODONTO -\n\nUnidade: UNIDADE",
+    "quantidade": 48.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 2,
+  "exclusiva_me": false
+ },
+ {
   "id": "88254875000160-1-000610/2026",
   "orgao": "MUNICIPIO DE NOVO HAMBURGO",
   "unidade": "Administração Central - Fundo Municipal de Saúde",
@@ -9675,6 +7860,136 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 0,
+  "exclusiva_me": false
+ },
+ {
+  "id": "92787118000120-1-001174/2026",
+  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
+  "cidade": "Porto Alegre",
+  "objeto": "O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar (AGULHAS E DIVERSOS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o HOSPITAL GERAL DE BONSUCESSO, filial do GRUPO HOSPITALAR CONCEIÇÃO S.A., conforme especificações e condições constantes deste edital e seus anexos.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.48,
+  "abertura": "2026-12-16T12:00:00",
+  "encerramento": "2027-01-13T09:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1174",
+  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105449",
+  "total_itens": 43,
+  "itens_da_linha": [
+   {
+    "descricao": "Código GHC: 33935\nEspecificação: AGULHA CIRCULAR (SEM FIO CIRURGICO), NUMERO 11, NAO CORTANTE (REDONDA), EM ACO CIRURGICO, DESCARTAVEL, NAO ESTERIL, ENVELOPE C/12 UNIDADES - \nUnidade: ENVELOPE",
+    "quantidade": 120.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "fio de sutura"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 40161\nEspecificação: AGULHA HIPODERMICA DESCARTAVEL 25 X 0,6MM C/DISPOSITIVO DE SEGURANCA QUE ATENDA A NR 32, EMBALAGEM INDIVIDUAL, ESTERIL, USO UNICO. - Cânula em aço inoxidável, bisel tri facetado, canhão em polipropileno de cor respectiva a numeração e que permita conexão c/ seringas luer slip e luer lock.\nUnidade: UNIDADE",
+    "quantidade": 40560.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 68\nEspecificação: AGULHA HIPODERMICA DESCARTAVEL 40 x 16mm, EMBALAGEM INDIVIDUAL, ESTERIL - Cânula em aço inoxidável, bisel tri facetado, canhão em polipropileno de cor respectiva a numeração e que permita conexão c/ seringas Luer Slip e Luer Lock\nUnidade: UNIDADE",
+    "quantidade": 2400.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 11327\nEspecificação: ASPIRADOR CIRURGICO DESCARTAVEL P/RETENCAO DE FRAGMENTOS OSSEOS, GRUMOS E GORDURAS, COMPOSTO DE PONTA DE SUCCAO, FILTRO E MANGUEIRA DE MATERIAL ATOXICO ADAPTAVEL A CENTRAL DE ASPIRACAO - \nUnidade: UNIDADE",
+    "quantidade": 2040.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "aspirador"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 262\nEspecificação: ATADURA GESSADA BRANCA DE 12CM E COMP. DE 3M, EM 100% ALGODAO E 15 FIOS/CM2, ACABAMENTO C/ CORTE LATERAL SINUOSO, DE FACIL MOLDAGEM, C/ SECAGEM RAPIDA E ALTA RESISTENCIA, NAO ESTERIL, EMBALAGEM INVIDUAL E IMPERMEAVEL, USO UNICO - \nUnidade: ROLO",
+    "quantidade": 7800.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 1011\nEspecificação: COMPRESSA DE GAZE 9 A 13 FIOS P/cm2, P/QUEIMADOS/CONIZACAO, INDIVIDUAL, ESTERIL, PRONTO USO, LARGURA TOTAL DE 90cm A 95cm DOBRADA EM 8 CAMADAS, C/COMPRIMENTO DE 1,10m A 1,40m - \nUnidade: UNIDADE",
+    "quantidade": 600.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 31364\nEspecificação: LANCETA DE ALTO FLUXO P/ TESTE DO PEZINHO,TIPO LAMINA, C/ INTERVALO APROX. ENTRE 1,5MM E 2,50MM DE LARGURA E 1,0MM A 2MM DE PROFUNDIDADE, C/ SISTEMA DE SEGURANCA QUE ATENDA A NR32, ESTERIL, USO UNICO - \nUnidade: UNIDADE",
+    "quantidade": 3120.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "glicosímetro e tiras"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 5451\nEspecificação: SERINGA HIPODERMICA DESCARTAVEL DE 50 A 60ML C/ BICO P/ SONDA, EM POLIPROPILENO INERTE, APIROGENICA, ATOXICA, C/ EMBOLO S/ LATEX, ESTERIL, EMBALAGEM INDIVIDUAL - \nUnidade: UNIDADE",
+    "quantidade": 15600.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 45\nEspecificação: SERINGA HIPODERMICA DESCARTAVEL DE INSULINA 100U/1ML LUER SLIP S/ AGULHA, EM POLIPROPILENO INERTE, APIROGENICA, ATOXICA, C/ EMBOLO S/ LATEX, ESTERIL, EMBALAGEM INDIVIDUAL - \nUnidade: UNIDADE",
+    "quantidade": 780000.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 6711\nEspecificação: SONDA NASOGASTRICA CURTA N.10, COMPRIMENTO ENTRE 40-50 CM, TUBO MALEAVEL EM PVC TRANSPARENTE E ATOXICO, C/ PONTA ARREDONDADA E ATRAUMATICA, ORIFICIOS LATERAIS DESENCONTRADOS, CONECTOR C/ TAMPA, ESTERIL, DESCARTAVEL - \nUnidade: UNIDADE",
+    "quantidade": 2028.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 3,
   "exclusiva_me": false
  },
  {
@@ -10085,6 +8400,101 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 0,
+  "exclusiva_me": false
+ },
+ {
+  "id": "88861430000149-1-001184/2026",
+  "orgao": "MUNICIPIO DE CANGUCU",
+  "unidade": "PREFEITURA MUNICIPAL DE CANGUÇU - RS",
+  "cidade": "Canguçu",
+  "objeto": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CÂMARAS FRIAS E AUTOCLAVES PARA SEREM UTILIZADAS PELAS UNIDADES BÁSICAS DE SAÚDE DO MUNICÍPIO.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 218774.22,
+  "abertura": "2026-12-04T09:00:00",
+  "encerramento": "2027-01-18T08:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/88861430000149/2026/1184",
+  "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]eqPbuDvKxWuGkwYW32Vfej526JJzhDdU9vcZKJbZHikfevtntTPNLwj7tosRt17BM4XdiAgGmJ5CO9zHhPkXPg5cvolCoTjgiyna5uv32t0=",
+  "total_itens": 4,
+  "itens_da_linha": [
+   {
+    "descricao": "AUTOCLAVE HORIZONTAL DE MESA MICRO PROCESSADA, COMPACTA, TOTALMENTE AUTOMÁTICA, CAPACIDADE PARA 21 LITROS, 06 CICLOS PROGRAMÁVEIS DE ACORDO COM O TIPO DE MATERIAL, 05 CICLOS DE 2 SECAGEM COM PORTA FECHADA, RESERVATÓRIO DE ÁGUA PARA 3 LITROS, 2 BANDEJAS (PRATELEIRAS), CÂMARA CILÍNDRICA EM AÇO INOX, CONSTRUÍDA DE ACORDO COM AS NORMAS DA ABNT, EQUIPADA COM TRANSDUTOR DE PRESSÃO, SENSOR, DISPLAY, CHAV",
+    "quantidade": 15.0,
+    "unidade": "UN",
+    "valor_total": 49369.05,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "AUTOCLAVE HORIZONTAL DE MESA (ANALÓGICA/DIGITAL MICROPROCESSADA), CAPACIDADE 75 LITROS, CÂMARA DE ESTERILIZAÇÃO: CILÍNDRICA, CONFECCIONADA EM AÇO INOXIDÁVEL AISI 304, COM ACABAMENTO POLIDO E TESTADA HIDROSTATICAMENTE. ESTRUTURA EXTERNA EM AÇO COM TRATAMENTO ANTICORROSIVO E PINTURA ELETROSTÁTICA, MONTADA SOBRE PÉS REGULÁVEIS DE BORRACHA, PORTA EM AÇO INOX FUNDIDO OU LAMINADO, COM SISTEMA DE FECHAME",
+    "quantidade": 1.0,
+    "unidade": "UN",
+    "valor_total": 6995.17,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 56364.22,
+  "itens_principais": 2,
+  "exclusiva_me": false
+ },
+ {
+  "id": "92787118000120-1-001177/2026",
+  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
+  "cidade": "Porto Alegre",
+  "objeto": "O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar (CÂNULAS, TUBOS E OUTROS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e Filiais, conforme especificações e condições constantes deste edital e seus anexos.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.0,
+  "abertura": "2026-12-16T12:00:00",
+  "encerramento": "2027-01-18T09:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1177",
+  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105459",
+  "total_itens": 50,
+  "itens_da_linha": [
+   {
+    "descricao": "Código GHC: 26868\nEspecificação: ASPIRADOR MANUAL A VACUO(TIPO SERINGA) C/VALVULA DUPLA P/ASPIRACAO MANUAL INTRA UTERINA(AMIU), C/CAPACIDADE PARA 60ml E PRESSAO DE VACUO 650mmHg, EMBALAGEM INDIVIDUAL, ESTERILIZAVEL A VAPOR, ACOMPANHA 1 FRASCO C/LUBRIFICANTE DE SILICONE - \nUnidade: UNIDADE",
+    "quantidade": 252.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 16986\nEspecificação: COMPRESSA DE GAZE 7,5X7,5cm, 13 FIOS cm2 PACOTE C/500 UNIDADES - \nUnidade: PACOTE",
+    "quantidade": 720.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Código GHC: 25825\nEspecificação: INDICADOR QUIMICO CLASSE 5 TIPO INTEGRADOR, CONSTRUIDO CONFORME NORMA ISO 11.140, P/AUTOCLAVE  A VAPOR - \nUnidade: UNIDADE",
+    "quantidade": 84000.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 1,
   "exclusiva_me": false
  },
  {
@@ -10905,6 +9315,68 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 6,
+  "exclusiva_me": false
+ },
+ {
+  "id": "92787118000120-1-001175/2026",
+  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
+  "cidade": "Porto Alegre",
+  "objeto": "O presente Pregão Eletrônico tem por objeto Material Imobilizado (CAMA HOSPITALAR PEDIÁTRICA, ESCADA DE 2 DEGRAUS, MESA DE REFEIÇÃO ,BANCO MOCHO), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e suas Filiais, conforme especificações e condições constantes deste edital e seus anexos.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.0,
+  "abertura": "2026-12-16T12:00:00",
+  "encerramento": "2027-01-20T09:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1175",
+  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105453",
+  "total_itens": 3,
+  "itens_da_linha": [
+   {
+    "descricao": "Código GHC: 9001\nEspecificação: CAMA HOSPITALAR MECANICA L 1,30m - PEDIÁTRICA\n\nS.M.I  3100183/23 [PI] [HotMob 2772.00]\nUnidade: UNIDADE",
+    "quantidade": 10.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "cama hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 1,
+  "exclusiva_me": false
+ },
+ {
+  "id": "92787118000120-1-001176/2026",
+  "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+  "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
+  "cidade": "Porto Alegre",
+  "objeto": "O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospitalar (MASCARAS, PINÇAS, TESOURAS E OUTROS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALAR CONCEIÇÃO S.A. e Filiais, conforme especificações e condições constantes deste edital e seus anexos.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.0,
+  "abertura": "2026-12-16T12:00:00",
+  "encerramento": "2027-01-20T09:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/92787118000120/2026/1176",
+  "link_sistema": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105455",
+  "total_itens": 18,
+  "itens_da_linha": [
+   {
+    "descricao": "Código GHC: 32859\nEspecificação: TESOURA CURVA LONGA (PARTE ATIVA APROX.15mm), DIAMETRO 3mm, COMPRIMENTO 20cm, ENGATE RAPIDO SEM ROSCA, C/EMPUNHADURA MONOPOLAR SEM CREMALHEIRA - VIDEO PED. - esterilizável em autoclave a vapor\nUnidade: UNIDADE",
+    "quantidade": 24.0,
+    "unidade": "UNIDADE",
+    "valor_total": 0,
+    "linhas": [
+     "autoclave"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 1,
   "exclusiva_me": false
  },
  {

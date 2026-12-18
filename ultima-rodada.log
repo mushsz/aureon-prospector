@@ -1,2 +1,90 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/50196181739 (schedule)
-17/12 21:52:10  Vigia: fila com sites 169, equipamentos 2058. Nada a repor.
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/50334049414 (schedule)
+18/12 13:06:35  Rodada diária começou (15 pesquisas por lista; fila com sites 103, equipamentos 2058)
+18/12 13:06:35  == Licitações abertas (PNCP)
+18/12 13:08:07     2439 compras abertas no RS; 125 candidatas pelo objeto. Conferindo itens...
+18/12 13:08:09     [1/125] Lavras do Sul: 96 de 319 itens · 'SISTEMA DE REGISTRO DE PREÇOS (SRP) PARA POSSÍVEL E EVENTUAL AQUISIÇÃO'
+18/12 13:08:18     [7/125] Santa Maria: 8 de 24 itens · 'Aquisição eventual e parcelada de instrumentais cirúrgicos para cirurg'
+18/12 13:08:23     [9/125] Montenegro: 8 de 500 itens · 'Material hospitalar, ambulatorial ou odontológico'
+18/12 13:08:25     [10/125] Santa Maria: 16 de 71 itens · 'AQUISIÇÃO DE DISPOSITIVOS MÉDICOS - MATERIAIS NÃO COTADOS NOS PREGÕES '
+18/12 13:08:26     [11/125] Giruá: 1 de 1 itens · 'SOLICITAMOS REGISTRO DE PREÇO PARA AQUISIÇÃO DE OTOSCÓPIOS VISANDO ATE'
+18/12 13:08:27     [12/125] Pelotas: 1 de 16 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS, ODON'
+18/12 13:08:28     [13/125] Porto Alegre: 3 de 19 itens · '[Portal de Compras Públicas] - Aquisição de material hospitalar - bald'
+18/12 13:08:30     [15/125] Canguçu: 2 de 4 itens · 'REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CÂMARAS FRIAS E AUTOCLAVES PARA S'
+18/12 13:08:38     [18/125] Montenegro: 186 de 725 itens · 'MATERIAIS/EQUIPAMENTOS MÉDICO-HOSPITALARES'
+18/12 13:08:41     [20/125] Torres: 1 de 1 itens · 'Monitor Multiparamétrico Portátil (para ambulância)'
+18/12 13:08:42     [21/125] Capão da Canoa: 2 de 7 itens · 'Aquisição de equipamentos médicos- hospitalares para o Hospital Santa '
+18/12 13:08:43     [22/125] São Borja: 3 de 12 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de ma'
+18/12 13:08:45     [24/125] Porto Alegre: 2 de 15 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+18/12 13:08:48     [26/125] Porto Alegre: 8 de 31 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+18/12 13:08:56     [31/125] Nova Santa Rita: 1 de 68 itens · 'REGISTRO DE PREÇOS PARA SERVIÇOS VETERINÁRIOS DE CASTRAÇÃO E PROCEDIME'
+18/12 13:09:00     [34/125] Pelotas: 1 de 3 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL DE ENFERMAGEM - S'
+18/12 13:09:02     [35/125] Porto Alegre: 7 de 14 itens · '[Portal de Compras Públicas] - Aquisição de aparelhos e materiais hosp'
+18/12 13:09:09     [39/125] Montenegro: 9 de 500 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL ODONTOLÓGICO'
+18/12 13:09:11     [41/125] Porto Alegre: 6 de 8 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (Cent'
+18/12 13:09:12     [42/125] Porto Alegre: 18 de 37 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+18/12 13:09:14     [43/125] Porto Alegre: 2 de 25 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
+18/12 13:09:24     [47/125] Nonoai: 2 de 1066 itens · '[Portal de Compras Públicas] - aquisição de medicamentos'
+18/12 13:09:25     [48/125] Agudo: 3 de 36 itens · 'Constitui objeto da presente licitacao a contratacao de empresa s  esp'
+18/12 13:09:27     [49/125] Pelotas: 57 de 148 itens · 'aquisição de Materiais Hospitalares considerados essenciais e de alto '
+18/12 13:09:31     [52/125] Ijuí: 10 de 135 itens · '[Portal de Compras Públicas] - Constitui objeto da presente licitação '
+18/12 13:09:38     [57/125] Porto Alegre: 3 de 29 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+18/12 13:09:41     [59/125] Sapucaia do Sul: 1 de 40 itens · 'AQUISIÇÃO DE MATERIAIS DE CONFECÇÃO E COSTURA PARA A FUNDAÇÃO HOSPITAL'
+18/12 13:09:43     [61/125] Erechim: 1 de 10 itens · '[Portal de Compras Públicas] - A aquisição, pela Fundação Hospitalar S'
+18/12 13:09:57     [69/125] Montenegro: 175 de 725 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAIS/EQUIPAMENTOS MÉD'
+18/12 13:09:58     [70/125] Passo Fundo: 5 de 21 itens · '[Portal de Compras Públicas] - Aquisição de materiais, equipamentos e '
+18/12 13:10:02     [73/125] Porto Alegre: 7 de 19 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+18/12 13:10:03     [74/125] Porto Alegre: 6 de 21 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+18/12 13:10:04     [75/125] Porto Alegre: 8 de 24 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+18/12 13:10:06     [76/125] Porto Alegre: 10 de 35 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+18/12 13:10:11     [80/125] Sapucaia do Sul: 5 de 10 itens · 'AQUISIÇÃO DE MATERIAL DE PERMANENTE (MOBILIARIO, MATERIAIS HOSPITALARE'
+18/12 13:10:13     [82/125] Novo Hamburgo: 2 de 3 itens · 'PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE INDICADORES BIOLÓGICOS, I'
+18/12 13:10:16     [85/125] Capão do Leão: 1 de 1 itens · '[Portal de Compras Públicas] - Constitui objeto da presente licitação '
+18/12 13:10:19     [87/125] Sapucaia do Sul: 1 de 22 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+18/12 13:10:20     [88/125] Sapucaia do Sul: 5 de 14 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+18/12 13:10:23     [89/125] Santa Maria: 49 de 178 itens · 'AQUISIÇÃO DE MATERIAL DE CONSUMO HOSPITALAR'
+18/12 13:10:26     [91/125] São Borja: 6 de 16 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de eq'
+18/12 13:10:29     [94/125] Protásio Alves: 1 de 3 itens · 'AQUISIÇÃO DE 02 (DOIS) VEÍCULOS AUTOMOTORES TIPO MINIVAN, COM CAPACIDA'
+18/12 13:10:38     [101/125] Dom Pedro de Alcântara: 3 de 8 itens · 'Pregão Eletrônico para Contratação de Empresa, pelo Sistema de Registr'
+18/12 13:10:47     [108/125] Porto Alegre: 3 de 28 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+18/12 13:10:49     [109/125] Porto Alegre: 10 de 43 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+18/12 13:10:50     [110/125] Porto Alegre: 1 de 3 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (CAMA'
+18/12 13:10:51     [111/125] Porto Alegre: 1 de 18 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+18/12 13:10:53     [112/125] Porto Alegre: 3 de 50 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+18/12 13:11:02     [118/125] Redentora: 47 de 161 itens · 'contratação através de SRP para futuro e eventual aquisição de materia'
+18/12 13:11:08     [123/125] Pelotas: 2 de 9 itens · 'AQUISIÇÃO DE BISTURIS E LÂMINAS'
+18/12 13:11:09     [124/125] Pelotas: 1 de 8 itens · 'Aquisição de Material de Uso Geral (Placa Eletrocirúrgica, Fio de Sutu'
+18/12 13:11:10     51 compras com itens da linha dele -> /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/dados/compras_abertas.json
+18/12 13:11:10     ok em 4.6 min
+18/12 13:11:10  == Google Maps: clínicas para equipamentos
+18/12 13:11:10     0 pesquisas nesta rodada (0 ainda nunca feitas).
+18/12 13:11:18     ok em 0.1 min
+18/12 13:11:18  == Google Maps: empresas para sites
+18/12 13:11:18     15 pesquisas nesta rodada (306 ainda nunca feitas).
+18/12 13:13:33     [1/15] marmoraria · Gravataí: 40 resultados, 11 com site no ar, 13 leads
+18/12 13:14:43     [2/15] serralheria · Gravataí: 40 resultados, 3 com site no ar, 10 leads
+18/12 13:16:07     [3/15] empresa de reformas · Gravataí: 40 resultados, 6 com site no ar, 12 leads
+18/12 13:18:21     [4/15] instalação de ar condicionado · Gravataí: 40 resultados, 10 com site no ar, 23 leads
+18/12 13:21:07     [5/15] piscinas construção · Gravataí: 32 resultados, 14 com site no ar, 6 leads
+18/12 13:21:47     [6/15] toldos e coberturas · Gravataí: 9 resultados, 1 com site no ar, 6 leads
+18/12 13:24:05     [7/15] câmeras de segurança alarme instalação · Gravataí: 40 resultados, 16 com site no ar, 13 leads
+18/12 13:25:54     [8/15] empresa de mudanças · Gravataí: 40 resultados, 12 com site no ar, 15 leads
+18/12 13:26:20     [9/15] desentupidora · Gravataí: 0 resultados, 0 com site no ar, 0 leads
+18/12 13:28:31     [10/15] guincho 24 horas · Gravataí: 40 resultados, 14 com site no ar, 17 leads
+18/12 13:30:00     [11/15] paisagismo e jardinagem · Gravataí: 40 resultados, 9 com site no ar, 12 leads
+18/12 13:30:22     [12/15] autoescola · Gravataí: 4 resultados, 2 com site no ar, 1 leads
+18/12 13:32:21     [13/15] vidraçaria · Viamão: 40 resultados, 7 com site no ar, 17 leads
+18/12 13:33:00     [14/15] esquadrias de alumínio · Viamão: 19 resultados, 7 com site no ar, 2 leads
+18/12 13:34:29     [15/15] marmoraria · Viamão: 40 resultados, 6 com site no ar, 12 leads
+18/12 13:34:37     ok em 23.3 min
+18/12 13:34:37  == Página de equipamentos
+18/12 13:34:37     51 compras abertas · 2344 empresas (433 quentes, 1564 celulares) · 50 hospitais
+18/12 13:34:37     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-18.html
+18/12 13:34:37     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+18/12 13:34:37     ok em 0.0 min
+18/12 13:34:37  == Página de sites
+18/12 13:35:34     330 leads (141 quentes, 330 celulares)
+18/12 13:35:34     /home/runner/work/aureon-prospector/aureon-prospector/sites/saida/leads-sites-2026-12-18.html
+18/12 13:35:34     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/sites.html
+18/12 13:35:34     ok em 0.9 min
+18/12 13:35:34  Sem publicar (--sem-publicar).
+18/12 13:35:34  Rodada diária terminou
