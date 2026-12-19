@@ -1,2 +1,121 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/50420548845 (schedule)
-18/12 21:46:51  Vigia: fila com sites 132, equipamentos 2058. Nada a repor.
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/50504532584 (schedule)
+19/12 12:25:10       falhou: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270707&uf=RS&codigoModalidadeContratacao=4&pagina=1&tamanhoPagina=50 <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)>
+19/12 12:25:58       falhou: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270707&uf=RS&codigoModalidadeContratacao=6&pagina=1&tamanhoPagina=50 <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)>
+19/12 12:26:46       falhou: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270707&uf=RS&codigoModalidadeContratacao=7&pagina=1&tamanhoPagina=50 <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)>
+19/12 12:27:33       falhou: https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270707&uf=RS&codigoModalidadeContratacao=8&pagina=1&tamanhoPagina=50 <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)>
+19/12 12:27:33     0 compras abertas no RS; 0 candidatas pelo objeto. Conferindo itens...
+19/12 12:27:33     0 compras com itens da linha dele -> /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/dados/compras_abertas.json
+19/12 12:27:33     ok em 3.2 min
+19/12 12:27:33  == Google Maps: clínicas para equipamentos
+19/12 12:27:33     15 pesquisas nesta rodada (0 ainda nunca feitas).
+19/12 12:28:02     [1/15] hospital veterinário · Porto Alegre: 60 resultados, 0 novos
+19/12 12:28:02        nenhum lead novo. Descartados: {'sem telefone': 4, 'fechados': 0, 'já conhecidos': 56}. Cartão de exemplo: 'PET HOME 24h - Hospital Veterinário 24 horas | Atendimento Pet Porto Alegre PET HOME 24h - Hospital Veterinário 24 horas | Atendimento Pet Porto Alegre 4,3(1.082) Hospital Veterinário · \ue934 · R. Araponga, 437 Aberto 24 hor'
+19/12 12:28:29     [2/15] clínica veterinária · Porto Alegre: 60 resultados, 0 novos
+19/12 12:28:29        nenhum lead novo. Descartados: {'sem telefone': 2, 'fechados': 0, 'já conhecidos': 58}. Cartão de exemplo: 'Hospital Veterinário Pet Support - Zona Norte Hospital Veterinário Pet Support - Zona Norte 4,5(1.531) Hospital Veterinário · \ue934 · Av. Plínio Brasil Milano, 1135 Aberto 24 horas · +55 51 3023-7111 \ue80b Website \ue52e Rotas'
+19/12 12:28:53     [3/15] casa de repouso · Porto Alegre: 60 resultados, 0 novos
+19/12 12:28:53        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 59}. Cartão de exemplo: 'Casa de Repouso Com Amor Por Amor. Casa de Repouso Com Amor Por Amor. 4,9(10) Residência geriátrica · \ue934 · R. Umbú, 229 Aberto 24 horas · +55 51 99254-5981 \ue52e Rotas'
+19/12 12:29:18     [4/15] clínica de estética · Porto Alegre: 46 resultados, 0 novos
+19/12 12:29:18        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 45}. Cartão de exemplo: 'Perfeccionare Clínica de Estética Perfeccionare Clínica de Estética 5,0(524) Centro de saúde e beleza · Av. Dr. Nilo Peçanha, 2825 - Sl 1703 Aberto · Fecha 16:00 · +55 51 99663-7889'
+19/12 12:29:45     [5/15] residencial geriátrico · Porto Alegre: 60 resultados, 1 novos
+19/12 12:30:09     [6/15] home care · Porto Alegre: 60 resultados, 2 novos
+19/12 12:30:20     [7/15] remoção de pacientes ambulância · Porto Alegre: 11 resultados, 0 novos
+19/12 12:30:20        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 11}. Cartão de exemplo: 'Ambulância Guardiões da Saude Ambulância Guardiões da Saude 4,9(218) Serviço de Ambulância · \ue934 · R. Caieira, 154 Aberto 24 horas · +55 51 3737-6474 \ue80b Website \ue52e Rotas "Excelente atendimento feito na remoção de minha mãe a'
+19/12 12:30:45     [8/15] clínica de cirurgia plástica · Porto Alegre: 60 resultados, 4 novos
+19/12 12:31:09     [9/15] pronto atendimento 24 horas · Porto Alegre: 52 resultados, 17 novos
+19/12 12:31:34     [10/15] hospital veterinário · Zona Norte, Porto Alegre: 60 resultados, 0 novos
+19/12 12:31:34        nenhum lead novo. Descartados: {'sem telefone': 5, 'fechados': 0, 'já conhecidos': 55}. Cartão de exemplo: 'Hospital Veterinário Pet Support - Zona Norte Hospital Veterinário Pet Support - Zona Norte 4,5(1.531) Hospital Veterinário · \ue934 · Av. Plínio Brasil Milano, 1135 Aberto 24 horas · +55 51 3023-7111 \ue80b Website \ue52e Rotas'
+19/12 12:31:46     [11/15] clínica veterinária · Zona Norte, Porto Alegre: 14 resultados, 0 novos
+19/12 12:31:46        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 14}. Cartão de exemplo: 'CESAL - Clínica Veterinária 24 horas Patrocinado \ue5d4 CESAL - Clínica Veterinária 24 horas 4,4(539) Veterinário · 4903 Avenida Sertório Aberto 24 horas · (51) 3013-5696 \ue80b Website \ue52e Rotas'
+19/12 12:32:10     [12/15] casa de repouso · Zona Norte, Porto Alegre: 60 resultados, 0 novos
+19/12 12:32:10        nenhum lead novo. Descartados: {'sem telefone': 2, 'fechados': 0, 'já conhecidos': 58}. Cartão de exemplo: 'Lar para Senhoras Lar para Senhoras 4,9(27) Residência geriátrica · \ue934 · Av. Montreal, 206 Aberto 24 horas · +55 51 3362-8201 \ue80b Website \ue52e Rotas'
+19/12 12:32:31     [13/15] residencial geriátrico · Canoas: 43 resultados, 0 novos
+19/12 12:32:31        nenhum lead novo. Descartados: {'sem telefone': 2, 'fechados': 0, 'já conhecidos': 41}. Cartão de exemplo: 'Residencial Geriátrico Igara Residencial Geriátrico Igara 4,9(16) Serviços de cuidados para idosos · \ue934 · Av. Armando Fajardo, 1306 Aberto 24 horas · +55 51 99563-1677 \ue80b Website \ue52e Rotas Serviços no local'
+19/12 12:32:41     [14/15] home care · Canoas: 14 resultados, 0 novos
+19/12 12:32:41        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 14}. Cartão de exemplo: 'Home Care RS Cuidados 24Hs Home Care RS Cuidados 24Hs 5,0(12) Serviços de cuidados para idosos · \ue934 · R. Reg. Feijó, 131 Aberto 24 horas · +55 51 98403-3759 \ue80b Website \ue52e Rotas Serviços no local'
+19/12 12:32:52     [15/15] remoção de pacientes ambulância · Canoas: 3 resultados, 0 novos
+19/12 12:32:52        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 3}. Cartão de exemplo: 'RSmed ambulancia para eventos RSmed ambulancia para eventos 5,0(23) Serviço de Ambulância · \ue934 · R. Dom Pedro I, 171 Aberto · Fecha 20:00 · +55 51 98450-8007 \ue52e Rotas "Empresa top trabalho e cuidado ao paciente com excelên'
+19/12 12:33:02     ok em 5.5 min
+19/12 12:33:02  A fila de sites tem só 52: 60 pesquisas em vez de 15.
+19/12 12:33:02  == Google Maps: empresas para sites
+19/12 12:33:02     60 pesquisas nesta rodada (231 ainda nunca feitas).
+19/12 12:33:10     [1/60] toldos e coberturas · Sapucaia do Sul: 8 resultados, 2 com site no ar, 0 leads
+19/12 12:33:10        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 3, 'fechados': 0, 'já conhecidos': 2}. Cartão de exemplo: 'JC Toldos Sapucaia do sul JC Toldos Sapucaia do sul 1,3(20) Construtor Imobiliário \ue52e Rotas'
+19/12 12:35:01     [2/60] câmeras de segurança alarme instalação · Sapucaia do Sul: 19 resultados, 4 com site no ar, 7 leads
+19/12 12:35:26     [3/60] empresa de mudanças · Sapucaia do Sul: 12 resultados, 0 com site no ar, 3 leads
+19/12 12:35:52     [4/60] desentupidora · Sapucaia do Sul: 11 resultados, 7 com site no ar, 0 leads
+19/12 12:35:52        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 3, 'fechados': 0, 'já conhecidos': 1}. Cartão de exemplo: 'Eco Central Desentupidora Eco Central Desentupidora 5,0(99) Desentupidora · R. Carmem Miranda, 421 Aberto 24 horas · +55 51 99629-2516 \ue80b Website \ue52e Rotas'
+19/12 12:36:39     [5/60] guincho 24 horas · Sapucaia do Sul: 10 resultados, 2 com site no ar, 7 leads
+19/12 12:37:04     [6/60] paisagismo e jardinagem · Sapucaia do Sul: 8 resultados, 0 com site no ar, 3 leads
+19/12 12:37:20     [7/60] autoescola · Sapucaia do Sul: 6 resultados, 4 com site no ar, 0 leads
+19/12 12:37:20        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 2, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'CFC Sapucaia CFC Sapucaia 4,4(331) Autoescola · \ue934 · Av. Sapucaia, 1728 Fechado · Abre seg. às 08:30 · +55 51 3474-4168 \ue80b Website \ue52e Rotas'
+19/12 12:38:23     [8/60] vidraçaria · Guaíba: 22 resultados, 2 com site no ar, 7 leads
+19/12 12:38:47     [9/60] esquadrias de alumínio · Guaíba: 8 resultados, 4 com site no ar, 2 leads
+19/12 12:39:24     [10/60] marmoraria · Guaíba: 17 resultados, 3 com site no ar, 4 leads
+19/12 12:39:48     [11/60] serralheria · Guaíba: 13 resultados, 1 com site no ar, 2 leads
+19/12 12:41:36     [12/60] empresa de reformas · Guaíba: 40 resultados, 2 com site no ar, 13 leads
+19/12 12:43:23     [13/60] instalação de ar condicionado · Guaíba: 40 resultados, 6 com site no ar, 18 leads
+19/12 12:43:37     [14/60] piscinas construção · Guaíba: 2 resultados, 0 com site no ar, 1 leads
+19/12 12:43:51     [15/60] toldos e coberturas · Guaíba: 3 resultados, 0 com site no ar, 1 leads
+19/12 12:45:11     [16/60] câmeras de segurança alarme instalação · Guaíba: 14 resultados, 3 com site no ar, 7 leads
+19/12 12:45:30     [17/60] empresa de mudanças · Guaíba: 2 resultados, 0 com site no ar, 2 leads
+19/12 12:45:47     [18/60] desentupidora · Guaíba: 10 resultados, 4 com site no ar, 0 leads
+19/12 12:45:47        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 3, 'fechados': 0, 'já conhecidos': 3}. Cartão de exemplo: 'F.C. De Campos - Tubo Master F.C. De Campos - Tubo Master 4,5(4) Desentupidora · R. Didi Pacheco, 1228 Aberto · Fecha 18:00 · +55 51 99967-5078 \ue80b Website \ue52e Rotas'
+19/12 12:46:12     [19/60] guincho 24 horas · Guaíba: 12 resultados, 5 com site no ar, 2 leads
+19/12 12:47:07     [20/60] paisagismo e jardinagem · Guaíba: 10 resultados, 2 com site no ar, 4 leads
+19/12 12:47:20     [21/60] autoescola · Guaíba: 2 resultados, 0 com site no ar, 1 leads
+19/12 12:50:59     [22/60] móveis planejados · Caxias do Sul: 32 resultados, 14 com site no ar, 15 leads
+19/12 12:53:44     [23/60] vidraçaria · Caxias do Sul: 40 resultados, 13 com site no ar, 17 leads
+19/12 12:55:59     [24/60] esquadrias de alumínio · Caxias do Sul: 40 resultados, 12 com site no ar, 12 leads
+19/12 12:57:33     [25/60] marmoraria · Caxias do Sul: 40 resultados, 8 com site no ar, 13 leads
+19/12 12:58:58     [26/60] serralheria · Caxias do Sul: 40 resultados, 8 com site no ar, 11 leads
+19/12 13:00:15     [27/60] empresa de reformas · Caxias do Sul: 40 resultados, 13 com site no ar, 8 leads
+19/12 13:01:59     [28/60] instalação de ar condicionado · Caxias do Sul: 40 resultados, 22 com site no ar, 10 leads
+19/12 13:03:38     [29/60] piscinas construção · Caxias do Sul: 20 resultados, 9 com site no ar, 6 leads
+19/12 13:04:05     [30/60] toldos e coberturas · Caxias do Sul: 9 resultados, 1 com site no ar, 3 leads
+19/12 13:06:36     [31/60] câmeras de segurança alarme instalação · Caxias do Sul: 40 resultados, 18 com site no ar, 10 leads
+19/12 13:07:51     [32/60] empresa de mudanças · Caxias do Sul: 24 resultados, 12 com site no ar, 8 leads
+19/12 13:08:22     [33/60] desentupidora · Caxias do Sul: 11 resultados, 5 com site no ar, 3 leads
+19/12 13:10:45     [34/60] guincho 24 horas · Caxias do Sul: 32 resultados, 8 com site no ar, 16 leads
+19/12 13:12:52     [35/60] paisagismo e jardinagem · Caxias do Sul: 40 resultados, 8 com site no ar, 18 leads
+19/12 13:13:42     [36/60] autoescola · Caxias do Sul: 16 resultados, 7 com site no ar, 7 leads
+19/12 13:16:08     [37/60] móveis planejados · Bento Gonçalves: 32 resultados, 18 com site no ar, 5 leads
+19/12 13:17:49     [38/60] vidraçaria · Bento Gonçalves: 40 resultados, 7 com site no ar, 16 leads
+19/12 13:19:10     [39/60] esquadrias de alumínio · Bento Gonçalves: 37 resultados, 14 com site no ar, 8 leads
+19/12 13:19:28     [40/60] marmoraria · Bento Gonçalves: 17 resultados, 0 com site no ar, 0 leads
+19/12 13:19:28        nenhum lead novo. Descartados: {'sem telefone': 17, 'menos de 5 avaliações': 12, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'Marmoraria Universitária Ltda BG Marmoraria Universitária Ltda BG 3,7(31) Marmoraria · \ue934 · R. Arlíndo Fasolo, 120 Fechado · Abre seg. às 07:15'
+19/12 13:19:36     [41/60] serralheria · Bento Gonçalves: 5 resultados, 0 com site no ar, 0 leads
+19/12 13:19:36        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 5, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'Serralheria JDL Serralheria JDL 4,0(2) Serralharia · R. Amábile Campagnolo Souza, 131 +55 54 3452-1522 \ue52e Rotas'
+19/12 13:20:29     [42/60] empresa de reformas · Bento Gonçalves: 19 resultados, 10 com site no ar, 4 leads
+19/12 13:22:28     [43/60] instalação de ar condicionado · Bento Gonçalves: 40 resultados, 4 com site no ar, 21 leads
+19/12 13:22:41     [44/60] piscinas construção · Bento Gonçalves: 4 resultados, 4 com site no ar, 0 leads
+19/12 13:22:41        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 0, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'Hpool piscinas Hpool piscinas 5,0(33) Construtora · \ue934 · R. Livramento, 85 Fechado · Abre seg. às 09:00 · +55 54 99938-8486 \ue80b Website \ue52e Rotas'
+19/12 13:23:25     [45/60] toldos e coberturas · Bento Gonçalves: 7 resultados, 3 com site no ar, 2 leads
+19/12 13:23:55     [46/60] câmeras de segurança alarme instalação · Bento Gonçalves: 12 resultados, 8 com site no ar, 2 leads
+19/12 13:24:56     [47/60] empresa de mudanças · Bento Gonçalves: 11 resultados, 8 com site no ar, 3 leads
+19/12 13:25:08     [48/60] desentupidora · Bento Gonçalves: 4 resultados, 2 com site no ar, 0 leads
+19/12 13:25:08        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 1, 'fechados': 0, 'já conhecidos': 1}. Cartão de exemplo: 'São Bento São Bento 5,0(31) Desentupidora · R. Augusto Crippa, 815 - 1º Aberto · Fecha 18:00 · +55 54 3041-7505 \ue80b Website \ue52e Rotas'
+19/12 13:25:49     [49/60] guincho 24 horas · Bento Gonçalves: 15 resultados, 2 com site no ar, 6 leads
+19/12 13:26:35     [50/60] paisagismo e jardinagem · Bento Gonçalves: 11 resultados, 2 com site no ar, 7 leads
+19/12 13:26:58     [51/60] autoescola · Bento Gonçalves: 5 resultados, 1 com site no ar, 2 leads
+19/12 13:28:43     [52/60] móveis planejados · Farroupilha: 40 resultados, 4 com site no ar, 15 leads
+19/12 13:29:09     [53/60] vidraçaria · Farroupilha: 7 resultados, 0 com site no ar, 3 leads
+19/12 13:29:37     [54/60] esquadrias de alumínio · Farroupilha: 15 resultados, 1 com site no ar, 3 leads
+19/12 13:30:18     [55/60] marmoraria · Farroupilha: 7 resultados, 1 com site no ar, 6 leads
+19/12 13:31:22     [56/60] serralheria · Farroupilha: 22 resultados, 2 com site no ar, 8 leads
+19/12 13:32:41     [57/60] empresa de reformas · Farroupilha: 40 resultados, 7 com site no ar, 9 leads
+19/12 13:33:15     [58/60] instalação de ar condicionado · Farroupilha: 12 resultados, 5 com site no ar, 3 leads
+19/12 13:33:28     [59/60] piscinas construção · Farroupilha: 4 resultados, 0 com site no ar, 1 leads
+19/12 13:33:45     [60/60] toldos e coberturas · Farroupilha: 4 resultados, 0 com site no ar, 1 leads
+19/12 13:33:53     ok em 60.9 min
+19/12 13:33:53  == Página de equipamentos
+19/12 13:33:53     0 compras abertas · 2361 empresas (439 quentes, 1575 celulares) · 50 hospitais
+19/12 13:33:53     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-19.html
+19/12 13:33:53     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+19/12 13:33:53     ok em 0.0 min
+19/12 13:33:53  == Página de sites
+19/12 13:35:04     413 leads (174 quentes, 413 celulares)
+19/12 13:35:04     /home/runner/work/aureon-prospector/aureon-prospector/sites/saida/leads-sites-2026-12-19.html
+19/12 13:35:04     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/sites.html
+19/12 13:35:04     ok em 1.2 min
+19/12 13:35:04  Sem publicar (--sem-publicar).
+19/12 13:35:04  Rodada diária terminou
