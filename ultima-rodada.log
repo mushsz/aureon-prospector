@@ -1,2 +1,83 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/50519124271 (schedule)
-19/12 14:45:41  Vigia: fila com sites 93, equipamentos 2075. Nada a repor.
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/50556460261 (schedule)
+19/12 20:56:45  Reposição começou (15 pesquisas por lista; fila com sites 93, equipamentos 2075)
+19/12 20:56:45  A fila de sites tem só 93: 60 pesquisas em vez de 15.
+19/12 20:56:45  == Google Maps: empresas para sites
+19/12 20:56:45     60 pesquisas nesta rodada (171 ainda nunca feitas).
+19/12 20:57:39     [1/60] câmeras de segurança alarme instalação · Farroupilha: 10 resultados, 2 com site no ar, 5 leads
+19/12 20:58:22     [2/60] empresa de mudanças · Farroupilha: 13 resultados, 4 com site no ar, 3 leads
+19/12 20:58:48     [3/60] desentupidora · Farroupilha: 0 resultados, 0 com site no ar, 0 leads
+19/12 20:59:21     [4/60] guincho 24 horas · Farroupilha: 8 resultados, 0 com site no ar, 5 leads
+19/12 20:59:53     [5/60] paisagismo e jardinagem · Farroupilha: 8 resultados, 1 com site no ar, 3 leads
+19/12 21:00:15     [6/60] autoescola · Farroupilha: 0 resultados, 0 com site no ar, 0 leads
+19/12 21:01:56     [7/60] móveis planejados · Gramado: 40 resultados, 16 com site no ar, 9 leads
+19/12 21:02:38     [8/60] vidraçaria · Gramado: 8 resultados, 1 com site no ar, 5 leads
+19/12 21:03:09     [9/60] esquadrias de alumínio · Gramado: 20 resultados, 3 com site no ar, 3 leads
+19/12 21:03:32     [10/60] marmoraria · Gramado: 5 resultados, 0 com site no ar, 3 leads
+19/12 21:04:18     [11/60] serralheria · Gramado: 17 resultados, 2 com site no ar, 4 leads
+19/12 21:05:20     [12/60] empresa de reformas · Gramado: 40 resultados, 9 com site no ar, 6 leads
+19/12 21:06:12     [13/60] instalação de ar condicionado · Gramado: 14 resultados, 5 com site no ar, 6 leads
+19/12 21:06:43     [14/60] piscinas construção · Gramado: 7 resultados, 1 com site no ar, 3 leads
+19/12 21:06:53     [15/60] toldos e coberturas · Gramado: 2 resultados, 0 com site no ar, 0 leads
+19/12 21:06:53        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 2, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'Toldos de Gramado aluguel de Toldos Toldos de Gramado aluguel de Toldos 4,5(2) Fornecedor de toldos · R. do Contôrno, 38 +55 54 99906-5494 \ue52e Rotas'
+19/12 21:07:12     [16/60] câmeras de segurança alarme instalação · Gramado: 6 resultados, 5 com site no ar, 1 leads
+19/12 21:07:45     [17/60] empresa de mudanças · Gramado: 5 resultados, 0 com site no ar, 5 leads
+19/12 21:07:59     [18/60] desentupidora · Gramado: 3 resultados, 2 com site no ar, 0 leads
+19/12 21:07:59        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 1, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'Desentupidora Solução Desentupidora Solução 5,0(40) Desentupidora · \ue934 · R. Patrício Zini Sobrinho, 907 Fechado · Abre seg. às 08:00 · +55 54 99132-4906 \ue80b Website \ue52e Rotas'
+19/12 21:08:27     [19/60] guincho 24 horas · Gramado: 5 resultados, 1 com site no ar, 3 leads
+19/12 21:10:05     [20/60] paisagismo e jardinagem · Gramado: 40 resultados, 9 com site no ar, 9 leads
+19/12 21:10:22     [21/60] autoescola · Gramado: 2 resultados, 1 com site no ar, 1 leads
+19/12 21:11:37     [22/60] móveis planejados · Canela: 29 resultados, 8 com site no ar, 8 leads
+19/12 21:12:16     [23/60] vidraçaria · Canela: 9 resultados, 1 com site no ar, 6 leads
+19/12 21:12:26     [24/60] esquadrias de alumínio · Canela: 5 resultados, 0 com site no ar, 0 leads
+19/12 21:12:26        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 3, 'fechados': 0, 'já conhecidos': 2}. Cartão de exemplo: 'Ferrara Esquadrias Ferrara Esquadrias 4,8(10) Fornecedor de esquadrias de alumínio · \ue934 · ERS-466, 5201 Fechado · Abre seg. às 07:30 · +55 54 99643-2124 \ue80b Website \ue52e Rotas'
+19/12 21:12:48     [25/60] marmoraria · Canela: 6 resultados, 1 com site no ar, 2 leads
+19/12 21:12:58     [26/60] serralheria · Canela: 13 resultados, 0 com site no ar, 0 leads
+19/12 21:12:58        nenhum lead novo. Descartados: {'sem telefone': 0, 'menos de 5 avaliações': 12, 'fechados': 0, 'já conhecidos': 1}. Cartão de exemplo: 'SERRALHERIA SINILO SERRALHERIA SINILO 5,0(1) R. Padre Cacique, 145 +55 54 3282-1946 \ue52e Rotas'
+19/12 21:14:23     [27/60] empresa de reformas · Canela: 40 resultados, 11 com site no ar, 11 leads
+19/12 21:15:26     [28/60] instalação de ar condicionado · Canela: 20 resultados, 4 com site no ar, 8 leads
+19/12 21:16:01     [29/60] piscinas construção · Canela: 7 resultados, 2 com site no ar, 2 leads
+19/12 21:16:15     [30/60] toldos e coberturas · Canela: 2 resultados, 0 com site no ar, 1 leads
+19/12 21:16:46     [31/60] câmeras de segurança alarme instalação · Canela: 10 resultados, 2 com site no ar, 3 leads
+19/12 21:17:11     [32/60] empresa de mudanças · Canela: 0 resultados, 0 com site no ar, 0 leads
+19/12 21:17:28     [33/60] desentupidora · Canela: 4 resultados, 0 com site no ar, 1 leads
+19/12 21:18:06     [34/60] guincho 24 horas · Canela: 10 resultados, 2 com site no ar, 5 leads
+19/12 21:18:47     [35/60] paisagismo e jardinagem · Canela: 14 resultados, 1 com site no ar, 3 leads
+19/12 21:18:59     [36/60] autoescola · Canela: 2 resultados, 1 com site no ar, 0 leads
+19/12 21:18:59        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 1, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'CFC Freitas CFC Freitas 4,2(467) Autoescola · \ue934 · R. Visc. de Mauá, 130 Fechado · Abre seg. às 08:30 · +55 54 3282-1676 \ue80b Website \ue52e Rotas'
+19/12 21:21:31     [37/60] móveis planejados · Lajeado: 32 resultados, 11 com site no ar, 7 leads
+19/12 21:23:02     [38/60] vidraçaria · Lajeado: 31 resultados, 13 com site no ar, 8 leads
+19/12 21:24:10     [39/60] esquadrias de alumínio · Lajeado: 40 resultados, 5 com site no ar, 6 leads
+19/12 21:24:50     [40/60] marmoraria · Lajeado: 14 resultados, 2 com site no ar, 2 leads
+19/12 21:25:16     [41/60] serralheria · Lajeado: 14 resultados, 2 com site no ar, 1 leads
+19/12 21:26:30     [42/60] empresa de reformas · Lajeado: 40 resultados, 11 com site no ar, 8 leads
+19/12 21:28:59     [43/60] instalação de ar condicionado · Lajeado: 40 resultados, 10 com site no ar, 16 leads
+19/12 21:29:55     [44/60] piscinas construção · Lajeado: 13 resultados, 3 com site no ar, 3 leads
+19/12 21:30:36     [45/60] toldos e coberturas · Lajeado: 6 resultados, 1 com site no ar, 3 leads
+19/12 21:31:24     [46/60] câmeras de segurança alarme instalação · Lajeado: 13 resultados, 3 com site no ar, 6 leads
+19/12 21:32:24     [47/60] empresa de mudanças · Lajeado: 15 resultados, 2 com site no ar, 8 leads
+19/12 21:32:40     [48/60] desentupidora · Lajeado: 2 resultados, 1 com site no ar, 1 leads
+19/12 21:33:46     [49/60] guincho 24 horas · Lajeado: 16 resultados, 7 com site no ar, 6 leads
+19/12 21:34:48     [50/60] paisagismo e jardinagem · Lajeado: 23 resultados, 4 com site no ar, 8 leads
+19/12 21:35:27     [51/60] autoescola · Lajeado: 4 resultados, 3 com site no ar, 1 leads
+19/12 21:37:39     [52/60] móveis planejados · Santa Cruz do Sul: 32 resultados, 9 com site no ar, 12 leads
+19/12 21:38:56     [53/60] vidraçaria · Santa Cruz do Sul: 27 resultados, 3 com site no ar, 11 leads
+19/12 21:39:24     [54/60] esquadrias de alumínio · Santa Cruz do Sul: 12 resultados, 2 com site no ar, 3 leads
+19/12 21:39:51     [55/60] marmoraria · Santa Cruz do Sul: 7 resultados, 2 com site no ar, 3 leads
+19/12 21:40:22     [56/60] serralheria · Santa Cruz do Sul: 13 resultados, 1 com site no ar, 4 leads
+19/12 21:42:23     [57/60] empresa de reformas · Santa Cruz do Sul: 40 resultados, 12 com site no ar, 14 leads
+19/12 21:44:38     [58/60] instalação de ar condicionado · Santa Cruz do Sul: 40 resultados, 7 com site no ar, 21 leads
+19/12 21:45:29     [59/60] piscinas construção · Santa Cruz do Sul: 14 resultados, 7 com site no ar, 3 leads
+19/12 21:46:04     [60/60] toldos e coberturas · Santa Cruz do Sul: 5 resultados, 2 com site no ar, 1 leads
+19/12 21:46:12     ok em 49.4 min
+19/12 21:46:12  == Página de equipamentos
+19/12 21:46:12     0 compras abertas · 2361 empresas (439 quentes, 1575 celulares) · 50 hospitais
+19/12 21:46:12     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-19.html
+19/12 21:46:12     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+19/12 21:46:12     ok em 0.0 min
+19/12 21:46:12  == Página de sites
+19/12 21:47:21     434 leads (181 quentes, 434 celulares)
+19/12 21:47:21     /home/runner/work/aureon-prospector/aureon-prospector/sites/saida/leads-sites-2026-12-19.html
+19/12 21:47:21     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/sites.html
+19/12 21:47:21     ok em 1.1 min
+19/12 21:47:21  Sem publicar (--sem-publicar).
+19/12 21:47:21  Reposição terminou
