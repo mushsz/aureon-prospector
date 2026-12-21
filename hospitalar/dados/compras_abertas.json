@@ -1,1423 +1,5 @@
 [
  {
-  "id": "88489786000101-1-000221/2026",
-  "orgao": "MUNICIPIO DE SAO BORJA",
-  "unidade": "Prefeitura Municipal de São Borja",
-  "cidade": "São Borja",
-  "objeto": "[Portal de Compras Públicas] - Registro de preços para aquisição de materiais médico hospitalar e ambulatorial",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 338064.21,
-  "abertura": "2026-12-07T08:30:00",
-  "encerramento": "2026-12-21T08:29:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88489786000101/2026/221",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Sao-Borja-1482/RPE-66-2026-2026-528726",
-  "total_itens": 12,
-  "itens_da_linha": [
-   {
-    "descricao": "COMPRESSA CIRuRGICA DE GAZE HIDROFILA 7,5X7,5 PACOTE COM 500 UNIDADES - COMPRESSA CIRuRGICA DE GAZE HIDROFILA, NAO ESTERIL, 13 FIOS 7,5CMX7,5CM, 100% ALGODAO, COM 8 CAMADAS E 05 DOBRAS, PACOTE COM 500 UNIDADES",
-    "quantidade": 7755.0,
-    "unidade": "Pacote",
-    "valor_total": 148430.7,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "COMPRESSA CIRuRGICA DE GAZE HIDROFILA 7,5X7,5 PACOTE COM 500 UNIDADES - COMPRESSA CIRuRGICA DE GAZE HIDROFILA, NAO ESTERIL, 13 FIOS 7,5CMX7,5CM, 100% ALGODAO, COM 8 CAMADAS E 05 DOBRAS, PACOTE COM 500 UNIDADES",
-    "quantidade": 2585.0,
-    "unidade": "Pacote",
-    "valor_total": 49476.9,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "COMPRESSA GAZE TIPO QUEIJO, QUANTIDADE 13 FIOS/CM 91CMX91M - COMPRESSA GAZE, MATERIAL TECIDO 100% ALGODAO, TIPO QUEIJO, MODELO COR BRANCA ISENTA DE IMPUREZAS, QUANTIDADE 13 FIOS/CM LARGURA 91CM, COMPRIMENTO 91 METROS, 08 DOBRAS",
-    "quantidade": 1408.0,
-    "unidade": "Rolo",
-    "valor_total": 29863.68,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 227771.28,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "87455531000157-1-000440/2026",
-  "orgao": "MUNICIPIO DE PELOTAS",
-  "unidade": "Departamento de Compras Governamentais",
-  "cidade": "Pelotas",
-  "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL DE ENFERMAGEM - SMS",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 261800.0,
-  "abertura": "2026-12-09T08:00:00",
-  "encerramento": "2026-12-21T08:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/87455531000157/2026/440",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Pelotas-54/PE-157-2026-2026-530925",
-  "total_itens": 3,
-  "itens_da_linha": [
-   {
-    "descricao": "COMPRESSA DE GAZE ESTÉRIL - conforme descrição do item 1 Anexo I Termo de Referência",
-    "quantidade": 120000.0,
-    "unidade": "Pacote",
-    "valor_total": 61200.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 61200.0,
-  "itens_principais": 0,
-  "exclusiva_me": true
- },
- {
-  "id": "88201298000149-1-000935/2026",
-  "orgao": "MUNICIPIO DE LAVRAS DO SUL",
-  "unidade": "PREFEITURA MUNICIPAL DE LAVRAS DO SUL",
-  "cidade": "Lavras do Sul",
-  "objeto": "SISTEMA DE REGISTRO DE PREÇOS (SRP) PARA POSSÍVEL E EVENTUAL AQUISIÇÃO DE MATERIAL AMBULATORIAL",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 0.0,
-  "abertura": "2026-07-30T08:00:00",
-  "encerramento": "2026-12-21T08:31:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/88201298000149/2026/935",
-  "link_sistema": "https://pregaobanrisul.com.br/editais/0022_2026/354437",
-  "total_itens": 319,
-  "itens_da_linha": [
-   {
-    "descricao": "ATADURA ORTOPÉDICA 10 CM 13 FIOS",
-    "quantidade": 500.0,
-    "unidade": "pa",
-    "valor_total": 3325.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA ORTOPÉDICA 12 CM 13 FIOS",
-    "quantidade": 500.0,
-    "unidade": "pa",
-    "valor_total": 3625.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA ALGODÃO ORTOPÉDICA 15 CM",
-    "quantidade": 400.0,
-    "unidade": "pa",
-    "valor_total": 5172.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA DE CREPOM 12 cm x 1,8 m 13 fios",
-    "quantidade": 7400.0,
-    "unidade": "pa",
-    "valor_total": 56314.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA DE CREPOM 8 cm x 1,8 m 13 fios",
-    "quantidade": 6800.0,
-    "unidade": "pa",
-    "valor_total": 33796.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA ELÁSTICA 15 cm x 2,20 m 13% poliéster, 13 fios",
-    "quantidade": 2600.0,
-    "unidade": "pa",
-    "valor_total": 42588.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA GESSADA 20 cm x 4 m",
-    "quantidade": 350.0,
-    "unidade": "pa",
-    "valor_total": 16691.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA GESSADA 15 cm x 3m",
-    "quantidade": 500.0,
-    "unidade": "pa",
-    "valor_total": 1580.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA GESSADA BRANCA 10 cm x 3m, 100% algodão",
-    "quantidade": 500.0,
-    "unidade": "pa",
-    "valor_total": 1860.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ATADURA ALGODÃO ORTOPÉDICO 10 x 180cm",
-    "quantidade": 1000.0,
-    "unidade": "pa",
-    "valor_total": 2110.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ABOCATH CATÉTER INTRAVENOSO PERIFÉRICO TEFLON nº 18",
-    "quantidade": 3050.0,
-    "unidade": "un",
-    "valor_total": 2684.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ABOCATH CATÉTER INTRAVENOSO PERIFÉRICO TEFLON nº 16",
-    "quantidade": 1000.0,
-    "unidade": "un",
-    "valor_total": 1550.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ABOCATH CATÉTER INTRAVENOSO PERIFÉRICO TEFLON nº 14",
-    "quantidade": 1000.0,
-    "unidade": "un",
-    "valor_total": 1010.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ABOCATH CATÉTER INTRAVENOSO PERIFÉRICO TEFLON nº 24",
-    "quantidade": 5100.0,
-    "unidade": "un",
-    "valor_total": 7905.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ABOCATH CATÉTER INTRAVENOSO PERIFÉRICO TEFLON nº 20",
-    "quantidade": 4000.0,
-    "unidade": "un",
-    "valor_total": 6360.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CABO SENSOR DE OXIMETRIA, PARA LINHA DE MOTOR MULTIPARÂMETROS MODELO LEVI MARCA CMOS DRAKE TAMANHO ADULTO",
-    "quantidade": 10.0,
-    "unidade": "un",
-    "valor_total": 1759.4,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CABO SENSOR DE OXIMETRIA PARA LINHA DE MONITOR MULTIPARÂMETROS, MODELO LEVI, MARCA CMOS DRAKE, TAMANHO PEDIÁTRICO",
-    "quantidade": 6.0,
-    "unidade": "un",
-    "valor_total": 1252.08,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CABO SENSOR DE OXIMETRIA PARA LINHA DE MONITOR MULTIPARÂMETROS, MODELO LEVI, MARCA CMOS DRAKE, TAMANHO NEONATAL",
-    "quantidade": 6.0,
-    "unidade": "un",
-    "valor_total": 2346.3,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CATETER INTRAVENOSO nº 18",
-    "quantidade": 2000.0,
-    "unidade": "un",
-    "valor_total": 2360.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CATETER INTRAVENOSO nº 20",
-    "quantidade": 2000.0,
-    "unidade": "un",
-    "valor_total": 3140.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CATETER INTRAVENOSO nº 22",
-    "quantidade": 2000.0,
-    "unidade": "un",
-    "valor_total": 3780.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CATETER INTRAVENOSO nº 24",
-    "quantidade": 2000.0,
-    "unidade": "un",
-    "valor_total": 1400.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CATETER INTRAVENOSO nº 16 COM DISPOSITIVO DE SEGURANÇA",
-    "quantidade": 2000.0,
-    "unidade": "un",
-    "valor_total": 3200.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "BANDAGEM ELÁSTICA 5 cm x 4,5 m, COR BEGE, ATADURA ELÁSTICA HIPOALERGÊNICA, AUTOADERENTE",
-    "quantidade": 200.0,
-    "unidade": "un",
-    "valor_total": 2734.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CABO PARA LARINGOSCÓPIO, FIBRA ÓPTICA INFANTIL, POSSUI ACABAMENTO ESTRIADO, LÂMPADA BRANCA DE LED, ENCAIXE UNIVERSAL",
-    "quantidade": 15.0,
-    "unidade": "un",
-    "valor_total": 2488.5,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CABO PARA LARINGOSCÓPIO, FIBRA ÓPTICA ADULTO, POSSUIR ACABAMENTO ESTRIADO, LÂMPADA BRANCA DE LED, ENCAIXE UNIVERSAL",
-    "quantidade": 15.0,
-    "unidade": "un",
-    "valor_total": 2571.3,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CAMPPO OPERATÓRIO 45 cm x 50 cm, 35G S/FIO RADIOPACO (COMPRESSAS) CAMPO OPERATÓRIO PCT COM 50 UNIDADES",
-    "quantidade": 300.0,
-    "unidade": "pa",
-    "valor_total": 21144.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "COMPRESSA DE GAZE EM BOBINA, EM ROLO 91cm x 91cm, 13 FIOS, 8 CAMADAS E 3 DOBRAS",
-    "quantidade": 10200.0,
-    "unidade": "pa",
-    "valor_total": 388722.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "COMPRESSA CIRÚRGICA, BRANCO, SEM RADIOPACO, MEDINDO 45X50 cm, COM QUATRO CAMADAS DE GAZE SOBREPOSTAS",
-    "quantidade": 30000.0,
-    "unidade": "pa",
-    "valor_total": 1774200.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CATGUT CROMADO 0 AGULHA 4,0",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 6218.5,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "COMPRESSA DE GAZE 7,5 x 7,5 cm: HIDRÓDILA NÃO ESTÉRIL, 8 CAMADAS E 5 DOBRAS, PACOTE COM 500 UNIDADES",
-    "quantidade": 12000.0,
-    "unidade": "pa",
-    "valor_total": 233040.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CURATIVO/ COMPRESSA ANTIMICROBIANA, COMPOSTO POR TECIDO DE ACETATO IMPREGNADO COM CLORETO DE DIALQUILCARBAMOIL",
-    "quantidade": 220.0,
-    "unidade": "pa",
-    "valor_total": 16376.8,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ELETRODO TIPO PÁ INFANTIL PARA DEA DESFRIBILADOR CARDIOVERSOR ORIGINAL INSTRAMED",
-    "quantidade": 20.0,
-    "unidade": "un",
-    "valor_total": 11772.6,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ELETRODO TIPO PÁ ADULTO PARA DEA DESFRIBILADOR CARDIOVERSOR ORIGINAL INSTRAMED",
-    "quantidade": 30.0,
-    "unidade": "un",
-    "valor_total": 11345.1,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "EQUIPO MACROGOTAS COM CÂMARA GOTEJADORA MACROGOTAS COM RESPIRO DE AR COM FILTRO HIDROFOBO E BACTERIOLÓGICO TUBO PVC ATÓXICO",
-    "quantidade": 5000.0,
-    "unidade": "un",
-    "valor_total": 4000.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "EQUIPO MICROGOTAS COM BURETA FLEXIVEL COM ROLETE SIMPLES PONTA PERFURANTE QUE SE ADAPTA COM FACILIDADE A QUALQUER FRASCO",
-    "quantidade": 600.0,
-    "unidade": "un",
-    "valor_total": 2346.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "EQUIPO PARA ALIMENTAÇÃO ENTERAL COM CÂMARA DE GOTEJAMENTO FLEXÍVEL, PONTA PERFURANTE COM TTAMPA PROTETORA, PINÇA ROLETE CORTO FLUXO, FABRICADO EM PVC ATÓXICO",
-    "quantidade": 11000.0,
-    "unidade": "un",
-    "valor_total": 9460.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ESPARADRAPO 10CM X 4,5M FITA ADESIVA HIPOALERGÊNICA, ESTÉRIL OU NÃO ESTÉRIL, INDICADA PARA FIXAÇÃO DE CURATIVOS",
-    "quantidade": 11000.0,
-    "unidade": "un",
-    "valor_total": 110440.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ESTETOSCÓPIO DUPLO ADULTO POSSUINDO AUSCULTADOR DE AÇO INOX DE DUPLA FUNÇÃO",
-    "quantidade": 80.0,
-    "unidade": "un",
-    "valor_total": 1301.6,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ESFIGNOMANÔMETRO ARTERIAL ADULTO COM ESTETOSCÓPIO, BRAÇADEIRA DE NYLON COM FECHO EM VELCRO, PARA BRAÇO DE DIÂMETRO DE 22CM A 28CM",
-    "quantidade": 180.0,
-    "unidade": "un",
-    "valor_total": 14610.6,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "ESFIGNOMANÔMETRO ARTERIAL PEDIÁTRICO COM ESTETOSCÓPIO, BRAÇADEIRA DE NYLON COM FECHO EM VELCRO, PARA BRAÇO DE DIAMETRO DE 10CM A 18CM",
-    "quantidade": 80.0,
-    "unidade": "un",
-    "valor_total": 7315.2,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO CIRÚRGICO PARA SUTURA 2-0, COM AGULHA 3/8 30MM, EM NYLON 45CM, CAIXA COM 24 UNIDADES",
-    "quantidade": 50.0,
-    "unidade": "cx",
-    "valor_total": 1335.5,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO NYLON 4-0 PARA AGULHA 2, EMBALAGEM COM 24 UNIDADES",
-    "quantidade": 50.0,
-    "unidade": "cx",
-    "valor_total": 1305.0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO NYLON 3-0 PARA AGULHA 3, EMBALAGEM COM 24 UNIDADES",
-    "quantidade": 55.0,
-    "unidade": "cx",
-    "valor_total": 1937.65,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO CIRÚRGICO MONO NYLON N° 5,0, EMBALAGEM COM 24 UNIDADES",
-    "quantidade": 50.0,
-    "unidade": "cx",
-    "valor_total": 1162.5,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO CATGUT CROMADO 0 C/ AGULHA, CAIXA COM 24 UNIDADES",
-    "quantidade": 100.0,
-    "unidade": "cx",
-    "valor_total": 9249.0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO CATGUT CROMADO 1 C/ AGULHA, CAIXA COM 24 UNIDADES",
-    "quantidade": 100.0,
-    "unidade": "cx",
-    "valor_total": 9373.0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FITA DE AUTOCLAVE 19MM X 30M",
-    "quantidade": 100.0,
-    "unidade": "un",
-    "valor_total": 516.0,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FITA MICROPORE 3M HIPOALERGÊNICA BRANCA 50MM X 10M",
-    "quantidade": 1200.0,
-    "unidade": "un",
-    "valor_total": 4260.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO NYLON 4-0 PARA SUTURA 45 CM COM AGULHA 3/8 30 MM FIO CIRÚRGICO MONOFILAMENTAR 4-0, 45 CM DE FIO, PRETO, ESTERILIZADO CAIXA COM 24",
-    "quantidade": 100.0,
-    "unidade": "cx",
-    "valor_total": 2700.0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "FIO NYLON 2-0 COM AGULHA TRIANGULAR DE 3 CM, CAIXA COM 24 UNIDADES",
-    "quantidade": 30.0,
-    "unidade": "cx",
-    "valor_total": 813.6,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "GLICOSIMETRO (ON CALL PLUS) COMPATÍVEL COM TIRAS",
-    "quantidade": 120.0,
-    "unidade": "un",
-    "valor_total": 4563.6,
-    "linhas": [
-     "glicosímetro e tiras"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "KIT LARINGOSCÓPIO ADULTO - LARINGOSCÓPIO LED COM 6 LÂMINAS CURVAS E 6 LAMINAS RETAS",
-    "quantidade": 4.0,
-    "unidade": "cj",
-    "valor_total": 7670.48,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "KIT LARINGOSCÓPIO PEDIÁTRICO 03 LAMINAS RETAS, LÂMINAS EM AÇO INOXIDÁVEL CIRÚRGICO A PROVA DE FERRUGEM, ILUMINAÇÃO EM LED",
-    "quantidade": 4.0,
-    "unidade": "cj",
-    "valor_total": 1475.44,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "LANCETA DE SEGURANÇA AUTO RETRÁTIL 23g, CAIXA COM 100 LANCETAS",
-    "quantidade": 10100.0,
-    "unidade": "cx",
-    "valor_total": 130492.0,
-    "linhas": [
-     "glicosímetro e tiras"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "MINI INCUBADORA PARA TESTES DE AUTOCLAVE BIVOLT, CAPACIDADE PARA 6 INDICADORES, COM TEMPERATURA 60º c, TENSÃO 127/220V BIVOLT",
-    "quantidade": 16.0,
-    "unidade": "un",
-    "valor_total": 3093.76,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "MICROPOREANTIALERGICO 50mm X 10m",
-    "quantidade": 100.0,
-    "unidade": "rl",
-    "valor_total": 368.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "OXÍMETRO DEDO ADULTO PORTÁTIL",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 2680.5,
-    "linhas": [
-     "monitor/DEA"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "OTOSCÓPIO, ILUMINAÇÃO HALÓGENA 2,5 V DE LONGA DURAÇÃO, ILUMINAÇÃO 30% MAIS BRILHANTE, MOSTRANDO A COR VERDADEIRA DO TECIDO. FIBRA ÓPTICA PARA TRANSMISSÃO DE LUZ FRIA, GARANTE CAMPO DE TRABALHO LIVRE DE SOMBRA E AQUECIMENTO. LENTE DE VISÃO AMPLA PARA VISUALIZAÇÃO COM MAGNIFICAÇÃO",
-    "quantidade": 20.0,
-    "unidade": "un",
-    "valor_total": 6168.6,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "REANIMADOR NEONATAL EM SILICONE/AMBU REANIMADOR MANUAL EM SILICONE, COM RESERVATÓRIO AUTOCLAVÁVEL",
-    "quantidade": 10.0,
-    "unidade": "un",
-    "valor_total": 1436.6,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "REANIMADOR PEDIÁTRICO EM SILICONE/AMBU REANIMADOR MANUAL EM SILICONE, COM RESERVATÓRIO AUTOCLAVÁVEL",
-    "quantidade": 15.0,
-    "unidade": "un",
-    "valor_total": 2042.1,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "REANIMADOR ADULTO EM SILICONE/AMBU REANIMADOR MANUAL EM SILICONE, COM RESERVATÓRIO AUTOCLAVÁVEL",
-    "quantidade": 20.0,
-    "unidade": "un",
-    "valor_total": 3129.6,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA NASOGÁSTRICA LONGA DESCARTÁVEL TAMANHO 14",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 68.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA NASOGÁSTRICA LONGA DESCARTÁVEL TAMANHO 12",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 50.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA NASOGÁSTRICA LONGA DESCARTÁVEL TAMANHO 08",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 41.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA NASOGÁSTRICA LONGA DESCARTÁVEL TAMANHO 16",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 54.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA NASOGÁSTRICA LONGA DESCARTÁVEL TAMANHO 18",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 77.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA URETRAL Nº 20",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 142.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA URETRAL Nº 18",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 106.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA URETRAL Nº 16",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 112.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA URETRAL Nº 06",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 66.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA URETRAL Nº 12",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 66.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA URETRAL Nº 10",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 66.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA URETRAL Nº 14",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 78.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA URETRAL Nº 08",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 64.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA FOLEY 3 VIAS Nº 16",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 408.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA FOLEY 3 VIAS Nº 18",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 144.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA FOLEY 3 VIAS Nº 20",
-    "quantidade": 50.0,
-    "unidade": "un",
-    "valor_total": 150.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA FOLEY 2 VIAS Nº 18",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 310.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA FOLEY 2 VIAS Nº 20",
-    "quantidade": 100.0,
-    "unidade": "un",
-    "valor_total": 224.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA FOLEY 2 VIAS Nº 16",
-    "quantidade": 200.0,
-    "unidade": "un",
-    "valor_total": 668.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA FOLEY 2 VIAS Nº 12",
-    "quantidade": 150.0,
-    "unidade": "un",
-    "valor_total": 346.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SONDA FOLEY 2 VIAS Nº 14",
-    "quantidade": 200.0,
-    "unidade": "un",
-    "valor_total": 372.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SCALP 23 g PERIFÉRICO INTRAVENOSO",
-    "quantidade": 500.0,
-    "unidade": "un",
-    "valor_total": 80.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SCALP 21 g CATETER PERIFÉRICO INTRAVENOSO",
-    "quantidade": 300.0,
-    "unidade": "un",
-    "valor_total": 54.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SCALP 25 g CATETER PERIFÉRICO INTRAVENOSO",
-    "quantidade": 500.0,
-    "unidade": "un",
-    "valor_total": 95.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SCALP 19 g CATETER PERIFÉRICO INTRAVENOSO",
-    "quantidade": 300.0,
-    "unidade": "un",
-    "valor_total": 60.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SCALP 27 g CATETER PERIFÉRICO INTRAVENOSO",
-    "quantidade": 300.0,
-    "unidade": "un",
-    "valor_total": 54.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SERINGA INSULINA (100ui) 1 ml DESCARTÁVEL COM AGULHA REMOVÍVEL, CX COM 100 UNIDADES",
-    "quantidade": 1050.0,
-    "unidade": "cx",
-    "valor_total": 18847.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SERINGA DESCARTÁVEL 3ML SEM AGULHA CAIXA COM 100 UNIDADES",
-    "quantidade": 300.0,
-    "unidade": "cx",
-    "valor_total": 4464.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SERINGA DESCARTÁVEL 10ML SEM AGULHA CAIXA COM 100 UNIDADES",
-    "quantidade": 300.0,
-    "unidade": "cx",
-    "valor_total": 11397.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SERINGA DESCARTÁVEL 5ML SEM AGULHA CAIXA COM 100 UNIDADES",
-    "quantidade": 300.0,
-    "unidade": "cx",
-    "valor_total": 5313.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SERINGA DESCARTÁVEL 20ML SEM AGULHA CAIXA COM 100 UNIDADES",
-    "quantidade": 300.0,
-    "unidade": "cx",
-    "valor_total": 10341.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "TESTE BOWIE DICK PARA AUTOCLAVE, PACOTE PRONTO",
-    "quantidade": 550.0,
-    "unidade": "un",
-    "valor_total": 4053.5,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "TERMÔMETRO DIGITAL",
-    "quantidade": 250.0,
-    "unidade": "un",
-    "valor_total": 3450.0,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "TERMÔMETRO INFRAVERMELHO DIGITAL, MEDE A TEMPERATURA A DISTÂNCIA CAPTANDO A RADIAÇÃO TÉRMICA",
-    "quantidade": 30.0,
-    "unidade": "un",
-    "valor_total": 3310.8,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Anulado/Revogado/Cancelado",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 3086803.71,
-  "itens_principais": 33,
-  "exclusiva_me": false
- },
- {
-  "id": "94309291000148-1-000256/2026",
-  "orgao": "MUNICIPIO DE NOVA SANTA RITA",
-  "unidade": "Secretaria de Compras Públicas",
-  "cidade": "Nova Santa Rita",
-  "objeto": "REGISTRO DE PREÇOS PARA SERVIÇOS VETERINÁRIOS DE CASTRAÇÃO E PROCEDIMENTOS MÉDICOS VETERINÁRIOS EM ANIMAIS DOMÉSTICOS (CÃES E GATOS, MACHOS E FÊMEAS, DE PEQUENO, MÉDIO E GRANDE PORTE)",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 3486984.75,
-  "abertura": "2026-12-07T08:00:00",
-  "encerramento": "2026-12-21T13:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/94309291000148/2026/256",
-  "link_sistema": null,
-  "total_itens": 68,
-  "itens_da_linha": [
-   {
-    "descricao": "SUTURA DE FERIMENTOS CUTANEOS",
-    "quantidade": 50.0,
-    "unidade": "UNIDADE",
-    "valor_total": 13625.0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 13625.0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "07662324000134-1-000061/2026",
-  "orgao": "CONSORCIO INTERMUNICIPAL DO VALE DO RIO CAI (CIS-CAI)",
-  "unidade": "Consórcio Ciscai",
-  "cidade": "Montenegro",
-  "objeto": "Material hospitalar, ambulatorial ou odontológico",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 28633645.38,
-  "abertura": "2026-12-09T14:00:00",
-  "encerramento": "2026-12-21T14:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/07662324000134/2026/61",
-  "link_sistema": null,
-  "total_itens": 500,
-  "itens_da_linha": [
-   {
-    "descricao": "Acido fosforico gel 37 % tixotropico. envelope c/ 3 seringas de 2,5 ml",
-    "quantidade": 8128.0,
-    "unidade": "ENV",
-    "valor_total": 65349.12,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Capas p/ seringa triplice - cx. c/ 100 unid.",
-    "quantidade": 2001.0,
-    "unidade": "CX",
-    "valor_total": 49424.6999,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Contra  angulo - com encaixe universal intramatic, com refrigeracao externa, SCHUSTER, esterelizavel em autoclave ate 135c,  transmissao  1:1,",
-    "quantidade": 67.0,
-    "unidade": "UN",
-    "valor_total": 117684.83,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Kit seringa centrix  ( cinza - preta - verde)   30 pontas sortidas + aplicador",
-    "quantidade": 555.0,
-    "unidade": "KIT",
-    "valor_total": 105699.75,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Peca reta - com encaixe universal intra, com refrigeracao externa,  SCHUSTER, esterelizavel em autoclave ate 135c,  transmissao  1:1,  passive",
-    "quantidade": 68.0,
-    "unidade": "UN",
-    "valor_total": 48222.1999,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Selante p/fossulas e fissuras - fotopolemerizavel - matizado - com carga a base de ionomero de vidro, libera ions de fluor. estojo com 2 seringas de 5",
-    "quantidade": 741.0,
-    "unidade": "UN",
-    "valor_total": 103436.19,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa carpule p/ anestesia aço inox.  autoclavável,  validade: indeterminado.* registro anvisa:",
-    "quantidade": 470.0,
-    "unidade": "UN",
-    "valor_total": 36486.0999,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Seringa de vidro p/ irrigacao  luer   20 ml",
-    "quantidade": 287.0,
-    "unidade": "UN",
-    "valor_total": 26510.1899,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 552813.08,
-  "itens_principais": 2,
-  "exclusiva_me": false
- },
- {
-  "id": "07662324000134-1-000064/2026",
-  "orgao": "CONSORCIO INTERMUNICIPAL DO VALE DO RIO CAI (CIS-CAI)",
-  "unidade": "Consórcio Intermunicipal do Vale do Caí",
-  "cidade": "Montenegro",
-  "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAL ODONTOLÓGICO",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 28633645.4,
-  "abertura": "2026-12-09T14:00:00",
-  "encerramento": "2026-12-21T14:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/07662324000134/2026/64",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Consorcio-Intermunicipal-do-Vale-do-Cai-3679/RPE-18-2026-2026-527489",
-  "total_itens": 500,
-  "itens_da_linha": [
-   {
-    "descricao": "ACIDO FOSFORICO GEL 37 % TIXOTROPICO. ENVELOPE C/ 3 SERINGAS DE 2,5 ML",
-    "quantidade": 8128.0,
-    "unidade": "Envelope",
-    "valor_total": 65349.12,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CAPAS P/ SERINGA TRIPLICE - CX. C/ 100 UNID.",
-    "quantidade": 2001.0,
-    "unidade": "Caixa",
-    "valor_total": 49424.7,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "CONTRA  ANGULO - COM ENCAIXE UNIVERSAL INTRAMATIC, COM REFRIGERACAO EXTERNA,  SCHUSTER, ESTERELIZAVEL EM AUTOCLAVE ATE 135C,  TRANSMISSAO  1:1,  PASSIVEL DE USO COM BROCA TIPO  AR   E  FG ,  SISTEMA DE  TROCA BROCA CONVENCIONAL,  MINIMO DE 5.000 RPM  E  MAXIMO DE 20.000 RPM",
-    "quantidade": 67.0,
-    "unidade": "Unidade",
-    "valor_total": 117684.83,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "KIT SERINGA CENTRIX  ( CINZA - PRETA - VERDE)   30 PONTAS SORTIDAS + APLICADOR",
-    "quantidade": 555.0,
-    "unidade": "Kit",
-    "valor_total": 105699.75,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "MICROMOTOR - ENCAIXE BORDEM 2 FUROS, SCHUSTER,   SISTEMA DE ENCAIXE UNIVERSAL INTRA,  ESTERELIZAVEL EM AUTOCLAVE ATE 135C,  MINIMO DE  5.000 RPM  E  MAXIMO DE 20.000  RPM",
-    "quantidade": 128.0,
-    "unidade": "Unidade",
-    "valor_total": 105600.0,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SELANTE P/FOSSULAS E FISSURAS - FOTOPOLEMERIZAVEL - MATIZADO - COM CARGA A BASE DE IONOMERO DE VIDRO, LIBERA IONS DE FLUOR. ESTOJO COM 2 SERINGAS DE 5 ML E 1 SERINGA C/ 2,5 ML DE ACIDO FOSFORICO A 37 % EM GEL TIXOTROPICO E REPOSICAO EM SERINGA COM 1,2 ML",
-    "quantidade": 741.0,
-    "unidade": "Unidade",
-    "valor_total": 103436.19,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SERINGA CARPULE P/ ANESTESIA Aço inox.  autoclavável,  Validade: Indeterminado.- Registro ANVISA:",
-    "quantidade": 470.0,
-    "unidade": "Unidade",
-    "valor_total": 36486.1,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "SERINGA DE VIDRO P/ IRRIGACAO  LUER   20 ML",
-    "quantidade": 287.0,
-    "unidade": "Unidade",
-    "valor_total": 26510.19,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "TURBINA DE ALTA ROTACAO  - ENCAIXE BORDEN 2 FUROS -   SCHUSTER REFRIGERACAO COM SPRAY TRIPLO, SISTEMA TROCA DE BROCA POR BOTAO DE PRESSAO, ESTERELIZAVEL EM AUTOCLAVE ATE 135C, MENIMO DE (290.000) A (410.000)  RPM",
-    "quantidade": 175.0,
-    "unidade": "Peça",
-    "valor_total": 635206.25,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 1245397.13,
-  "itens_principais": 3,
-  "exclusiva_me": false
- },
- {
   "id": "92963560000160-1-001599/2026",
   "orgao": "MUNICIPIO DE PORTO ALEGRE",
   "unidade": "DLC - Diretoria de Licitações e Contratos",
@@ -7340,6 +5922,125 @@
   "exclusiva_me": false
  },
  {
+  "id": "94068418000184-1-000052/2026",
+  "orgao": "MUNICIPIO DE MARIANA PIMENTEL",
+  "unidade": "Departamento de Licitações",
+  "cidade": "Mariana Pimentel",
+  "objeto": "[Portal de Compras Públicas] - Registro de preços para futura e eventual aquisição de materiais e equipamentos médico-hospitalares",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 173448.06,
+  "abertura": "2026-12-22T09:00:00",
+  "encerramento": "2027-01-07T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/94068418000184/2026/52",
+  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Mariana-Pimentel-3/RPE-33-2026-2026-533364",
+  "total_itens": 25,
+  "itens_da_linha": [
+   {
+    "descricao": "CARDIOVERSOR/DESFIBRILADOR PORTATIL, CARGA 360J EM ATE 10S, ALIMENTACAO 100/220V",
+    "quantidade": 1.0,
+    "unidade": "Unidade",
+    "valor_total": 26818.09,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "CAMA HOSPITALAR MANUAL COM REGULAGEM DE ALTURA, ACOMPANHADA DE COLCHAO, CAPACIDADE 130KG",
+    "quantidade": 6.0,
+    "unidade": "Unidade",
+    "valor_total": 26276.7,
+    "linhas": [
+     "cama hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "CADEIRA DE RODAS CARACTERiSTICAS  SUPORTA ATE 120 KG;  DOBRAVEL COM SISTEMA EM DUPLO X EM ACO CARBONO",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 14457.9,
+    "linhas": [
+     "cadeira de rodas/banho"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "CADEIRA DE BANHO - SUPORTA ATE 100KG",
+    "quantidade": 5.0,
+    "unidade": "Unidade",
+    "valor_total": 2064.5,
+    "linhas": [
+     "cadeira de rodas/banho"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "CARRINHO DE CURATIVO HOSPITALAR EM ACO INOXIDAVEL AISI 304 OU SUPERIOR",
+    "quantidade": 1.0,
+    "unidade": "Unidade",
+    "valor_total": 1028.78,
+    "linhas": [
+     "carro de emergência"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "MACA FIXA, CAPACIDADE 150KG, ESTRUTURA EM ACO CARBONO, ESPUMA 5CM D-33.",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 1439.18,
+    "linhas": [
+     "maca"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "MONITOR MULTIPARAMETROS DE SINAIS VITAIS",
+    "quantidade": 2.0,
+    "unidade": "Unidade",
+    "valor_total": 13447.42,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "POLTRONA HOSPITALAR PARA DESCANSO, COM ENCOSTO E PERNEIRA INDEPENDENTES, RECLINAVEL",
+    "quantidade": 3.0,
+    "unidade": "Unidade",
+    "valor_total": 4530.99,
+    "linhas": [
+     "poltrona"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "BIOMBO HOSPITALAR TRIPLO, ESTRUTURA ACO TUBULAR, CORTINA EM PVC BRANCO",
+    "quantidade": 1.0,
+    "unidade": "Unidade",
+    "valor_total": 421.59,
+    "linhas": [
+     "mobiliário hospitalar"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 90485.15,
+  "itens_principais": 9,
+  "exclusiva_me": false
+ },
+ {
   "id": "92787118000120-1-001147/2026",
   "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
   "unidade": "HOSPITAL NOSSA SENHORA DA CONCEICAO S A",
@@ -7659,6 +6360,81 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 2,
+  "exclusiva_me": false
+ },
+ {
+  "id": "15126437000305-1-005175/2026",
+  "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+  "unidade": "HOSPITAL UNIV. DR. MIGUEL RIET CORREA JUNIOR",
+  "cidade": "Rio Grande",
+  "objeto": "Aquisição de Materiais Hospitalares - Diversos 2",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.0,
+  "abertura": "2026-12-21T09:00:00",
+  "encerramento": "2027-01-11T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/5175",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590805000862026",
+  "total_itens": 63,
+  "itens_da_linha": [
+   {
+    "descricao": "Caneta Uso Médico material: polímero, tipo*: monopolar, controle: comando manual, componentes: c/ cabo fixo, compatibilidade: conector compatível c/ bisturi elétrico, esterilidade: esterilizável",
+    "quantidade": 150.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "foco e mesa cirúrgica"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Caneta Uso Médico material: polímero, tipo*: monopolar, controle: comando manual, componentes: c/ cabo fixo, compatibilidade: conector compatível c/ bisturi elétrico, esterilidade: estéril, descartável, embalagem: embalagem individual",
+    "quantidade": 20.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "foco e mesa cirúrgica"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Capa Uso Médico compatibilidade: c/ microcâmera e cabo ? videocirurgia, aplicação: p/ paramentação do equipamento, material: plástico transparente, fixação: c/ fixação ajustável, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 1500.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "torre de vídeo"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha sintética, superfície: superfície texturizada, formato: anatômico, pó: sem pó, cor: c/ cor, tamanho: nº 6,5, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 900.0,
+    "unidade": "Par",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Termômetro Clínico ajuste: digital, escala: até 45, tipo*: uso axilar e oral, componentes: c/ alarmes, memória: memória última medição, embalagem: embalagem individual",
+    "quantidade": 300.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 4,
   "exclusiva_me": false
  },
  {
@@ -8107,6 +6883,70 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 8,
+  "exclusiva_me": false
+ },
+ {
+  "id": "88811930000176-1-000114/2026",
+  "orgao": "MUNICIPIO DE BARRA DO RIBEIRO",
+  "unidade": "Setor de Licitações - Comissão Permanente",
+  "cidade": "Barra do Ribeiro",
+  "objeto": "[Portal de Compras Públicas] - Constitui objeto do presente edital, o registro de preços para aquisição de insumos hospitalares destinados ao abastecimento do Pronto Atendimento Municipal e das demais unidades vinculadas à Secretaria Municipal de Saúde.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 11264.83,
+  "abertura": "2026-12-21T14:00:00",
+  "encerramento": "2027-01-15T08:50:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/88811930000176/2026/114",
+  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Barra-do-Ribeiro-64/RPE-107-2026-2026-533296",
+  "total_itens": 10,
+  "itens_da_linha": [
+   {
+    "descricao": "Seringa 20ml SEM AGULHA",
+    "quantidade": 3000.0,
+    "unidade": "Unidade",
+    "valor_total": 2667.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda nasogastrica Longa Numero 22",
+    "quantidade": 500.0,
+    "unidade": "Unidade",
+    "valor_total": 1585.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda nasogastrica Longa Numero 16",
+    "quantidade": 500.0,
+    "unidade": "Unidade",
+    "valor_total": 1385.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda nasogastrica Longa Numero 06",
+    "quantidade": 500.0,
+    "unidade": "Unidade",
+    "valor_total": 1505.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 7142.0,
+  "itens_principais": 0,
   "exclusiva_me": false
  },
  {
