@@ -1,47 +1,5 @@
 [
  {
-  "id": "90836693000140-1-000924/2026",
-  "orgao": "MUNICIPIO DE CAPAO DA CANOA",
-  "unidade": "Secretaria de Gestão, Inovação e Planejamento",
-  "cidade": "Capão da Canoa",
-  "objeto": "Aquisição de equipamentos médicos- hospitalares para o Hospital Santa Luzia localizado no Município de Capão da Canoa viabilizado pelas Emendas Individuais nº 174, 178, 189, 190 e 211/2025.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 439561.59,
-  "abertura": "2026-12-04T14:00:00",
-  "encerramento": "2026-12-22T14:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/90836693000140/2026/924",
-  "link_sistema": "",
-  "total_itens": 7,
-  "itens_da_linha": [
-   {
-    "descricao": "Cama Hospitalar tipo Fowler, conforme termo de referência complementar. - Cama Hospitalar tipo Fowler, conforme termo de referência complementar.",
-    "quantidade": 20.0,
-    "unidade": "Unidade",
-    "valor_total": 326000.0,
-    "linhas": [
-     "cama hospitalar"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Carro de emergência, conforme termo de referência complementar - Carro de emergência, conforme termo de referência complementar",
-    "quantidade": 3.0,
-    "unidade": "Unidade",
-    "valor_total": 14700.0,
-    "linhas": [
-     "carro de emergência"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 340700.0,
-  "itens_principais": 2,
-  "exclusiva_me": false
- },
- {
   "id": "02231696000192-1-000100/2026",
   "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO NOROESTE DO ESTADO DO RIO GRANDE DO SUL",
   "unidade": "Central de Compras de Medicamentos",
