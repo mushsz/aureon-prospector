@@ -18,7 +18,7 @@ import urllib.request
 from pathlib import Path
 
 PASTA = Path(__file__).resolve().parent
-SITE = "https://aureonprospecto.netlify.app"
+SITE = "https://aureonleads.vercel.app"
 LIMITE = 100
 
 
@@ -59,7 +59,7 @@ def faltam(lista, site=SITE, hoje=None):
     if m is None:
         return None
     hoje = hoje or dt.date.today().isoformat()
-    return sum(1 for i in ids_da_lista(lista) if f"enviado:{i}" not in m and m.get(f"visto:{i}", hoje) == hoje)
+    return sum(1 for i in ids_da_lista(lista) if f"enviado:{i}" not in m and f"etapa:{i}" not in m and m.get(f"visto:{i}", hoje) == hoje)
 
 
 def situacao(site=SITE):
