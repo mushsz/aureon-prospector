@@ -1,142 +1,5 @@
 [
  {
-  "id": "92963560000160-1-001599/2026",
-  "orgao": "MUNICIPIO DE PORTO ALEGRE",
-  "unidade": "DLC - Diretoria de Licitações e Contratos",
-  "cidade": "Porto Alegre",
-  "objeto": "[Portal de Compras Públicas] - Aquisição de material hospitalar - balde inoxidável, bandagens, embalagens de esterilização, bolsa estomia, cateteres, manguitos e tubos, para a Administração Pública Municipal.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 184180.1,
-  "abertura": "2026-12-01T18:00:00",
-  "encerramento": "2026-12-22T08:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/92963560000160/2026/1599",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Porto-Alegre-206/PE-358-2026-2026-529346",
-  "total_itens": 19,
-  "itens_da_linha": [
-   {
-    "descricao": "Kit cateter venoso central tipo Broviac, lumen unico, calibre 4.2 French, cfe.esp.anexa",
-    "quantidade": 5.0,
-    "unidade": "kit",
-    "valor_total": 6691.1,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Bandagem de media/alta compressao, aprox. 10cm x 3,5m, c/ indicador de tensao",
-    "quantidade": 350.0,
-    "unidade": "unidade",
-    "valor_total": 33589.5,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Cateter venoso periferico com dispositivo de seguranca tamanho 26g, cfe.esp.anexa",
-    "quantidade": 3000.0,
-    "unidade": "unidade",
-    "valor_total": 5550.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 45830.6,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
-  "id": "01987787000190-1-000010/2026",
-  "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE",
-  "unidade": "Central de Compras de Medicamentos",
-  "cidade": "Nonoai",
-  "objeto": "[Portal de Compras Públicas] - aquisição de medicamentos",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-10T09:00:00",
-  "encerramento": "2026-12-22T09:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/01987787000190/2026/10",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Consorcio-Intermunicipal-de-Saude-CONISA-805/RPE-02-2026-2026-528715",
-  "total_itens": 1066,
-  "itens_da_linha": [
-   {
-    "descricao": "Canabidiol 20mg/Ml - Solução Oral C/Seringa Dosadora - 30ml - Frasco - 6114 - Sgs=105961",
-    "quantidade": 2000.0,
-    "unidade": "Frasco",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Tiras Reagentes para glicose no sangue total por método enzimático FDA-GDH, Fornecedor vencedor deve fornecer 5.000 aparelhos compatíveis em regime de comodato.",
-    "quantidade": 40000.0,
-    "unidade": "Caixa",
-    "valor_total": 0,
-    "linhas": [
-     "glicosímetro e tiras"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "15126437000305-1-005135/2026",
-  "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-  "unidade": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS",
-  "cidade": "Pelotas",
-  "objeto": "AQUISIÇÃO DE BISTURIS E LÂMINAS",
-  "modalidade": "Dispensa",
-  "srp": false,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-16T18:00:00",
-  "encerramento": "2026-12-22T09:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/5135",
-  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590106001622026",
-  "total_itens": 9,
-  "itens_da_linha": [
-   {
-    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 22 g x 1\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual",
-    "quantidade": 7000.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   },
-   {
-    "descricao": "Agulha Hipodérmica material: aço inoxidável siliconizado, dimensão: 26 g x 1/2\", tipo ponta: bisel curto trifacetado, tipo conexão: conector luer lock ou slip em plástico, tipo fixação: protetor plástico, tipo uso: estéril, descartável, embalagem individual",
-    "quantidade": 7000.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 0,
-  "exclusiva_me": false
- },
- {
   "id": "90836693000140-1-000924/2026",
   "orgao": "MUNICIPIO DE CAPAO DA CANOA",
   "unidade": "Secretaria de Gestão, Inovação e Planejamento",
@@ -367,37 +230,6 @@
    }
   ],
   "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "87613048000153-1-000299/2026",
-  "orgao": "MUNICIPIO DE GIRUA",
-  "unidade": "MUNICIPIO DE GIRUA/RS",
-  "cidade": "Giruá",
-  "objeto": "SOLICITAMOS REGISTRO DE PREÇO PARA AQUISIÇÃO DE OTOSCÓPIOS VISANDO ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 3013.33,
-  "abertura": "2026-11-27T17:00:00",
-  "encerramento": "2026-12-24T07:59:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/87613048000153/2026/299",
-  "link_sistema": "SITE PREFEITURA",
-  "total_itens": 1,
-  "itens_da_linha": [
-   {
-    "descricao": "OTOSCÓPIO. ",
-    "quantidade": 10.0,
-    "unidade": "UN",
-    "valor_total": 3013.3333,
-    "linhas": [
-     "aparelhos de exame"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 3013.33,
   "itens_principais": 1,
   "exclusiva_me": false
  },
@@ -6363,6 +6195,37 @@
   "exclusiva_me": false
  },
  {
+  "id": "87613048000153-1-000299/2026",
+  "orgao": "MUNICIPIO DE GIRUA",
+  "unidade": "MUNICIPIO DE GIRUA/RS",
+  "cidade": "Giruá",
+  "objeto": "SOLICITAMOS REGISTRO DE PREÇO PARA AQUISIÇÃO DE OTOSCÓPIOS VISANDO ATENDER A DEMANDA DA SECRETARIA MUNICIPAL DE SAÚDE.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 3013.33,
+  "abertura": "2026-11-27T17:00:00",
+  "encerramento": "2027-01-11T07:59:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/87613048000153/2026/299",
+  "link_sistema": "site prefeitura",
+  "total_itens": 1,
+  "itens_da_linha": [
+   {
+    "descricao": "OTOSCÓPIO. ",
+    "quantidade": 10.0,
+    "unidade": "UN",
+    "valor_total": 3013.3333,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 3013.33,
+  "itens_principais": 1,
+  "exclusiva_me": false
+ },
+ {
   "id": "15126437000305-1-005175/2026",
   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
   "unidade": "HOSPITAL UNIV. DR. MIGUEL RIET CORREA JUNIOR",
@@ -6776,6 +6639,37 @@
   "valor_itens_da_linha": 0,
   "itens_principais": 3,
   "exclusiva_me": false
+ },
+ {
+  "id": "88830609000139-1-000778/2026",
+  "orgao": "MUNICIPIO DE CAXIAS DO SUL",
+  "unidade": "MRS-PREFEITURA MUNICIPAL DE CAXIAS DO SUL",
+  "cidade": "Caxias do Sul",
+  "objeto": "Fornecimento de materiais médico-hospitalares – Processo 8.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 225720.0,
+  "abertura": "2026-12-23T08:00:00",
+  "encerramento": "2027-01-14T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/88830609000139/2026/778",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98859905002632026",
+  "total_itens": 4,
+  "itens_da_linha": [
+   {
+    "descricao": "Seringa material: polipropileno, capacidade: 3, tipo bico: bico central luer lock ou slip, tipo vedação: êmbolo de borracha, adicional: graduada, numerada, princípio ativo: c/ solução salina, esterilidade: estéril, descartável, apresentação: embalagem individual",
+    "quantidade": 9000.0,
+    "unidade": "Unidade",
+    "valor_total": 6120.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   }
+  ],
+  "valor_itens_da_linha": 6120.0,
+  "itens_principais": 0,
+  "exclusiva_me": true
  },
  {
   "id": "92787118000120-1-001164/2026",
@@ -7285,6 +7179,81 @@
   "valor_itens_da_linha": 56364.22,
   "itens_principais": 2,
   "exclusiva_me": false
+ },
+ {
+  "id": "88830609000139-1-000775/2026",
+  "orgao": "MUNICIPIO DE CAXIAS DO SUL",
+  "unidade": "MRS-PREFEITURA MUNICIPAL DE CAXIAS DO SUL",
+  "cidade": "Caxias do Sul",
+  "objeto": "Fornecimento de materiais médico-hospitalares – Processo 10",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 102663.2,
+  "abertura": "2026-12-23T08:00:00",
+  "encerramento": "2027-01-18T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/88830609000139/2026/775",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98859905002592026",
+  "total_itens": 10,
+  "itens_da_linha": [
+   {
+    "descricao": "Conector Uso Médico aplicação: p/ sonda vesical, material 1: polímero, modelo: escalonado, tamanho: único, tipo uso: estéril, uso único",
+    "quantidade": 140.0,
+    "unidade": "Unidade",
+    "valor_total": 344.4,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha natural - látex, superfície: superfície texturizada, formato: anatômico, pó: com pó bioabsorvível, cor: c/ cor, tamanho: nº 6,5, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 5000.0,
+    "unidade": "Par",
+    "valor_total": 7500.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha natural - látex, superfície: superfície texturizada, formato: anatômico, pó: com pó bioabsorvível, cor: c/ cor, tamanho: nº 7,0, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 4000.0,
+    "unidade": "Par",
+    "valor_total": 5000.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Luva Cirúrgica material: borracha natural - látex, superfície: superfície texturizada, formato: anatômico, pó: sem pó, cor: c/ cor, tamanho: nº 7,5, apresentação: em par, esterilidade: estéril, uso único, embalagem: embalagem individual",
+    "quantidade": 3000.0,
+    "unidade": "Par",
+    "valor_total": 4110.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Cateter Nasal Para Oxigênio modelo: tipo óculos, aplicação: p/ polissonografia, material: tubo plástico c/ pronga de silicone, conector: compatível c/ equipamento, tamanho: adulto, comprimento: cerca de 2,5 m, componente adicional: c/ filtro, esterilidade: não estéril, uso único",
+    "quantidade": 2000.0,
+    "unidade": "Unidade",
+    "valor_total": 2380.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   }
+  ],
+  "valor_itens_da_linha": 19334.4,
+  "itens_principais": 0,
+  "exclusiva_me": true
  },
  {
   "id": "92787118000120-1-001177/2026",
@@ -8072,6 +8041,48 @@
   "valor_itens_da_linha": 370359.99,
   "itens_principais": 28,
   "exclusiva_me": false
+ },
+ {
+  "id": "88830609000139-1-000776/2026",
+  "orgao": "MUNICIPIO DE CAXIAS DO SUL",
+  "unidade": "MRS-PREFEITURA MUNICIPAL DE CAXIAS DO SUL",
+  "cidade": "Caxias do Sul",
+  "objeto": "Fornecimento de materiais médico-hospitalares – Processo 11.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 42671.94,
+  "abertura": "2026-12-23T08:00:00",
+  "encerramento": "2027-01-20T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/88830609000139/2026/776",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98859905002602026",
+  "total_itens": 4,
+  "itens_da_linha": [
+   {
+    "descricao": "Pá Para Desfibrilador tipo equipamento: externo automático - dea, modelo: tipo eletrodo, adesiva, tamanho: adulto, apresentação*: par, compatibilidade: c/ compatibilidade específica, esterilidade: descartável",
+    "quantidade": 40.0,
+    "unidade": "Unidade",
+    "valor_total": 37836.0,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   },
+   {
+    "descricao": "Pá Para Desfibrilador tipo equipamento: externo automático - dea, modelo: tipo eletrodo, adesiva, tamanho: adulto, apresentação*: par, compatibilidade: c/ compatibilidade específica, esterilidade: descartável",
+    "quantidade": 6.0,
+    "unidade": "Unidade",
+    "valor_total": 2600.34,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": true
+   }
+  ],
+  "valor_itens_da_linha": 40436.34,
+  "itens_principais": 2,
+  "exclusiva_me": true
  },
  {
   "id": "92787118000120-1-001145/2026",
