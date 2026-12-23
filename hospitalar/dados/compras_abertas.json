@@ -1,197 +1,5 @@
 [
  {
-  "id": "02231696000192-1-000100/2026",
-  "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO NOROESTE DO ESTADO DO RIO GRANDE DO SUL",
-  "unidade": "Central de Compras de Medicamentos",
-  "cidade": "Ijuí",
-  "objeto": "[Portal de Compras Públicas] - Constitui objeto da presente licitação o Registro de Preços para futura e eventual aquisição de materiais, insumos e medicamentos odontológicos para o Centro de Especialidades Odontológicas – CEO do CISA, conforme especificações, quantitativos e condições estabelecidos no Termo de Referência e demais anexos do Edital.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": true,
-  "valor_estimado": 377864.85,
-  "abertura": "2026-12-11T08:00:00",
-  "encerramento": "2026-12-23T08:29:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/02231696000192/2026/100",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Consorcio-Intermunicipal-de-Saude-do-Noroeste-do-Estado-do-Rio-Grande-do-Sul-Cisa-184/RPE-8-2026-2026-531603",
-  "total_itens": 135,
-  "itens_da_linha": [
-   {
-    "descricao": "AGULHA HIPODÉRMICA DESCARTÁVEL, ESTÉRIL, DE USO ÚNICO, CALIBRE 24G (0,55 MM DE DIÂMETRO EXTERNO), COM COMPRIMENTO PADRÃO DE 20 MM (24G X 3/4\" / 20 X 0,55 MM), CAIXA COM 100 UNIDADES, CONFECCIONADA EM AÇO INOXIDÁVEL CIRÚRGICO SILICONIZADO, DOTADA DE BISEL TRIFACETADO, AFIADO E SEM REBARBAS PARA PUNÇÃO ATRAUMÁTICA, CANHÃO EM POLIPROPILENO RÍGIDO ATÓXICO TRANSLÚCIDO NA COR PADRÃO UNIVERSAL (ROXO/VIOL",
-    "quantidade": 100.0,
-    "unidade": "Caixa",
-    "valor_total": 1667.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "BOBINA TUBULAR PARA ESTERILIZAÇÃO, COM DIMENSÕES DE 15 CM DE LARGURA POR 100 M DE COMPRIMENTO, CONFECCIONADA EM PAPEL GRAU CIRÚRGICO POROSO DE GRAMATURA MÍNIMA DE 60 G/M² (ISENTO DE ALVEJANTES ÓPTICOS E COM BARREIRA MICROBIANA EFICIENTE) TERMOSSELADO A FILME PLÁSTICO LAMINADO TRANSPARENTE MULTICAMADAS (POLIÉSTER E POLIPROPILENO) DE ESPESSURA MÍNIMA DE 0,054 MM, DOTADA DE SELAGEM LATERAL TRIPLA COM",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 4559.0,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "BOBINA TUBULAR PARA ESTERILIZAÇÃO, FABRICADA EM PAPEL GRAU CIRÚRGICO (GRAMATURA MÍNIMA DE 60 G/M²) COMBINADO COM FILME PLÁSTICO LAMINADO TRANSPARENTE DE POLIÉSTER E POLIPROPILENO MULTICAMADAS, MEDINDO 5 CM DE LARGURA POR 100 M DE COMPRIMENTO, DOTADA DE SELAGEM LATERAL TRIPLA DE ALTA RESISTÊNCIA QUE EVITA O DESCOLAMENTO DURANTE O PROCESSO TÉRMICO, CONTENDO INDICADORES QUÍMICOS IMPRESSOS NA ÁREA EXT",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 1710.0,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "BOBINA TUBULAR PARA ESTERILIZAÇÃO, FABRICADA EM PAPEL GRAU CIRÚRGICO (GRAMATURA MÍNIMA DE 60 G/M², ISENTO DE FUROS, RASGOS, MANCHAS OU SUBSTÂNCIAS TÓXICAS) E FILME PLÁSTICO LAMINADO TRANSPARENTE MULTILAMINADO (POLIÉSTER/POLIPROPILENO) DE ALTA RESISTÊNCIA MECÂNICA E TÉRMICA, COM DIMENSÕES DE 8 CM DE LARGURA POR 100 M DE COMPRIMENTO, CONTENDO SELAGEM LATERAL TRIPLA MULTILINHA (MÍNIMO DE 6 MM DE LARG",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 2323.0,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "BOBINA PLÁSTICA TUBULAR PARA ESTERILIZAÇÃO, COM DIMENSÕES DE 10 CM DE LARGURA POR 100 METROS DE COMPRIMENTO, FABRICADA EM PAPEL GRAU CIRÚRGICO (GRAMATURA MÍNIMA DE 60 G/M²), ISENTO DE AMIDO E ALVEJANTES ÓPTICOS, TERMOSSELÁVEL E ACOPLADO A FILME PLÁSTICO LAMINADO TRANSPARENTE MULTILAMINADO (POLIÉSTER E POLIPROPILENO) DE ALTA RESISTÊNCIA MECÂNICA E TÉRMICA, QUE PERMITE A VISUALIZAÇÃO DO MATERIAL INT",
-    "quantidade": 50.0,
-    "unidade": "Unidade",
-    "valor_total": 3570.5,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "PONTA DE ASPIRAÇÃO ENDODÔNTICA TIPO ENDO TIPS 0.014 (0,35 MM), CONFECCIONADA EM POLIPROPILENO OU MATERIAL PLÁSTICO ATÓXICO E FLEXÍVEL, COM CÂNULA LONGA, DELGADA E PRÉ-CURVADA PARA ALCANCE DE CANAIS RADICULARES, NÃO OXIDANTE, ATRAUMÁTICA E COM ENCAIXE UNIVERSAL COMPATÍVEL COM SERINGAS CONVENCIONAIS E LUER-LOCK, FORNECIDA EM EMBALAGEM COM 20 UNIDADES, COM REGISTRO NA ANVISA",
-    "quantidade": 100.0,
-    "unidade": "Pacote",
-    "valor_total": 5180.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "LÂMINA DE BISTURI N° 15, CONFECCIONADA EM AÇO INOXIDÁVEL CIRÚRGICO DE ALTA RESISTÊNCIA E PRECISÃO DE CORTE, ESTÉRIL, DESCARTÁVEL E DE USO ÚNICO, COM PONTA AFIADA E ENCAIXE PADRÃO PARA CABO DE BISTURI N° 3, EMBALADA INDIVIDUALMENTE EM ENVELOPE ALUMINIZADO COM ABERTURA ASSÉPTICA, CONTENDO DADOS DE IDENTIFICAÇÃO, PROCEDÊNCIA, DATA DE FABRICAÇÃO, VALIDADE E NÚMERO DE LOTE, COM REGISTRO VIGENTE NA ANVI",
-    "quantidade": 100.0,
-    "unidade": "Caixa",
-    "valor_total": 2233.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "SERINGA COM ROSCA E AGULHA 3ML CAIXA COM 100 UNIDADES SERINGA DESCARTÁVEL ESTÉRIL, CAPACIDADE DE 3 ML, COM BICO TIPO LUER LOCK (COM ROSCA) E AGULHA ACOPLADA (25X0,70 MM – 22G), CONFECCIONADA EM POLIPROPILENO TRANSPARENTE E ATÓXICO, COM CILINDRO SILICONIZADO, ESCALA DE GRADUAÇÃO NÍTIDA E INDELÉVEL A CADA 0,1 ML, ÊMBOLO COM ROLHA DE BORRACHA TERMOPLÁSTICA ISENTA DE LÁTEX E TRAVA DE SEGURANÇA PARA EV",
-    "quantidade": 80.0,
-    "unidade": "Caixa",
-    "valor_total": 1178.4,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "TESOURA CIRÚRGICA MODELO METZENBAUM, CURVA, COM COMPRIMENTO TOTAL APROXIMADO DE 15 CM, CONFECCIONADA EM AÇO INOXIDÁVEL CIRÚRGICO (COMPATÍVEL COM ESTERILIZAÇÃO EM AUTOCLAVE), COM LÂMINAS FINAS E PONTAS ROMBAS/ARREDONDADAS PARA CORTE E DISSECÇÃO DE TECIDOS DELICADOS",
-    "quantidade": 10.0,
-    "unidade": "Unidade",
-    "valor_total": 290.9,
-    "linhas": [
-     "autoclave"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   },
-   {
-    "descricao": "PASTA DE HIDRÓXIDO DE CÁLCIO A 35% PASTA DE HIDRÓXIDO DE CÁLCIO A 35% EM SOLUÇÃO AQUOSA EFEITO ANTIBACTERIANO, ELEVADO PH DE 12,5 RADIOPACOS PARA SER UTILIZADA COMO MEDICAÇÃO INTRA CANAL. TIPO ULTRACAL OU SIMILAR. EMBALAGEM 1 SERINGA DE 1,2ML ACOMPANHADA DE 2 PONTAS APLICADORAS DE 25MM E 27MM. EMBALAGEM COM IDENTIFICAÇÃO EM PORTUGUÊS. N° DO LOTE, DATA DE FABRICAÇÃO, REGISTRO NA ANVISA, DESCRIÇÃO D",
-    "quantidade": 100.0,
-    "unidade": "Unidade",
-    "valor_total": 8305.0,
-    "linhas": [
-     "descartáveis"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": true
-   }
-  ],
-  "valor_itens_da_linha": 31016.8,
-  "itens_principais": 5,
-  "exclusiva_me": true
- },
- {
-  "id": "89421259000110-1-000094/2026",
-  "orgao": "FUNDACAO HOSPITALAR SANTA TEREZINHA DE ERECHIM",
-  "unidade": "Fundação Hospitalar Santa Terezinha de Erechim",
-  "cidade": "Erechim",
-  "objeto": "[Portal de Compras Públicas] - A aquisição, pela Fundação Hospitalar Santa Terezinha de Erechim, de materiais e equipamentos permanentes, conforme Lei Municipal nº 7.814/2026, e conforme itens constantes no memorial descritivo e demais anexos deste edital, contemplando entrega, montagem, partida técnica, garantia e treinamento aos colaboradores indicados pela FHSTE.",
-  "modalidade": "Pregão - Eletrônico",
-  "srp": false,
-  "valor_estimado": 310922.67,
-  "abertura": "2026-12-11T08:30:00",
-  "encerramento": "2026-12-23T08:30:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/89421259000110/2026/94",
-  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Fundacao-Hospitalar-Santa-Terezinha-de-Erechim-539/PE-57-2026-2026-531586",
-  "total_itens": 10,
-  "itens_da_linha": [
-   {
-    "descricao": "Poltrona reclinável para coleta de sangue e soroterapia",
-    "quantidade": 12.0,
-    "unidade": "Unidade",
-    "valor_total": 57665.76,
-    "linhas": [
-     "poltrona"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 57665.76,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
-  "id": "15126437000305-1-005148/2026",
-  "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-  "unidade": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS",
-  "cidade": "Pelotas",
-  "objeto": "Aquisição de Material de Uso Geral (Placa Eletrocirúrgica, Fio de Sutura, Eletrodo para teste de Audição, Seringa Dosadora 10 ML, Cinta Elástica Abdominal para Cardiotocografia, Drenos Kher)",
-  "modalidade": "Dispensa",
-  "srp": false,
-  "valor_estimado": 0.0,
-  "abertura": "2026-12-17T13:00:00",
-  "encerramento": "2026-12-23T09:00:00",
-  "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/5148",
-  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590106001642026",
-  "total_itens": 8,
-  "itens_da_linha": [
-   {
-    "descricao": "Fio De Sutura S/ Agulha material: aço inoxidável, modelo: monofilamentar, diâmetro: 0 / 1-0, comprimento: 3 x cerca de 60, esterilidade: estéril, apresentação: embalagem individual",
-    "quantidade": 11.0,
-    "unidade": "Unidade",
-    "valor_total": 0,
-    "linhas": [
-     "fio de sutura"
-    ],
-    "situacao": "Em andamento",
-    "exclusiva_me": false
-   }
-  ],
-  "valor_itens_da_linha": 0,
-  "itens_principais": 1,
-  "exclusiva_me": false
- },
- {
   "id": "87612537000190-1-000242/2026",
   "orgao": "MUNICIPIO DE PASSO FUNDO",
   "unidade": "Coordenadoria de Licitações e Contratos",
@@ -5141,6 +4949,37 @@
   "exclusiva_me": false
  },
  {
+  "id": "89421259000110-1-000095/2026",
+  "orgao": "FUNDACAO HOSPITALAR SANTA TEREZINHA DE ERECHIM",
+  "unidade": "Fundação Hospitalar Santa Terezinha de Erechim",
+  "cidade": "Erechim",
+  "objeto": "[Portal de Compras Públicas] - A aquisição, pela Fundação Hospitalar Santa Terezinha de Erechim, de materiais e equipamentos permanentes, conforme Lei Municipal nº 7.814/2026, e conforme itens constantes no memorial descritivo e demais anexos deste edital, contemplando entrega, montagem, partida técnica, garantia e treinamento aos colaboradores indicados pela FHSTE.",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": false,
+  "valor_estimado": 310922.67,
+  "abertura": "2026-12-23T08:30:00",
+  "encerramento": "2027-01-06T08:30:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/89421259000110/2026/95",
+  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Fundacao-Hospitalar-Santa-Terezinha-de-Erechim-539/PE-57-2026-2026-531586",
+  "total_itens": 10,
+  "itens_da_linha": [
+   {
+    "descricao": "Poltrona reclinável para coleta de sangue e soroterapia",
+    "quantidade": 12.0,
+    "unidade": "Unidade",
+    "valor_total": 57665.76,
+    "linhas": [
+     "poltrona"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 57665.76,
+  "itens_principais": 1,
+  "exclusiva_me": false
+ },
+ {
   "id": "13183513000127-1-000230/2026",
   "orgao": "FUNDACAO DE SAUDE SAPUCAIA DO SUL",
   "unidade": "FUNDAÇÃO DE SAÚDE SAPUCAIA DO SUL",
@@ -6256,6 +6095,169 @@
   ],
   "valor_itens_da_linha": 0,
   "itens_principais": 4,
+  "exclusiva_me": false
+ },
+ {
+  "id": "15126437000305-1-005202/2026",
+  "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+  "unidade": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS",
+  "cidade": "Pelotas",
+  "objeto": "Registro de Preços para a Aquisição de Dispositivos Médicos - Material Respiratório e Reanimadores Manuais I",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.0,
+  "abertura": "2026-12-23T08:00:00",
+  "encerramento": "2027-01-11T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/5202",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590105001542026",
+  "total_itens": 81,
+  "itens_da_linha": [
+   {
+    "descricao": "Filtro Uso Médico Filtro Uso Médico, Tipo:Armadilha De Água, Aplicação:Linha Amostra De Gases, Tamanho:Adulto E Pediátrico ARMADILHA DE ÁGUA (WATER TRAP) PARA LINHA DE AMOSTRA DE GASES DE CAPNOGRAFIA. TAMANHO ADULTO. COMPATÍVEL COM MONITOR MULTIPARAMÉTRICO DA MARCA MINDRAY - MODELO: UMEC12",
+    "quantidade": 20.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cateter Nasal Para Oxigênio Cateter Nasal Para Oxigênio, Modelo:Tipo Sonda, Aplicação:P/ Oxigenoterapia, Material:Tubo De Plástico, Conector:Compatível C/ Fonte O2, Tamanho:Nº 6, Comprimento:Cerca De 40 Cm, Esterilidade:Estéril, Uso Único CATETER NASAL, TIPO SONDA, Nº 06, APLICAÇÃO: OXIGENOTERAPIA. TUBO EM PVC FLEXÍVEL. A PROVA DE DEFORMAÇÃO E TORÇÃO, COM ANEL DE AJUSTE EM LÁTEX/SILICONE, ADAPTADO",
+    "quantidade": 100.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cateter Nasal Para Oxigênio Cateter Nasal Para Oxigênio, Modelo:Tipo Sonda, Aplicação:P/ Oxigenoterapia, Material:Tubo De Plástico, Conector:Compatível C/ Fonte O2, Tamanho:Nº 8, Comprimento:Cerca De 40 Cm, Esterilidade:Estéril, Uso Único CATETER NASAL, TIPO SONDA, Nº 08, APLICAÇÃO: OXIGENOTERAPIA. TUBO EM PVC FLEXÍVEL. A PROVA DE DEFORMAÇÃO E TORÇÃO, COM ANEL DE AJUSTE EM LÁTEX/SILICONE, ADAPTADO",
+    "quantidade": 2340.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cateter Nasal Para Oxigênio Cateter Nasal Para Oxigênio, Modelo:Tipo Óculos, Aplicação:P/ Oxigenoterapia, Material:Tubo Plástico C/ Pronga De Silicone, Conector:Compatível C/ Fonte O2, Tamanho:Neonatal, Comprimento:Cerca De 2,5 M, Esterilidade:Estéril, Uso Único CATETER NASAL, TIPO ÓCULOS NÚMERO 06 . TAMANHO NEONATAL, CERCA DE 2,10 M, APLICAÇÃO: OXIGENOTERAPIA. TUBO EM PVC FLEXÍVEL, PRONGA EM SILI",
+    "quantidade": 200.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cateter Nasal Para Oxigênio Cateter Nasal Para Oxigênio, Modelo:Tipo Óculos, Aplicação:P/ Oxigenoterapia, Material:Tubo Plástico C/ Pronga De Silicone, Conector:Compatível C/ Fonte O2, Tamanho:Infantil, Comprimento:Cerca De 2,5 M, Esterilidade:Estéril, Uso Único CATETER NASAL, TIPO ÓCULOS NÚMERO 08. TAMANHO PEDIÁTRICO, CERCA DE 2,10 M, APLICAÇÃO: OXIGENOTERAPIA. TUBO EM SILICONE FLEXÍVEL,  PRONGA ",
+    "quantidade": 100.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Cateter Nasal Para Oxigênio Cateter Nasal Para Oxigênio, Modelo:Tipo Óculos, Aplicação:P/ Oxigenoterapia, Material:Tubo Plástico C/ Pronga De Silicone, Conector:Compatível C/ Fonte O2, Tamanho:Adulto, Comprimento:Cerca De 2,5 M, Esterilidade:Estéril, Uso Único CATETER NASAL, TIPO ÓCULOS. TAMANHO ADULTO, CERCA DE 2,10 M, APLICAÇÃO: OXIGENOTERAPIA. TUBO EM PVC FLEXÍVEL, PRONGA EM MATERIAL FLEXÍVEL C",
+    "quantidade": 4620.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Linha Amostra Gases Linha Amostra Gases, Material:Polímero, Tipo:Tubular, Conexão:Conectores Luer Lock Em Ambas Extremidades, Comprimento:Cerca De 2,5 M, Esterilidade:Não Estéril LINHA DE AMOSTRA DE GASES 3 METROS PARA CAPNOGRAFIA COMPATÍVEL COM CARRINHO DE ANESTESIA E MONITOR MULTIPARAMÉTRICO. COM CONECTORES LUER LOCK - EM AMBAS EXTREMIDADES. MATERIAL DESCARTÁVEL, DE USO ÚNICO. NÃO ESTÉRIL. EMBAL",
+    "quantidade": 100.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "monitor/DEA"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Tubo Supraglótico Tubo Supraglótico, Tipo:Máscara Laríngea, Material*:Silicone, Formato:Em \"L\", Tamanho*:Nº 2, Componente 1:C/ Linha De Referência, Conector:C/ Conector Padrão, Esterilidade*:Reutilizável MÁSCARA LARÍNGEA EM SILICONE, PARA PACIENTES COM 10 A 20 KG. TAMANHO 02. LÁTEX FREE, COM TUBO DE DRENAGEM GÁSTRICA INTEGRADO PERMITINDO DESCOMPRESSÃO PASSIVA E ATIVA POR ASPIRAÇÃO DO CONTEÚDO GÁST",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Tubo Supraglótico Tubo Supraglótico, Tipo:Máscara Laríngea, Material*:Silicone, Formato:Em \"L\", Tamanho*:Nº 2,5, Componente 1:C/ Linha De Referência, Conector:C/ Conector Padrão, Esterilidade*:Reutilizável MÁSCARA LARÍNGEA EM SILICONE, PARA PACIENTES COM 20 A 30 KG. TAMANHO 2,5. LÁTEX FREE, COM TUBO DE DRENAGEM GÁSTRICA INTEGRADO PERMITINDO DESCOMPRESSÃO PASSIVA E ATIVA POR ASPIRAÇÃO DO CONTEÚDO G",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Tubo Supraglótico Tubo Supraglótico, Tipo:Máscara Laríngea, Material*:Silicone, Formato:Em \"L\", Tamanho*:Nº 3, Componente 1:C/ Linha De Referência, Conector:C/ Conector Padrão, Esterilidade*:Reutilizável MÁSCARA LARÍNGEA EM SILICONE, PARA PACIENTES COM 30 A 50 KG. TAMANHO 03. LÁTEX FREE, COM TUBO DE DRENAGEM GÁSTRICA INTEGRADO PERMITINDO DESCOMPRESSÃO PASSIVA E ATIVA POR ASPIRAÇÃO DO CONTEÚDO GÁST",
+    "quantidade": 18.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Tubo Supraglótico Tubo Supraglótico, Tipo:Máscara Laríngea, Material*:Silicone, Formato:Em \"L\", Tamanho*:Nº 4, Componente 1:C/ Linha De Referência, Conector:C/ Conector Padrão, Esterilidade*:Reutilizável MÁSCARA LARÍNGEA EM SILICONE, PARA PACIENTES COM 50 A 70 KG. TAMANHO 04. LÁTEX FREE, COM TUBO DE DRENAGEM GÁSTRICA INTEGRADO PERMITINDO DESCOMPRESSÃO PASSIVA E ATIVA POR ASPIRAÇÃO DO CONTEÚDO GÁST",
+    "quantidade": 40.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Tubo Supraglótico Tubo Supraglótico, Tipo:Máscara Laríngea, Material*:Silicone, Formato:Em \"L\", Tamanho*:Nº 5, Componente 1:C/ Linha De Referência, Conector:C/ Conector Padrão, Esterilidade*:Reutilizável MÁSCARA LARÍNGEA EM SILICONE, PARA PACIENTES COM 70 A 100 KG. TAMANHO 05. LÁTEX FREE, COM TUBO DE DRENAGEM GÁSTRICA INTEGRADO PERMITINDO DESCOMPRESSÃO PASSIVA E ATIVA POR ASPIRAÇÃO DO CONTEÚDO GÁS",
+    "quantidade": 35.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Material Gasoterapia Material Gasoterapia, Modelo:Micronebulizador, Saída:P/ Oxigênio, Tipo Máscara:Máscara Em Plástico, Tamanho:Infantil, Tipo Frasco:Frasco Plástico Graduado, C/ Tampa, Volume:Cerca De 10 ML, Tipo Extensão:Extensor Em Pvc C/ Conectores, Comprimento Extensão:Cerca De 1,5 M, Esterilidade*:Esterilizável MICRONEBULIZADOR PARA OXIGÊNIO, TAMANHO INFANTIL. MÁSCARA ANATÔMICA, TRANSLÚCIDA",
+    "quantidade": 50.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 3,
   "exclusiva_me": false
  },
  {

@@ -1,2 +1,116 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/51219285780 (schedule)
-22/12 22:32:26  Vigia: fila com sites 374, equipamentos 2230. Nada a repor.
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/51389721858 (schedule)
+23/12 14:05:35  Rodada diária começou (15 pesquisas por lista; fila com sites 371, equipamentos 2230)
+23/12 14:05:35  == Licitações abertas (PNCP)
+23/12 14:15:35     2185 compras abertas no RS; 129 candidatas pelo objeto. Conferindo itens...
+23/12 14:15:44     [6/129] Santa Maria: 8 de 24 itens · 'Aquisição eventual e parcelada de instrumentais cirúrgicos para cirurg'
+23/12 14:15:47     [8/129] Santa Maria: 16 de 71 itens · 'AQUISIÇÃO DE DISPOSITIVOS MÉDICOS - MATERIAIS NÃO COTADOS NOS PREGÕES '
+23/12 14:15:49     [9/129] Giruá: 1 de 1 itens · 'SOLICITAMOS REGISTRO DE PREÇO PARA AQUISIÇÃO DE OTOSCÓPIOS VISANDO ATE'
+23/12 14:15:50     [10/129] Pelotas: 1 de 16 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS, ODON'
+23/12 14:15:52     [12/129] Canguçu: 2 de 4 itens · 'REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CÂMARAS FRIAS E AUTOCLAVES PARA S'
+23/12 14:15:58     [13/129] Montenegro: 186 de 725 itens · 'MATERIAIS/EQUIPAMENTOS MÉDICO-HOSPITALARES'
+23/12 14:16:00     [15/129] Porto Alegre: 2 de 15 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+23/12 14:16:03     [17/129] Porto Alegre: 8 de 31 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+23/12 14:16:06     [20/129] Porto Alegre: 6 de 8 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (Cent'
+23/12 14:16:08     [21/129] Porto Alegre: 18 de 37 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+23/12 14:16:09     [22/129] Porto Alegre: 2 de 25 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
+23/12 14:16:14     [26/129] Agudo: 3 de 36 itens · 'Constitui objeto da presente licitacao a contratacao de empresa s  esp'
+23/12 14:16:16     [27/129] Pelotas: 57 de 148 itens · 'aquisição de Materiais Hospitalares considerados essenciais e de alto '
+23/12 14:16:26     [34/129] Porto Alegre: 3 de 29 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+23/12 14:16:29     [36/129] Sapucaia do Sul: 1 de 40 itens · 'AQUISIÇÃO DE MATERIAIS DE CONFECÇÃO E COSTURA PARA A FUNDAÇÃO HOSPITAL'
+23/12 14:16:42     [44/129] Montenegro: 175 de 725 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAIS/EQUIPAMENTOS MÉD'
+23/12 14:16:43     [45/129] Passo Fundo: 5 de 21 itens · '[Portal de Compras Públicas] - Aquisição de materiais, equipamentos e '
+23/12 14:16:46     [48/129] Porto Alegre: 7 de 19 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+23/12 14:16:47     [49/129] Porto Alegre: 6 de 21 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+23/12 14:16:48     [50/129] Porto Alegre: 8 de 24 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+23/12 14:16:50     [51/129] Porto Alegre: 10 de 35 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+23/12 14:16:53     [54/129] Sapucaia do Sul: 5 de 10 itens · 'AQUISIÇÃO DE MATERIAL DE PERMANENTE (MOBILIARIO, MATERIAIS HOSPITALARE'
+23/12 14:16:55     [56/129] Novo Hamburgo: 2 de 3 itens · 'PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE INDICADORES BIOLÓGICOS, I'
+23/12 14:16:57     [58/129] Capão do Leão: 1 de 1 itens · '[Portal de Compras Públicas] - Constitui objeto da presente licitação '
+23/12 14:17:00     [60/129] Sapucaia do Sul: 1 de 22 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+23/12 14:17:01     [61/129] Sapucaia do Sul: 5 de 14 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+23/12 14:17:04     [62/129] Santa Maria: 49 de 178 itens · 'AQUISIÇÃO DE MATERIAL DE CONSUMO HOSPITALAR'
+23/12 14:17:06     [64/129] São Borja: 6 de 16 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de eq'
+23/12 14:17:10     [67/129] Protásio Alves: 1 de 3 itens · 'AQUISIÇÃO DE 02 (DOIS) VEÍCULOS AUTOMOTORES TIPO MINIVAN, COM CAPACIDA'
+23/12 14:17:18     [74/129] Dom Pedro de Alcântara: 3 de 8 itens · 'Pregão Eletrônico para Contratação de Empresa, pelo Sistema de Registr'
+23/12 14:17:26     [81/129] Porto Alegre: 3 de 28 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+23/12 14:17:27     [82/129] Porto Alegre: 10 de 43 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+23/12 14:17:29     [83/129] Porto Alegre: 1 de 3 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (CAMA'
+23/12 14:17:30     [84/129] Porto Alegre: 1 de 18 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+23/12 14:17:31     [85/129] Porto Alegre: 3 de 50 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+23/12 14:17:38     [91/129] Sapucaia do Sul: 7 de 40 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+23/12 14:17:46     [98/129] Porto Alegre: 1 de 19 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
+23/12 14:17:48     [99/129] Porto Alegre: 4 de 23 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+23/12 14:17:49     [100/129] Porto Alegre: 3 de 26 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+23/12 14:17:50     [101/129] Porto Alegre: 14 de 48 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+23/12 14:17:53     [103/129] Rio Grande: 5 de 63 itens · 'Aquisição de Materiais Hospitalares - Diversos 2'
+23/12 14:17:54     [104/129] Barra do Ribeiro: 4 de 10 itens · '[Portal de Compras Públicas] - Constitui objeto do presente edital, o '
+23/12 14:17:56     [105/129] Mariana Pimentel: 9 de 25 itens · '[Portal de Compras Públicas] - Registro de preços para futura e eventu'
+23/12 14:18:07     [113/129] Caxias do Sul: 5 de 10 itens · 'Fornecimento de materiais médico-hospitalares – Processo 10'
+23/12 14:18:08     [114/129] Caxias do Sul: 2 de 4 itens · 'Fornecimento de materiais médico-hospitalares – Processo 11.'
+23/12 14:18:09     [115/129] Caxias do Sul: 1 de 4 itens · 'Fornecimento de materiais médico-hospitalares – Processo 8.'
+23/12 14:18:19     [122/129] Pelotas: 13 de 81 itens · 'Registro de Preços para a Aquisição de Dispositivos Médicos - Material'
+23/12 14:18:20     [123/129] Erechim: 1 de 10 itens · '[Portal de Compras Públicas] - A aquisição, pela Fundação Hospitalar S'
+23/12 14:18:23     [125/129] Redentora: 47 de 161 itens · 'contratação através de SRP para futuro e eventual aquisição de materia'
+23/12 14:18:28     49 compras com itens da linha dele -> /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/dados/compras_abertas.json
+23/12 14:18:28     ok em 12.9 min
+23/12 14:18:28  == Google Maps: clínicas para equipamentos
+23/12 14:18:28     15 pesquisas nesta rodada (0 ainda nunca feitas).
+23/12 14:18:40     [1/15] hospital veterinário · Cachoeirinha: 12 resultados, 0 novos
+23/12 14:18:40        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 11}. Cartão de exemplo: 'Vet Hope Hospital Veterinário Vet Hope Hospital Veterinário 4,9(1.074) Hospital Veterinário · \ue934 · R. Gravataí, 30 Aberto 24 horas · +55 51 3421-2606 \ue80b Website \ue52e Rotas'
+23/12 14:18:50     [2/15] clínica veterinária · Cachoeirinha: 4 resultados, 0 novos
+23/12 14:18:50        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 4}. Cartão de exemplo: 'Clínica Veterinária Popular Cachoeirinha Clínica Veterinária Popular Cachoeirinha 4,4(1.431) Veterinário · \ue934 · R. Dr. Nilo Peçanha, 74 Aberto agora · +55 51 3112-5852 \ue52e Rotas'
+23/12 14:19:07     [3/15] casa de repouso · Cachoeirinha: 33 resultados, 0 novos
+23/12 14:19:07        nenhum lead novo. Descartados: {'sem telefone': 3, 'fechados': 0, 'já conhecidos': 30}. Cartão de exemplo: 'Lar de Idosas Nossa Senhora Aparecida Lar de Idosas Nossa Senhora Aparecida 4,5(46) Serviços de cuidados para idosos · \ue934 · Av. Francisco Brochado da Rocha, 980 Aberto · Fecha 18:00 · +55 51 3471-2599 \ue52e Rotas'
+23/12 14:19:21     [4/15] hospital veterinário · Alvorada: 18 resultados, 1 novos
+23/12 14:19:34     [5/15] clínica veterinária · Alvorada: 26 resultados, 1 novos
+23/12 14:19:47     [6/15] casa de repouso · Alvorada: 18 resultados, 0 novos
+23/12 14:19:47        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 17}. Cartão de exemplo: 'Lar do Idoso Santa Rita Lar do Idoso Santa Rita 5,0(47) Casa de repouso para idosos · \ue934 · R. Mariz e Barros, 82 Aberto 24 horas · +55 51 99425-2534 \ue80b Website \ue52e Rotas "Ambiente acolhedor, equipe qualificada para cuidar da'
+23/12 14:19:57     [7/15] hospital veterinário · Esteio: 5 resultados, 0 novos
+23/12 14:19:57        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 4}. Cartão de exemplo: 'Centro Veterinário Esteio - Dr. Walter Silveira Centro Veterinário Esteio - Dr. Walter Silveira 4,8(173) Veterinário · \ue934 · R. Dom Pedro, 588 Aberto · Fecha 18:00 · +55 51 3473-7904 \ue52e Rotas'
+23/12 14:20:14     [8/15] clínica veterinária · Esteio: 30 resultados, 7 novos
+23/12 14:20:22     [9/15] casa de repouso · Esteio: 14 resultados, 0 novos
+23/12 14:20:22        nenhum lead novo. Descartados: {'sem telefone': 2, 'fechados': 0, 'já conhecidos': 12}. Cartão de exemplo: 'Orquídeas Lar de Idosos LTDA Orquídeas Lar de Idosos LTDA 5,0(16) Casa de repouso para idosos · \ue934 · R. Dom Pedro, 880 Aberto 24 horas · +55 51 98141-6332 \ue52e Rotas'
+23/12 14:20:34     [10/15] hospital veterinário · Sapucaia do Sul: 18 resultados, 0 novos
+23/12 14:20:34        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 18}. Cartão de exemplo: 'Bundchen Clínica Veterinária 24h Bundchen Clínica Veterinária 24h 4,4(530) Serviço veterinário de emergência · \ue934 · Av. João Pereira de Vargas, 751 Aberto 24 horas · +55 51 3034-6277 \ue80b Website \ue52e Rotas'
+23/12 14:20:44     [11/15] clínica veterinária · Sapucaia do Sul: 18 resultados, 0 novos
+23/12 14:20:44        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 18}. Cartão de exemplo: 'Clínica Veterinária Madagascar - Pronto Atendimento Veterinário Clínica Veterinária Madagascar - Pronto Atendimento Veterinário 4,1(388) Veterinário · \ue934 · R Manoel Serafim, 1381 Aberto · Fecha 22:00 · +55 51 3474-4367 \ue52e '
+23/12 14:20:53     [12/15] casa de repouso · Sapucaia do Sul: 11 resultados, 0 novos
+23/12 14:20:53        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 11}. Cartão de exemplo: 'Anjos do Sul - Lar para Senhoras Anjos do Sul - Lar para Senhoras 5,0(15) Casa de repouso para idosos · \ue934 · Av. Rubem Berta, 1370 Aberto 24 horas · +55 51 99280-8498 \ue80b Website \ue52e Rotas'
+23/12 14:21:04     [13/15] hospital veterinário · Guaíba: 12 resultados, 0 novos
+23/12 14:21:04        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 12}. Cartão de exemplo: 'Hospital Veterinário Bichos do Sul Hospital Veterinário Bichos do Sul 4,6(861) Hospital Veterinário · \ue934 · Av. Comendador Ismael Chaves Barcelos, 401 Aberto 24 horas · +55 51 3491-6100 \ue52e Rotas'
+23/12 14:21:20     [14/15] clínica veterinária · Guaíba: 20 resultados, 0 novos
+23/12 14:21:20        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 20}. Cartão de exemplo: 'Clínica Veterinária Dr. Silvio Oliseski Clínica Veterinária Dr. Silvio Oliseski 4,4(460) Veterinário · \ue934 · R. Acre, 95 Aberto 24 horas · +55 51 3480-1148 \ue52e Rotas'
+23/12 14:21:31     [15/15] casa de repouso · Guaíba: 6 resultados, 0 novos
+23/12 14:21:31        nenhum lead novo. Descartados: {'sem telefone': 2, 'fechados': 0, 'já conhecidos': 4}. Cartão de exemplo: 'Residencial Geriátrico Vó Diná Residencial Geriátrico Vó Diná 4,8(17) Residência geriátrica · \ue934 · R. Fernando Ferrari, 192 +55 51 99845-7748 \ue80b Website \ue52e Rotas'
+23/12 14:21:40     ok em 3.2 min
+23/12 14:21:40  == Google Maps: empresas para sites
+23/12 14:21:40     15 pesquisas nesta rodada (51 ainda nunca feitas).
+23/12 14:22:56     [1/15] câmeras de segurança alarme instalação · Rio Grande: 17 resultados, 5 com site no ar, 6 leads
+23/12 14:23:36     [2/15] empresa de mudanças · Rio Grande: 13 resultados, 0 com site no ar, 5 leads
+23/12 14:23:59     [3/15] desentupidora · Rio Grande: 5 resultados, 2 com site no ar, 2 leads
+23/12 14:24:46     [4/15] guincho 24 horas · Rio Grande: 13 resultados, 2 com site no ar, 7 leads
+23/12 14:25:33     [5/15] paisagismo e jardinagem · Rio Grande: 17 resultados, 1 com site no ar, 6 leads
+23/12 14:25:53     [6/15] autoescola · Rio Grande: 5 resultados, 2 com site no ar, 2 leads
+23/12 14:27:35     [7/15] móveis planejados · Capão da Canoa: 40 resultados, 4 com site no ar, 15 leads
+23/12 14:29:21     [8/15] vidraçaria · Capão da Canoa: 34 resultados, 3 com site no ar, 17 leads
+23/12 14:29:35     [9/15] esquadrias de alumínio · Capão da Canoa: 5 resultados, 0 com site no ar, 1 leads
+23/12 14:30:40     [10/15] marmoraria · Capão da Canoa: 30 resultados, 2 com site no ar, 8 leads
+23/12 14:31:09     [11/15] serralheria · Capão da Canoa: 9 resultados, 0 com site no ar, 3 leads
+23/12 14:31:25     [12/15] empresa de reformas · Capão da Canoa: 11 resultados, 2 com site no ar, 1 leads
+23/12 14:33:13     [13/15] instalação de ar condicionado · Capão da Canoa: 40 resultados, 10 com site no ar, 14 leads
+23/12 14:33:57     [14/15] piscinas construção · Capão da Canoa: 10 resultados, 1 com site no ar, 5 leads
+23/12 14:34:07     [15/15] toldos e coberturas · Capão da Canoa: 4 resultados, 1 com site no ar, 0 leads
+23/12 14:34:07        nenhum lead novo. Descartados: {'sem telefone': 1, 'menos de 5 avaliações': 3, 'fechados': 0, 'já conhecidos': 0}. Cartão de exemplo: 'Toldos Caponense Toldos Caponense 4,6(29) Fornecedor de toldos · \ue934 · R. Primavera, 4183 Aberto · Fecha 18:00 · +55 51 3625-6608 \ue80b Website \ue52e Rotas'
+23/12 14:34:15     ok em 12.6 min
+23/12 14:34:15  == Página de equipamentos
+23/12 14:34:15     49 compras abertas · 2379 empresas (440 quentes, 1584 celulares) · 50 hospitais
+23/12 14:34:15     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-23.html
+23/12 14:34:15     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+23/12 14:34:15     ok em 0.0 min
+23/12 14:34:15  == Página de sites
+23/12 14:35:23     522 leads (217 quentes, 522 celulares)
+23/12 14:35:23     /home/runner/work/aureon-prospector/aureon-prospector/sites/saida/leads-sites-2026-12-23.html
+23/12 14:35:23     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/sites.html
+23/12 14:35:23     ok em 1.1 min
+23/12 14:35:23  Sem publicar (--sem-publicar).
+23/12 14:35:23  Rodada diária terminou
