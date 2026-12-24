@@ -6261,6 +6261,290 @@
   "exclusiva_me": false
  },
  {
+  "id": "15126437000305-1-005215/2026",
+  "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+  "unidade": "HOSPITAL ESCOLA DA UNIV. FEDERAL DE PELOTAS",
+  "cidade": "Pelotas",
+  "objeto": "Registro de Preços para a Aquisição de Material Respiratório e Reanimadores Manuais II",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 0.0,
+  "abertura": "2026-12-24T08:00:00",
+  "encerramento": "2027-01-11T09:00:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/5215",
+  "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590105001612026",
+  "total_itens": 34,
+  "itens_da_linha": [
+   {
+    "descricao": "Componente Reanimador Manual Componente Reanimador Manual, Tipo:Reservatório De O2, Material:Plástico, Adicional:C/ Conector, Volume:Cerca De 3,0 L, Tamanhos:Adulto, Compatibilidade:Compatibilidade Específica, Tipo Uso:Reutilizável",
+    "quantidade": 100.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Reanimador Manual Reanimador Manual, Material Balão:Silicone, Capacidade Balão:Cerca 1,5 L, Componente 1:Máscara Plástico Rígido C/ Coxim Silicone, Tipo Válvula:Válvula Unidirecional Pop Off Cerca 60 Cmh2o, Componente 2:Reservatório De O2 Em Plástico C/ Válvula, Componentes 3:Entrada De O2 E Extensor Pvc, Tamanhos:Adulto",
+    "quantidade": 50.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Componente Reanimador Manual Componente Reanimador Manual, Tipo:Reservatório De O2, Material:Plástico, Adicional:C/ Conector, Volume:Cerca De 1,0 L, Tamanhos:Infantil, Compatibilidade:Compatibilidade Específica, Tipo Uso:Reutilizável",
+    "quantidade": 60.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Reanimador Manual Reanimador Manual, Material Balão:Silicone, Capacidade Balão:Cerca 500 ML, Componente 1:Máscara Plástico Rígido C/ Coxim Silicone, Tipo Válvula:Válvula Unidirecional Pop Off Cerca 40 Cmh20, Componente 2:Reservatório De O2 Em Plástico C/ Válvula, Componentes 3:Entrada De O2 E Extensor Pvc, Tamanhos:Infantil",
+    "quantidade": 30.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Curva, Tipo Lâmpada:Halógena, Tamanho:Nº 3",
+    "quantidade": 20.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Curva, Tipo Lâmpada:Halógena, Tamanho:Nº 4",
+    "quantidade": 20.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Curva, Tipo Lâmpada:Halógena, Tamanho:Nº 5",
+    "quantidade": 20.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tipo Lâmpada:Halógena, Tamanho:Nº 2",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tipo Lâmpada:Halógena, Tamanho:Nº 3",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tipo Lâmpada:Halógena, Tamanho:Nº 4",
+    "quantidade": 10.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmpada - Laringoscópio Lâmpada - Laringoscópio, Tipo:Led Branco, Tensão Nominal:2,5 V, Aplicação:Laringoscópio Adulto",
+    "quantidade": 50.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Peça Equipamento Médico Peça Equipamento Médico, Tipo 1:Cabo Em Aço Inoxidável, Compatível:P/ Laringoscópio, Dimensão:Infantil",
+    "quantidade": 20.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tipo Lâmpada:Fibra Ótica, Tamanho:Nº 00",
+    "quantidade": 12.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Curva, Tamanho:Nº 0, Características Adicionais:Fibra Ótica",
+    "quantidade": 12.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Curva, Tamanho:Nº 1",
+    "quantidade": 12.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Curva, Tamanho:Nº 2, Características Adicionais:Fibra Ótica",
+    "quantidade": 12.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tipo Lâmpada:Fibra Ótica, Tamanho:Nº 00",
+    "quantidade": 30.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tamanho:Nº 0, Características Adicionais:Fibra Ótica",
+    "quantidade": 30.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tamanho:Nº 1, Características Adicionais:Fibra Ótica",
+    "quantidade": 30.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tamanho:Nº 2, Características Adicionais:Fibra Ótica",
+    "quantidade": 30.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmpada - Laringoscópio Lâmpada - Laringoscópio, Tipo:Led Branco, Tensão Nominal:2,5 V, Aplicação:Laringoscópio Infantil",
+    "quantidade": 50.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Peça Equipamento Médico Peça Equipamento Médico, Tipo 1:Cabo Em Aço Inoxidável, Compatível:P/ Laringoscópio, Dimensão:Infantil",
+    "quantidade": 8.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Lâmina Laringoscópio Lâmina Laringoscópio, Material:Aço Inoxidável, Tipo:Reta, Tipo Lâmpada:Halógena, Tamanho:Nº 00",
+    "quantidade": 12.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Reanimador Manual Reanimador Manual, Material Balão:Silicone, Capacidade Balão:Cerca 250 ML, Componente 1:Máscara Plástico Rígido C/ Coxim Silicone, Tipo Válvula:Válvula Unidirecional Pop Off Cerca 40 Cmh20, Componente 2:Reservatório De O2 Em Plástico C/ Válvula, Componentes 3:Entrada De O2 E Extensor Pvc, Tamanhos:Neonatal",
+    "quantidade": 40.0,
+    "unidade": "Unidade",
+    "valor_total": 0,
+    "linhas": [
+     "aparelhos de exame"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 0,
+  "itens_principais": 24,
+  "exclusiva_me": false
+ },
+ {
   "id": "88254875000160-1-000610/2026",
   "orgao": "MUNICIPIO DE NOVO HAMBURGO",
   "unidade": "Administração Central - Fundo Municipal de Saúde",
@@ -6300,6 +6584,136 @@
   ],
   "valor_itens_da_linha": 13562.5,
   "itens_principais": 2,
+  "exclusiva_me": false
+ },
+ {
+  "id": "92963560000160-1-001693/2026",
+  "orgao": "MUNICIPIO DE PORTO ALEGRE",
+  "unidade": "DLC - Diretoria de Licitações e Contratos",
+  "cidade": "Porto Alegre",
+  "objeto": "[Portal de Compras Públicas] - RP - MATERIAL HOSPITALAR",
+  "modalidade": "Pregão - Eletrônico",
+  "srp": true,
+  "valor_estimado": 385523.57,
+  "abertura": "2026-12-23T18:00:00",
+  "encerramento": "2027-01-13T08:59:00",
+  "link_pncp": "https://pncp.gov.br/app/editais/92963560000160/2026/1693",
+  "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Porto-Alegre-206/RPE-494-2026-2026-533736",
+  "total_itens": 27,
+  "itens_da_linha": [
+   {
+    "descricao": "Sonda de aspiracao traqueal, numero 12",
+    "quantidade": 67140.0,
+    "unidade": "unidade",
+    "valor_total": 40532.418,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda foley 2 vias, 14 fr, balao de 30ml",
+    "quantidade": 1850.0,
+    "unidade": "unidade",
+    "valor_total": 4255.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda foley 2 vias, 16 fr, balao de 30ml",
+    "quantidade": 2550.0,
+    "unidade": "unidade",
+    "valor_total": 6426.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda foley 2 vias, 18 fr, balao de 30ml",
+    "quantidade": 1260.0,
+    "unidade": "unidade",
+    "valor_total": 3515.4,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda de aspiracao traqueal, numero 8",
+    "quantidade": 52980.0,
+    "unidade": "unidade",
+    "valor_total": 28296.618,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda de aspiracao traqueal, numero 16",
+    "quantidade": 3920.0,
+    "unidade": "unidade",
+    "valor_total": 3050.936,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda foley 2 vias, 10 fr, balao de 5ml",
+    "quantidade": 160.0,
+    "unidade": "unidade",
+    "valor_total": 536.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda foley, latex siliconizado, 2 vias, 08fr com balonete de 3 a 5ml",
+    "quantidade": 150.0,
+    "unidade": "unidade",
+    "valor_total": 454.5,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda foley 2 vias, 20 fr, balao de 30ml",
+    "quantidade": 470.0,
+    "unidade": "unidade",
+    "valor_total": 1339.5,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   },
+   {
+    "descricao": "Sonda foley 2 vias, 22 fr, balao de 30ml",
+    "quantidade": 280.0,
+    "unidade": "unidade",
+    "valor_total": 770.0,
+    "linhas": [
+     "descartáveis"
+    ],
+    "situacao": "Em andamento",
+    "exclusiva_me": false
+   }
+  ],
+  "valor_itens_da_linha": 89176.37,
+  "itens_principais": 0,
   "exclusiva_me": false
  },
  {
