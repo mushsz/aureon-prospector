@@ -1,2 +1,116 @@
-Execução: https://github.com/mushsz/aureon-prospector/actions/runs/51702103055 (schedule)
-24/12 22:30:25  Vigia: fila com sites 393, equipamentos 2257. Nada a repor.
+Execução: https://github.com/mushsz/aureon-prospector/actions/runs/51819382780 (schedule)
+25/12 14:07:44  Rodada diária começou (15 pesquisas por lista; fila com sites 393, equipamentos 2257)
+25/12 14:07:44  == Licitações abertas (PNCP)
+25/12 14:09:56     2328 compras abertas no RS; 131 candidatas pelo objeto. Conferindo itens...
+25/12 14:10:02     [6/131] Santa Maria: 8 de 24 itens · 'Aquisição eventual e parcelada de instrumentais cirúrgicos para cirurg'
+25/12 14:10:05     [8/131] Santa Maria: 16 de 71 itens · 'AQUISIÇÃO DE DISPOSITIVOS MÉDICOS - MATERIAIS NÃO COTADOS NOS PREGÕES '
+25/12 14:10:06     [9/131] Giruá: 1 de 1 itens · 'SOLICITAMOS REGISTRO DE PREÇO PARA AQUISIÇÃO DE OTOSCÓPIOS VISANDO ATE'
+25/12 14:10:07     [10/131] Pelotas: 1 de 16 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE EQUIPAMENTOS MÉDICOS, ODON'
+25/12 14:10:09     [12/131] Canguçu: 2 de 4 itens · 'REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CÂMARAS FRIAS E AUTOCLAVES PARA S'
+25/12 14:10:13     [13/131] Montenegro: 186 de 725 itens · 'MATERIAIS/EQUIPAMENTOS MÉDICO-HOSPITALARES'
+25/12 14:10:15     [15/131] Porto Alegre: 2 de 15 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+25/12 14:10:17     [17/131] Porto Alegre: 8 de 31 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+25/12 14:10:20     [20/131] Porto Alegre: 6 de 8 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (Cent'
+25/12 14:10:21     [21/131] Porto Alegre: 18 de 37 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+25/12 14:10:23     [22/131] Porto Alegre: 2 de 25 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
+25/12 14:10:27     [26/131] Agudo: 3 de 36 itens · 'Constitui objeto da presente licitacao a contratacao de empresa s  esp'
+25/12 14:10:29     [27/131] Pelotas: 57 de 148 itens · 'aquisição de Materiais Hospitalares considerados essenciais e de alto '
+25/12 14:10:36     [34/131] Porto Alegre: 3 de 29 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+25/12 14:10:39     [36/131] Sapucaia do Sul: 1 de 40 itens · 'AQUISIÇÃO DE MATERIAIS DE CONFECÇÃO E COSTURA PARA A FUNDAÇÃO HOSPITAL'
+25/12 14:10:51     [43/131] Montenegro: 175 de 725 itens · '[Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAIS/EQUIPAMENTOS MÉD'
+25/12 14:10:52     [44/131] Passo Fundo: 5 de 21 itens · '[Portal de Compras Públicas] - Aquisição de materiais, equipamentos e '
+25/12 14:10:55     [47/131] Porto Alegre: 7 de 19 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+25/12 14:10:56     [48/131] Porto Alegre: 6 de 21 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+25/12 14:10:58     [49/131] Porto Alegre: 8 de 24 itens · 'O presente Pregão Eletrônico tem por objeto Material de Manutenção (BI'
+25/12 14:10:59     [50/131] Porto Alegre: 10 de 35 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+25/12 14:11:03     [53/131] Sapucaia do Sul: 5 de 10 itens · 'AQUISIÇÃO DE MATERIAL DE PERMANENTE (MOBILIARIO, MATERIAIS HOSPITALARE'
+25/12 14:11:05     [55/131] Novo Hamburgo: 2 de 3 itens · 'PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE INDICADORES BIOLÓGICOS, I'
+25/12 14:11:07     [57/131] Capão do Leão: 1 de 1 itens · '[Portal de Compras Públicas] - Constitui objeto da presente licitação '
+25/12 14:11:10     [59/131] Sapucaia do Sul: 1 de 22 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+25/12 14:11:11     [60/131] Sapucaia do Sul: 5 de 14 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+25/12 14:11:13     [61/131] Santa Maria: 49 de 178 itens · 'AQUISIÇÃO DE MATERIAL DE CONSUMO HOSPITALAR'
+25/12 14:11:15     [63/131] São Borja: 6 de 16 itens · '[Portal de Compras Públicas] - Registro de preços para aquisição de eq'
+25/12 14:11:19     [66/131] Protásio Alves: 1 de 3 itens · 'AQUISIÇÃO DE 02 (DOIS) VEÍCULOS AUTOMOTORES TIPO MINIVAN, COM CAPACIDA'
+25/12 14:11:27     [73/131] Dom Pedro de Alcântara: 3 de 8 itens · 'Pregão Eletrônico para Contratação de Empresa, pelo Sistema de Registr'
+25/12 14:11:35     [80/131] Porto Alegre: 3 de 28 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+25/12 14:11:36     [81/131] Porto Alegre: 10 de 43 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+25/12 14:11:37     [82/131] Porto Alegre: 1 de 3 itens · 'O presente Pregão Eletrônico tem por objeto Material Imobilizado (CAMA'
+25/12 14:11:38     [83/131] Porto Alegre: 1 de 18 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+25/12 14:11:39     [84/131] Porto Alegre: 3 de 50 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+25/12 14:11:46     [90/131] Sapucaia do Sul: 7 de 40 itens · 'AQUISIÇÃO DE MATERIAL MÉDICO PARA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS'
+25/12 14:11:53     [97/131] Porto Alegre: 1 de 19 itens · 'O presente pregão tem por objeto Órteses e Próteses e Materiais Especi'
+25/12 14:11:54     [98/131] Porto Alegre: 4 de 23 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+25/12 14:11:56     [99/131] Porto Alegre: 3 de 26 itens · 'O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospit'
+25/12 14:11:57     [100/131] Porto Alegre: 14 de 48 itens · 'O presente Pregão Eletrônico tem por objeto Material Médico Hospitalar'
+25/12 14:12:00     [102/131] Rio Grande: 5 de 63 itens · 'Aquisição de Materiais Hospitalares - Diversos 2'
+25/12 14:12:01     [103/131] Barra do Ribeiro: 4 de 10 itens · '[Portal de Compras Públicas] - Constitui objeto do presente edital, o '
+25/12 14:12:02     [104/131] Mariana Pimentel: 9 de 25 itens · '[Portal de Compras Públicas] - Registro de preços para futura e eventu'
+25/12 14:12:11     [112/131] Caxias do Sul: 5 de 10 itens · 'Fornecimento de materiais médico-hospitalares – Processo 10'
+25/12 14:12:12     [113/131] Caxias do Sul: 2 de 4 itens · 'Fornecimento de materiais médico-hospitalares – Processo 11.'
+25/12 14:12:13     [114/131] Caxias do Sul: 1 de 4 itens · 'Fornecimento de materiais médico-hospitalares – Processo 8.'
+25/12 14:12:21     [121/131] Pelotas: 13 de 81 itens · 'Registro de Preços para a Aquisição de Dispositivos Médicos - Material'
+25/12 14:12:22     [122/131] Erechim: 1 de 10 itens · '[Portal de Compras Públicas] - A aquisição, pela Fundação Hospitalar S'
+25/12 14:12:24     [124/131] Porto Alegre: 10 de 27 itens · '[Portal de Compras Públicas] - RP - MATERIAL HOSPITALAR'
+25/12 14:12:26     [126/131] Pelotas: 24 de 34 itens · 'Registro de Preços para a Aquisição de Material Respiratório e Reanima'
+25/12 14:12:28     [127/131] Redentora: 47 de 161 itens · 'contratação através de SRP para futuro e eventual aquisição de materia'
+25/12 14:12:32     51 compras com itens da linha dele -> /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/dados/compras_abertas.json
+25/12 14:12:32     ok em 4.8 min
+25/12 14:12:32  == Google Maps: clínicas para equipamentos
+25/12 14:12:32     15 pesquisas nesta rodada (0 ainda nunca feitas).
+25/12 14:12:38     [1/15] casa de repouso · Cidade Baixa, Porto Alegre: 2 resultados, 0 novos
+25/12 14:12:38        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 1}. Cartão de exemplo: 'Residencial Lima e Silva Residencial Lima e Silva 5,0(6) Residência geriátrica · \ue934 +55 51 99879-6411 \ue52e Rotas'
+25/12 14:12:49     [2/15] clínica de estética · Cidade Baixa, Porto Alegre: 10 resultados, 0 novos
+25/12 14:12:49        nenhum lead novo. Descartados: {'sem telefone': 10, 'fechados': 0, 'já conhecidos': 6}. Cartão de exemplo: 'Clinica Estética Avançada - ReviClin Clinica Estética Avançada - ReviClin 5,0(39) Centro de saúde e beleza · R. Gen. Lima e Silva, 578 - Sl 303 Artsy Aberto · Fecha 18:00'
+25/12 14:13:00     [3/15] residencial geriátrico · Cachoeirinha: 13 resultados, 0 novos
+25/12 14:13:00        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 12}. Cartão de exemplo: 'RESIDENCIAL SÃO MIGUEL ARCANJO RESIDENCIAL SÃO MIGUEL ARCANJO 4,8(84) Residência geriátrica · \ue934 · R. Lindóia, 130 Aberto 24 horas · +55 51 98943-2026 \ue80b Website \ue52e Rotas "Muito dedicados , idosos muito bem acessorados."'
+25/12 14:13:10     [4/15] home care · Cachoeirinha: 4 resultados, 0 novos
+25/12 14:13:10        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 4}. Cartão de exemplo: 'GM Soluções em Saúde GM Soluções em Saúde 5,0(1) Agência de enfermagem · \ue934 · R. Dona Cecília, 79 - Sl 203 Aberto · Fecha 17:00 · +55 51 2312-8096 \ue80b Website \ue52e Rotas'
+25/12 14:13:35     [5/15] remoção de pacientes ambulância · Cachoeirinha: 0 resultados, 0 novos
+25/12 14:13:58     [6/15] clínica de cirurgia plástica · Cachoeirinha: 60 resultados, 0 novos
+25/12 14:13:58        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 60}. Cartão de exemplo: 'Clínica Biolife Clínica Biolife 5,0(158) Clínica especializada · \ue934 · Av. Gen. Flores da Cunha, 2054 Aberto agora · +55 51 99324-8616 \ue52e Rotas'
+25/12 14:14:24     [7/15] pronto atendimento 24 horas · Cachoeirinha: 0 resultados, 0 novos
+25/12 14:14:50     [8/15] hospital veterinário · Bom Fim, Porto Alegre: 60 resultados, 0 novos
+25/12 14:14:50        nenhum lead novo. Descartados: {'sem telefone': 3, 'fechados': 0, 'já conhecidos': 57}. Cartão de exemplo: 'Mais Bichos Centro de Saúde Animal - Dermatologia Veterinária Mais Bichos Centro de Saúde Animal - Dermatologia Veterinária 4,8(324) Veterinário · \ue934 · Rua General João Telles, 196 Fechado · Abre seg. às 09:00 · +55 51 30'
+25/12 14:15:17     [9/15] clínica veterinária · Bom Fim, Porto Alegre: 60 resultados, 1 novos
+25/12 14:15:26     [10/15] casa de repouso · Bom Fim, Porto Alegre: 13 resultados, 0 novos
+25/12 14:15:26        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 13}. Cartão de exemplo: 'Geriatria Bom Fim Geriatria Bom Fim 4,1(8) Residência geriátrica · \ue934 · Rua Santa Terezinha, 186 Aberto · Fecha 17:00 · +55 51 99149-1893 \ue80b Website \ue52e Rotas'
+25/12 14:15:38     [11/15] clínica de estética · Bom Fim, Porto Alegre: 5 resultados, 0 novos
+25/12 14:15:38        nenhum lead novo. Descartados: {'sem telefone': 5, 'fechados': 0, 'já conhecidos': 3}. Cartão de exemplo: 'GiO Estética Avançada Bom Fim Porto Alegre GiO Estética Avançada Bom Fim Porto Alegre 4,8(205) Serviço de depilação a laser · Av. Osvaldo Aranha, 1174 Aberto · Fecha 20:00'
+25/12 14:15:47     [12/15] residencial geriátrico · Alvorada: 16 resultados, 0 novos
+25/12 14:15:47        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 15}. Cartão de exemplo: 'Residencial Geriátrico Alvorada Residencial Geriátrico Alvorada 4,3(11) Serviços de cuidados para idosos · \ue934 · R. União, 153 Aberto 24 horas · +55 51 99641-5907 \ue52e Rotas'
+25/12 14:16:07     [13/15] home care · Alvorada: 40 resultados, 12 novos
+25/12 14:16:18     [14/15] remoção de pacientes ambulância · Alvorada: 2 resultados, 0 novos
+25/12 14:16:18        nenhum lead novo. Descartados: {'sem telefone': 1, 'fechados': 0, 'já conhecidos': 1}. Cartão de exemplo: 'Life Urgências e Emergências Life Urgências e Emergências 4,8(44) Serviço de Ambulância · \ue934 · R. Monteiro Lobato, 25 Aberto 24 horas · +55 51 99576-7055 \ue80b Website \ue52e Rotas "EQUIPE QUALIFICADA E HUMANIZADA... PARABÉNS!"'
+25/12 14:16:31     [15/15] clínica de cirurgia plástica · Alvorada: 20 resultados, 0 novos
+25/12 14:16:31        nenhum lead novo. Descartados: {'sem telefone': 0, 'fechados': 0, 'já conhecidos': 20}. Cartão de exemplo: 'LYB Clínica de Saúde & Estética LYB Clínica de Saúde & Estética 5,0(133) Clínica especializada · \ue934 · R. Justo, 47 Aberto · Fecha 19:00 · +55 51 98032-9339 \ue52e Rotas'
+25/12 14:16:38     ok em 4.1 min
+25/12 14:16:38  == Google Maps: empresas para sites
+25/12 14:16:38     15 pesquisas nesta rodada (21 ainda nunca feitas).
+25/12 14:17:22     [1/15] câmeras de segurança alarme instalação · Torres: 17 resultados, 5 com site no ar, 5 leads
+25/12 14:17:56     [2/15] empresa de mudanças · Torres: 7 resultados, 0 com site no ar, 5 leads
+25/12 14:18:11     [3/15] desentupidora · Torres: 3 resultados, 0 com site no ar, 1 leads
+25/12 14:18:33     [4/15] guincho 24 horas · Torres: 6 resultados, 2 com site no ar, 2 leads
+25/12 14:18:48     [5/15] paisagismo e jardinagem · Torres: 7 resultados, 1 com site no ar, 1 leads
+25/12 14:19:13     [6/15] autoescola · Torres: 0 resultados, 0 com site no ar, 0 leads
+25/12 14:21:30     [7/15] móveis planejados · Tramandaí: 31 resultados, 7 com site no ar, 14 leads
+25/12 14:21:54     [8/15] vidraçaria · Tramandaí: 0 resultados, 0 com site no ar, 0 leads
+25/12 14:23:37     [9/15] esquadrias de alumínio · Tramandaí: 24 resultados, 2 com site no ar, 17 leads
+25/12 14:24:43     [10/15] marmoraria · Tramandaí: 21 resultados, 3 com site no ar, 5 leads
+25/12 14:25:26     [11/15] serralheria · Tramandaí: 12 resultados, 1 com site no ar, 5 leads
+25/12 14:27:29     [12/15] empresa de reformas · Tramandaí: 40 resultados, 5 com site no ar, 17 leads
+25/12 14:28:15     [13/15] instalação de ar condicionado · Tramandaí: 12 resultados, 1 com site no ar, 6 leads
+25/12 14:29:19     [14/15] piscinas construção · Tramandaí: 16 resultados, 1 com site no ar, 8 leads
+25/12 14:29:37     [15/15] toldos e coberturas · Tramandaí: 2 resultados, 0 com site no ar, 2 leads
+25/12 14:29:46     ok em 13.1 min
+25/12 14:29:46  == Página de equipamentos
+25/12 14:29:47     51 compras abertas · 2404 empresas (441 quentes, 1601 celulares) · 50 hospitais
+25/12 14:29:47     /home/runner/work/aureon-prospector/aureon-prospector/hospitalar/saida/leads-hospitalar-2026-12-25.html
+25/12 14:29:47     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/equipamentos.html
+25/12 14:29:47     ok em 0.0 min
+25/12 14:29:47  == Página de sites
+25/12 14:30:48     539 leads (220 quentes, 539 celulares)
+25/12 14:30:48     /home/runner/work/aureon-prospector/aureon-prospector/sites/saida/leads-sites-2026-12-25.html
+25/12 14:30:48     /home/runner/work/aureon-prospector/aureon-prospector/publicar/p/sites.html
+25/12 14:30:48     ok em 1.0 min
+25/12 14:30:48  Sem publicar (--sem-publicar).
+25/12 14:30:48  Rodada diária terminou
